@@ -5,10 +5,11 @@
 <style>
 :root{
   --bg:#f3f2f5; --surface:#ffffff; --ink:#1b1a22; --muted:#5d5a6b; --line:#dcd9e3;
-  --accent:#3d7f78; --accent-soft:#e1efec; --wing:#6c6780;
-  --c-common:#2b2a30; --c-uncommon:#7d8a99; --c-rare:#b08a2e; --c-mythic:#c2502a;
-  --pip-b:#2c2833; --pip-b-ink:#e9e4f2; --pip-u:#2f6fb0; --pip-g:#cfccd6; --pip-g-ink:#1b1a22;
+  --accent:#4b4760; --tag-bg:#ecebf1; --tag-ink:#3e3a52; --wing:#6c6780;
+  --c-common:#2b2a30; --c-uncommon:#6f7d8d; --c-rare:#a17c22; --c-mythic:#c2502a;
+  --pip-b:#2c2833; --pip-b-ink:#e9e4f2; --pip-g:#cfccd6; --pip-g-ink:#1b1a22;
   --warn-bg:#fbf1e2; --warn-ink:#7a4d12;
+  --fin:#2f64b3; --fra:#a8327f; --ecl:#8f7210; --rtr:#b8322f; --gtc:#6a45b5; --m13:#b3591c; --avr:#4e8a2e; --stx:#1d8583; --stp:#5d5a6b;
   --display:"Marcellus","Palatino Linotype",Georgia,serif;
   --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
@@ -17,19 +18,21 @@
   :root:not([data-theme="light"]){
     color-scheme:dark;
     --bg:#121117; --surface:#1b1a22; --ink:#ecebf2; --muted:#a19eb0; --line:#302e3a;
-    --accent:#7cc4b8; --accent-soft:#1f302e; --wing:#a39fb6;
+    --accent:#c9c4dc; --tag-bg:#2a2835; --tag-ink:#d4d0e3; --wing:#a39fb6;
     --c-common:#cfcbd8; --c-uncommon:#9fb0c2; --c-rare:#d9b45a; --c-mythic:#e97a52;
     --pip-b:#0b0a0e; --pip-b-ink:#e9e4f2; --pip-g:#3a3846; --pip-g-ink:#ecebf2;
     --warn-bg:#2d2416; --warn-ink:#e8c48a;
+    --fin:#7fb0ea; --fra:#e07cc9; --ecl:#e0c05a; --rtr:#f08a7f; --gtc:#a98cf0; --m13:#eea06a; --avr:#8fce6e; --stx:#63cfcc; --stp:#a19eb0;
   }
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
   --bg:#121117; --surface:#1b1a22; --ink:#ecebf2; --muted:#a19eb0; --line:#302e3a;
-  --accent:#7cc4b8; --accent-soft:#1f302e; --wing:#a39fb6;
+  --accent:#c9c4dc; --tag-bg:#2a2835; --tag-ink:#d4d0e3; --wing:#a39fb6;
   --c-common:#cfcbd8; --c-uncommon:#9fb0c2; --c-rare:#d9b45a; --c-mythic:#e97a52;
   --pip-b:#0b0a0e; --pip-b-ink:#e9e4f2; --pip-g:#3a3846; --pip-g-ink:#ecebf2;
   --warn-bg:#2d2416; --warn-ink:#e8c48a;
+  --fin:#7fb0ea; --fra:#e07cc9; --ecl:#e0c05a; --rtr:#f08a7f; --gtc:#a98cf0; --m13:#eea06a; --avr:#8fce6e; --stx:#63cfcc; --stp:#a19eb0;
 }
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;padding-inline:16px;padding-block:28px 56px}
@@ -39,12 +42,11 @@ h1{font-size:clamp(30px,5vw,46px);line-height:1.1;letter-spacing:.01em}
 h2{font-size:26px}
 p{margin:0}
 a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .lede{color:var(--muted);max-width:66ch;font-size:16px}
 
-/* commander */
-.cmdr{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow:hidden}
+.cmdr{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow:hidden}
 .face{padding:22px;display:grid;gap:10px;align-content:start}
 .face + .face{border-left:1px solid var(--line)}
 .face .ttl{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
@@ -56,38 +58,49 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .clock-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .tick{border:1px solid var(--line);border-radius:4px;padding:10px;background:var(--surface);display:grid;gap:2px}
 .tick b{font-family:var(--mono);font-size:20px;color:var(--wing)}
-.tick:last-child{border-color:var(--accent);background:var(--accent-soft)}
-.tick:last-child b{color:var(--accent)}
+.tick:last-child{border-color:var(--ink)}
+.tick:last-child b{color:var(--ink)}
 .tick span{font-size:13px;color:var(--muted)}
 
-/* filters */
-.bar{display:flex;flex-wrap:wrap;gap:18px;align-items:center;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding-block:10px;z-index:2;border-bottom:1px solid var(--line)}
-.group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.group .eyebrow{margin-right:4px}
-.chip{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.count{font-size:13px;color:var(--muted);margin-left:auto}
+.legend{display:grid;gap:10px}
+.legend-row{display:flex;flex-wrap:wrap;gap:8px}
+.swatch{display:inline-flex;align-items:center;gap:8px;font-size:13px;border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:5px 10px 5px 6px}
+.swatch i{width:14px;height:14px;border-radius:3px;background:var(--c)}
+.swatch b{font-family:var(--mono);font-weight:500;font-size:12px;color:var(--muted)}
 
-/* sections + cards */
+.bar{display:grid;gap:10px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding-block:10px;z-index:2;border-bottom:1px solid var(--line)}
+.group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.group .eyebrow{margin-right:4px;min-width:34px}
+.chip{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:4px 11px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.searchrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#q{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink);width:min(320px,100%)}
+.count{font-size:13px;color:var(--muted)}
+
 section.set{display:grid;gap:16px}
-.sethead{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
-.sethead .code{font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);padding:1px 6px;border-radius:3px}
-.sethead p{color:var(--muted);font-size:14px;flex-basis:100%}
+.sethead{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border-top:4px solid var(--c);padding-top:14px}
+.sethead .code{font-family:var(--mono);font-size:12px;color:var(--surface);background:var(--c);padding:2px 7px;border-radius:3px}
+.sethead p{color:var(--muted);font-size:14px;flex-basis:100%;max-width:80ch}
+.divider{display:grid;gap:8px;padding-top:12px}
+.divider h2{font-size:32px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:10px;align-content:start}
+.card{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:4px;padding:14px 16px 16px;display:grid;gap:10px;align-content:start}
 .card .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
 .card h3{font-size:19px;line-height:1.25}
 .cost{display:inline-flex;gap:3px;flex-shrink:0;padding-top:2px}
 .pip{width:20px;height:20px;border-radius:50%;display:inline-grid;place-items:center;font-family:var(--mono);font-size:11px;line-height:1}
 .pip.B{background:var(--pip-b);color:var(--pip-b-ink);box-shadow:inset 0 0 0 1px var(--wing)}
-.pip.U{background:var(--pip-u);color:#fff}
+.pip.U{background:#2f6fb0;color:#fff}
 .pip.G{background:var(--pip-g);color:var(--pip-g-ink)}
 .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:12.5px;color:var(--muted)}
+.setchip{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--c)}
+.setchip i{width:10px;height:10px;border-radius:2px;background:var(--c)}
 .rar{display:inline-flex;align-items:center;gap:5px;font-weight:600}
-.rar::before{content:"";width:9px;height:9px;transform:rotate(45deg);background:currentColor;border-radius:1px}
+.rar::before{content:"";width:8px;height:8px;transform:rotate(45deg);background:currentColor;border-radius:1px}
 .rar.common{color:var(--c-common)} .rar.uncommon{color:var(--c-uncommon)} .rar.rare{color:var(--c-rare)} .rar.mythic{color:var(--c-mythic)}
 .tags{display:flex;flex-wrap:wrap;gap:5px}
-.tag{font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;font-weight:600;padding:2px 7px;border-radius:3px;background:var(--accent-soft);color:var(--accent)}
+.tag{font-size:11px;letter-spacing:.05em;text-transform:uppercase;font-weight:600;padding:2px 7px;border-radius:3px;background:var(--tag-bg);color:var(--tag-ink)}
 .card .rules{font-size:14px;border-left:2px solid var(--line);padding-left:10px}
 .why{font-size:14px}
 .why b{font-weight:600}
@@ -96,8 +109,11 @@ section.set{display:grid;gap:16px}
 .img-link:hover{text-decoration:underline}
 .empty{color:var(--muted);font-size:14px}
 
-.callout{border:1px solid var(--line);border-radius:6px;padding:18px;background:var(--surface);display:grid;gap:8px}
-.callout ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.callout{border:1px solid var(--line);border-radius:6px;padding:18px;background:var(--surface);display:grid;gap:10px}
+.callout ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.combo{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.combo div{border:1px solid var(--line);border-radius:4px;padding:12px;display:grid;gap:4px;font-size:14px}
+.combo b{font-family:var(--display);font-weight:400;font-size:17px}
 footer{font-size:13px;color:var(--muted);display:grid;gap:8px}
 footer ul{margin:0;padding-left:18px}
 
@@ -105,16 +121,15 @@ footer ul{margin:0;padding-left:18px}
   .cmdr{grid-template-columns:1fr}
   .face + .face{border-left:0;border-top:1px solid var(--line)}
   .clock-row{grid-template-columns:repeat(2,1fr)}
-  .count{margin-left:0;flex-basis:100%}
+  .bar{position:static}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
 <div class="wrap">
   <header style="display:grid;gap:12px">
     <span class="eyebrow">Commander deck notes · Mono-black</span>
     <h1>Sephiroth's Reunion List</h1>
-    <p class="lede">Cards from Final Fantasy, Reality Fracture and Lorwyn Eclipsed that feed Sephiroth, Fabled SOLDIER: removal that kills other players' creatures, drain and lifegain payoffs, sacrifice fodder, and ways to bring creatures back from graveyards. Final Fantasy gets the most slots.</p>
+    <p class="lede">Cards for Sephiroth, Fabled SOLDIER from Final Fantasy, Reality Fracture, Lorwyn Eclipsed, Return to Ravnica, Gatecrash, Magic 2013, Avacyn Restored and Strixhaven, then a separate list of staples from other sets. Each set has its own color so you can find the cards in your collection by the set code printed on the card.</p>
   </header>
 
   <div class="cmdr" aria-label="Commander">
@@ -147,10 +162,25 @@ Whenever Sephiroth attacks, you may sacrifice any number of other creatures. If 
     </div>
   </div>
 
+  <div class="legend">
+    <span class="eyebrow">Set colors: match these codes to the bottom-left corner of your cards</span>
+    <div class="legend-row" id="legend"></div>
+  </div>
+
+  <div class="callout">
+    <h2>Win-the-game combos in this list</h2>
+    <div class="combo">
+      <div><b>Exquisite Blood + Sanguine Bond</b><span>Avacyn Restored + Magic 2013. Any drain starts a loop that doesn't stop until every opponent is dead. One Sephiroth trigger is enough.</span></div>
+      <div><b>Exquisite Blood + Vito, Thorn of the Dusk Rose</b><span>The same loop with a cheaper, easier-to-find half. Vito is in the staples list.</span></div>
+      <div><b>Sephiroth + Grave Pact / Butcher of Malakir</b><span>Every creature you sacrifice makes each opponent sacrifice one too. That's several deaths per sacrifice, so Sephiroth transforms almost at once.</span></div>
+      <div><b>Plumb the Forbidden + Professor Onyx</b><span>Strixhaven. Sacrifice five creatures and you get five copies: five cards, five Onyx drains of 2 per opponent, plus five Sephiroth triggers.</span></div>
+    </div>
+  </div>
+
   <div class="bar" role="toolbar" aria-label="Filter cards">
     <div class="group" id="roleFilter"><span class="eyebrow">Role</span></div>
     <div class="group" id="setFilter"><span class="eyebrow">Set</span></div>
-    <span class="count" id="count"></span>
+    <div class="searchrow"><label class="eyebrow" for="q">Find</label><input id="q" type="search" placeholder="Card name or rules text"><span class="count" id="count"></span></div>
   </div>
 
   <div id="sections" style="display:grid;gap:40px"></div>
@@ -158,32 +188,41 @@ Whenever Sephiroth attacks, you may sacrifice any number of other creatures. If 
   <div class="callout">
     <h2>Before you sleeve these up</h2>
     <ul>
-      <li><b>Color identity:</b> Fabled SOLDIER is mono-black, so every card here is black or colorless. Sephiroth, Planet's Heir ({4}{U}{B}) is a different commander and can't go in this deck.</li>
-      <li><b>Casting spells from graveyards:</b> none of these three sets has a black card that recasts instants or sorceries from a graveyard. Reality Fracture's Stingcaster Mage does it, but it's red. For spell recursion you'd need older black cards.</li>
-      <li><b>Other people's graveyards:</b> Ardyn is the standout here. It copies creatures from any graveyard every turn. The Darkness Crystal steals opponents' dead creatures too.</li>
-      <li><b>Card images:</b> card image hosts were blocked from where this page was built, so each card links to its Scryfall page for the full image.</li>
+      <li><b>Which sets go together:</b> Return to Ravnica and Gatecrash are the same block (with Dragon's Maze). Avacyn Restored is the last set of the Innistrad block, and Magic 2013 is a core set. All four came out between May 2012 and February 2013.</li>
+      <li><b>Color identity:</b> Fabled SOLDIER is mono-black, so everything here is black or colorless. Strixhaven's Witherbloom cards and Return to Ravnica's Rakdos cards need a second color, so they're left out.</li>
+      <li><b>Casting spells from graveyards:</b> mono-black has very few ways to recast instants and sorceries. Creatures are where black recursion shines, and there's lots of that here, including Rise from the Grave, Sepulchral Primordial, Grave Betrayal and Necromantic Selection, which all take from opponents' graveyards.</li>
+      <li><b>Exile vs. dies:</b> cards that exile (Baleful Mastery, The Darkness Crystal) don't trigger Sephiroth. Cards that destroy, shrink or make players sacrifice do.</li>
+      <li><b>Staples rarity:</b> staples are reprinted a lot, so the rarity shown is the usual one and your copy might differ.</li>
+      <li><b>Card images:</b> card image hosts were blocked where this page was built, so each card links to its Scryfall page for the picture.</li>
     </ul>
   </div>
 
   <footer>
     <span class="eyebrow">Sources for card text</span>
     <ul>
-      <li>Scryfall, Gatherer and retailer listings for FIN, FRA, FRC, ECL and ECC cards, found by web search</li>
-      <li><a href="https://magic.wizards.com/en/news/feature/reality-fracture-release-notes">Reality Fracture release notes</a> · <a href="https://www.tcgplayer.com/content/article/Reality-Fracture-Limited-Magic-The-Gathering-Set-Review-Black/b252c861-ba3f-41e2-b78f-44143a1b7356/">TCGplayer black set review</a> · <a href="https://www.coolstuffinc.com/a/juliansison-seo-01132026-best-black-cards-for-commander-from-lorwyn-eclipsed">CoolStuffInc: best black Lorwyn Eclipsed cards</a></li>
+      <li>Final Fantasy, Reality Fracture and Lorwyn Eclipsed text: Scryfall, Gatherer and retailer listings found by web search</li>
+      <li><a href="https://magic.wizards.com/en/news/feature/reality-fracture-release-notes">Reality Fracture release notes</a> · <a href="https://www.coolstuffinc.com/a/juliansison-seo-01132026-best-black-cards-for-commander-from-lorwyn-eclipsed">CoolStuffInc: best black Lorwyn Eclipsed cards</a></li>
+      <li>Older-set and staple text is written from Oracle wording as best known. Check the Scryfall link before buying.</li>
     </ul>
-    <p>Rules text was gathered from search results rather than read straight from a card database. Check the Scryfall link before buying.</p>
   </footer>
 </div>
 
 <script>
 const SETS = {
-  FIN:{name:"Final Fantasy", code:"FIN", blurb:"The core of the list. Cheap black removal, drain payoffs and recursion printed alongside Sephiroth himself."},
-  FRA:{name:"Reality Fracture", code:"FRA / FRC", blurb:"Released October 2026. Efficient removal, reanimation, a free sacrifice outlet, and a precon angel that keeps your creatures coming back."},
-  ECL:{name:"Lorwyn Eclipsed", code:"ECL / ECC", blurb:"Token makers, drain engines and a mass reanimation spell."}
+  FIN:{name:"Final Fantasy", code:"FIN", c:"--fin", blurb:"The core of the list. Cheap black removal, drain payoffs and recursion printed alongside Sephiroth himself."},
+  FRA:{name:"Reality Fracture", code:"FRA / FRC", c:"--fra", blurb:"Released October 2026. Efficient removal, reanimation, a free sacrifice outlet, and a precon angel that keeps your creatures coming back."},
+  ECL:{name:"Lorwyn Eclipsed", code:"ECL / ECC", c:"--ecl", blurb:"Token makers, drain engines and a mass reanimation spell."},
+  RTR:{name:"Return to Ravnica", code:"RTR", c:"--rtr", blurb:"October 2012. Edicts, cheap removal and Grave Betrayal, which steals every creature your opponents lose."},
+  GTC:{name:"Gatecrash", code:"GTC", c:"--gtc", blurb:"February 2013. Crypt Ghast doubles your Swamp mana, extort adds drain to every spell, and Sepulchral Primordial raids every graveyard."},
+  M13:{name:"Magic 2013", code:"M13", c:"--m13", blurb:"July 2012 core set. Sanguine Bond, Liliana of the Dark Realms for Swamp ramp, Gilded Lotus, and Rise from the Grave for any graveyard."},
+  AVR:{name:"Avacyn Restored", code:"AVR", c:"--avr", blurb:"May 2012. The original Blood Artist, Exquisite Blood, Harvester of Souls, and undying to keep Sephiroth alive."},
+  STX:{name:"Strixhaven", code:"STX / STA", c:"--stx", blurb:"2021. Plumb the Forbidden and Professor Onyx, plus Dark Ritual and Village Rites from the Mystical Archive (STA) sheet."},
+  STP:{name:"Staples from other sets", code:"Many printings", c:"--stp", staple:true, blurb:"Not from the sets above. These are the best-known cards for aristocrats decks, protecting your commander and making mono-black mana."}
 };
-const ROLES = {removal:"Removal", drain:"Drain & lifegain", fodder:"Fodder & sac outlets", grave:"Graveyard"};
+const ROLES = {removal:"Removal", drain:"Drain & lifegain", fodder:"Fodder & sac outlets", grave:"Graveyard", mana:"Mana", protect:"Protect Sephiroth"};
 
 const CARDS = [
+
   // ---------- Final Fantasy ----------
   {set:"FIN", name:"Sephiroth's Intervention", cost:"{3}{B}", rarity:"common", type:"Instant", roles:["removal","drain"],
    text:"Destroy target creature. You gain 2 life.",
@@ -221,7 +260,7 @@ const CARDS = [
   {set:"FIN", name:"Ardyn, the Usurper", cost:"{5}{B}{B}{B}", rarity:"rare", type:"Legendary Creature — Elder Human Noble · 4/4", roles:["grave","drain"],
    text:"Demons you control have menace, lifelink, and haste.\nStarscourge — At the beginning of combat on your turn, exile up to one target creature card from a graveyard. If you exiled a card this way, create a token that's a copy of that card, except it's a 5/5 black Demon.",
    why:"<b>Pulls from any graveyard</b>, including opponents'. Every turn you get a hasty lifelink 5/5 copy of the best creature anyone has lost, and your removal keeps filling those graveyards."},
-  {set:"FIN", name:"The Darkness Crystal", cost:"{2}{B}{B}", rarity:"rare", type:"Legendary Artifact", roles:["drain","grave"],
+  {set:"FIN", name:"The Darkness Crystal", cost:"{2}{B}{B}", rarity:"rare", type:"Legendary Artifact", roles:["drain","grave","mana"],
    text:"Black spells you cast cost {1} less to cast.\nIf a nontoken creature an opponent controls would die, instead exile it and you gain 2 life.\n{4}{B}{B}, {T}: Put target creature card exiled with The Darkness Crystal onto the battlefield tapped under your control with two additional +1/+1 counters on it.",
    why:"Steals opponents' dead creatures and gains 2 life for each one.",
    note:"Trade-off: opponents' nontoken creatures are exiled instead of dying, so those no longer trigger Sephiroth. Your own creatures still do."},
@@ -270,32 +309,296 @@ const CARDS = [
    why:"Convoke lets your tokens pay most of the cost. A graveyard full of sacrificed creatures comes back at once. Sephiroth is a Human, and so are Ardyn, Gaius and Al Bhed Salvagers."},
   {set:"ECL", name:"Dawnhand Dissident", cost:"{B}", rarity:"rare", type:"Creature — Elf Warlock · 1/2", roles:["grave"],
    text:"{T}, Blight 1: Surveil 1.\n{T}, Blight 2: Exile target card from a graveyard.\nDuring your turn, you may cast creature spells from among cards you own exiled with this creature by removing three counters from among creatures you control in addition to paying their other costs.",
-   why:"Lets you <b>cast your own creatures again</b> after they die. It can also exile a card from an opponent's graveyard to shut down their recursion."}
+   why:"Lets you <b>cast your own creatures again</b> after they die. It can also exile a card from an opponent's graveyard to shut down their recursion."},
+
+  // ---------- Return to Ravnica ----------
+  {set:"RTR", name:"Launch Party", cost:"{3}{B}", rarity:"common", type:"Instant", roles:["removal","fodder"],
+   text:"As an additional cost to cast this spell, sacrifice a creature.\nDestroy target creature. Its controller loses 2 life.",
+   why:"Two deaths for one card, plus 2 extra life loss. Sacrifice something that's about to die anyway."},
+  {set:"RTR", name:"Slum Reaper", cost:"{3}{B}", rarity:"uncommon", type:"Creature — Horror · 4/2", roles:["removal"],
+   text:"When Slum Reaper enters the battlefield, each player sacrifices a creature.",
+   why:"In a four-player game it's four deaths at once, enough to transform Sephiroth. Keep a token around to feed it."},
+  {set:"RTR", name:"Ultimate Price", cost:"{1}{B}", rarity:"uncommon", type:"Instant", roles:["removal"],
+   text:"Destroy target monocolored creature.",
+   why:"Two-mana instant that kills most commanders and big threats."},
+  {set:"RTR", name:"Grave Betrayal", cost:"{5}{B}{B}", rarity:"rare", type:"Enchantment", roles:["grave"],
+   text:"Whenever a creature you don't control dies, return it to the battlefield under your control with an additional +1/+1 counter on it at the beginning of the next end step. That creature is a black Zombie in addition to its other colors and types.",
+   why:"Every creature your removal kills <b>joins your side</b> at end of turn, ready to be sacrificed to Sephiroth for more cards."},
+  {set:"RTR", name:"Desecration Demon", cost:"{2}{B}{B}", rarity:"mythic", type:"Creature — Demon · 6/6", roles:["removal"],
+   text:"Flying\nAt the beginning of each combat, any opponent may sacrifice a creature. If a player does, tap Desecration Demon and put a +1/+1 counter on it.",
+   why:"Opponents either take 6 in the air or sacrifice a creature every combat. Each sacrifice triggers Sephiroth."},
+  {set:"RTR", name:"Underworld Connections", cost:"{1}{B}{B}", rarity:"rare", type:"Enchantment — Aura", roles:["drain"],
+   text:"Enchant land\nEnchanted land has \"{T}, Pay 1 life: Draw a card.\"",
+   why:"Turns the life Sephiroth drains into a card every turn."},
+  {set:"RTR", name:"Dead Reckoning", cost:"{1}{B}{B}", rarity:"common", type:"Sorcery", roles:["removal","grave"],
+   text:"You may put target creature card from your graveyard on top of your library. If you do, Dead Reckoning deals damage equal to that card's power to target creature.",
+   why:"Removal that also puts your best dead creature back on top of your library."},
+  {set:"RTR", name:"Daggerdrome Imp", cost:"{1}{B}", rarity:"common", type:"Creature — Imp · 1/1", roles:["fodder","drain"],
+   text:"Flying\nLifelink",
+   why:"Cheap flying lifelink body to sacrifice later."},
+
+  // ---------- Gatecrash ----------
+  {set:"GTC", name:"Crypt Ghast", cost:"{3}{B}", rarity:"rare", type:"Creature — Spirit · 2/2", roles:["mana","drain"],
+   text:"Extort (Whenever you cast a spell, you may pay {W/B}. If you do, each opponent loses 1 life and you gain that much life.)\nWhenever you tap a Swamp for mana, add an additional {B}.",
+   why:"<b>Doubles your Swamp mana.</b> With extort on top, every spell you cast can drain the whole table too."},
+  {set:"GTC", name:"Sepulchral Primordial", cost:"{5}{B}{B}", rarity:"rare", type:"Creature — Avatar · 5/4", roles:["grave"],
+   text:"Intimidate\nWhen Sepulchral Primordial enters the battlefield, for each opponent, you may put up to one target creature card from that player's graveyard onto the battlefield under your control.",
+   why:"Takes <b>one creature from each opponent's graveyard</b>. In four-player Commander that's three creatures for free."},
+  {set:"GTC", name:"Ogre Slumlord", cost:"{3}{B}{B}", rarity:"rare", type:"Creature — Ogre Rogue · 3/3", roles:["fodder"],
+   text:"Whenever another nontoken creature dies, you may create a 1/1 black Rat creature token.\nRats you control have deathtouch.",
+   why:"Every nontoken death makes a deathtouch Rat, which is more sacrifice fodder. It counts opponents' creatures too."},
+  {set:"GTC", name:"Grisly Spectacle", cost:"{2}{B}{B}", rarity:"common", type:"Instant", roles:["removal"],
+   text:"Destroy target nonartifact creature. Its controller mills cards equal to that creature's power.",
+   why:"Instant kill that also fills their graveyard for your steal-from-graveyard cards."},
+  {set:"GTC", name:"Devour Flesh", cost:"{1}{B}", rarity:"common", type:"Instant", roles:["removal","drain"],
+   text:"Target player sacrifices a creature, then gains life equal to that creature's toughness.",
+   why:"An edict that gets past hexproof. You can also aim it at yourself to sacrifice fodder and gain life at instant speed."},
+  {set:"GTC", name:"Dying Wish", cost:"{1}{B}", rarity:"uncommon", type:"Enchantment — Aura", roles:["drain"],
+   text:"Enchant creature you control\nWhen enchanted creature dies, target player loses X life and you gain X life, where X is its power.",
+   why:"Put it on a big creature, then sacrifice that creature to Sephiroth for a huge drain."},
+  {set:"GTC", name:"Killing Glare", cost:"{X}{B}", rarity:"uncommon", type:"Sorcery", roles:["removal"],
+   text:"Destroy target creature with power X or less.",
+   why:"Scales with your mana. With Crypt Ghast or Cabal Coffers, X gets large."},
+  {set:"GTC", name:"Corpse Blockade", cost:"{2}{B}", rarity:"common", type:"Creature — Zombie · 1/4", roles:["fodder"],
+   text:"Defender\nSacrifice another creature: Corpse Blockade gains deathtouch until end of turn.",
+   why:"A <b>free sacrifice outlet</b> on a sturdy blocker. Sacrifice in response to removal or when you need four deaths fast."},
+  {set:"GTC", name:"Undercity Informer", cost:"{2}{B}", rarity:"uncommon", type:"Creature — Human Rogue · 2/3", roles:["fodder","grave"],
+   text:"{1}, Sacrifice a creature: Target player reveals cards from the top of their library until they reveal a land card, then puts those cards into their graveyard.",
+   why:"Sac outlet that can fill your own graveyard for reanimation, or an opponent's for Rise from the Grave."},
+  {set:"GTC", name:"Basilica Screecher", cost:"{B}", rarity:"common", type:"Creature — Bat · 1/2", roles:["drain","fodder"],
+   text:"Flying\nExtort",
+   why:"One-mana flyer that drains every time you cast a spell."},
+
+  // ---------- Magic 2013 ----------
+  {set:"M13", name:"Sanguine Bond", cost:"{3}{B}{B}", rarity:"rare", type:"Enchantment", roles:["drain"],
+   text:"Whenever you gain life, target opponent loses that much life.",
+   why:"Sephiroth gains you life on every death, so every death now drains 2. With Exquisite Blood it's an <b>infinite combo</b>."},
+  {set:"M13", name:"Liliana of the Dark Realms", cost:"{2}{B}{B}", rarity:"mythic", type:"Legendary Planeswalker — Liliana · Loyalty 3", roles:["mana","removal"],
+   text:"+1: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.\n−3: Target creature gets +X/+X or -X/-X until end of turn, where X is the number of Swamps you control.\n−6: You get an emblem with \"Swamps you control have '{T}: Add {B}{B}{B}{B}.'\"",
+   why:"Guarantees your land drops, doubles as removal, and the emblem makes each Swamp tap for five black mana."},
+  {set:"M13", name:"Gilded Lotus", cost:"{5}", rarity:"rare", type:"Artifact", roles:["mana"],
+   text:"{T}: Add three mana of any one color.",
+   why:"Takes you from five mana to eight. Great for the X spells on this list."},
+  {set:"M13", name:"Rise from the Grave", cost:"{4}{B}", rarity:"uncommon", type:"Sorcery", roles:["grave"],
+   text:"Put target creature card from a graveyard onto the battlefield under your control. That creature is a black Zombie in addition to its other colors and types.",
+   why:"Reanimates from <b>any player's graveyard</b>, so you get the best thing your removal killed."},
+  {set:"M13", name:"Murder", cost:"{1}{B}{B}", rarity:"common", type:"Instant", roles:["removal"],
+   text:"Destroy target creature.",
+   why:"Clean, unconditional instant-speed removal."},
+  {set:"M13", name:"Mutilate", cost:"{2}{B}{B}", rarity:"rare", type:"Sorcery", roles:["removal"],
+   text:"All creatures get -1/-1 until end of turn for each Swamp you control.",
+   why:"A board wipe that scales with your Swamps. Every creature that dies triggers Sephiroth, so you drain a lot and transform."},
+  {set:"M13", name:"Vampire Nighthawk", cost:"{1}{B}{B}", rarity:"uncommon", type:"Creature — Vampire Shaman · 2/3", roles:["drain"],
+   text:"Flying, deathtouch, lifelink",
+   why:"Holds off big attackers and gains life every time it deals damage."},
+  {set:"M13", name:"Bloodflow Connoisseur", cost:"{2}{B}", rarity:"common", type:"Creature — Vampire · 1/1", roles:["fodder"],
+   text:"Sacrifice a creature: Put a +1/+1 counter on Bloodflow Connoisseur.",
+   why:"Free, repeatable sac outlet that grows. Four sacrifices in a row flips Sephiroth."},
+  {set:"M13", name:"Cower in Fear", cost:"{1}{B}{B}", rarity:"uncommon", type:"Instant", roles:["removal"],
+   text:"Creatures your opponents control get -1/-1 until end of turn.",
+   why:"Instant sweep of opposing tokens and mana creatures. Only your opponents' creatures die."},
+  {set:"M13", name:"Nefarox, Overlord of Grixis", cost:"{4}{B}{B}", rarity:"rare", type:"Legendary Creature — Demon · 5/5", roles:["removal"],
+   text:"Flying\nExalted\nWhenever Nefarox, Overlord of Grixis attacks alone, defending player sacrifices a creature.",
+   why:"Edicts an opponent every time it swings."},
+  {set:"M13", name:"Vile Rebirth", cost:"{B}", rarity:"common", type:"Instant", roles:["grave","fodder"],
+   text:"Exile target creature card from a graveyard. Create a 2/2 black Zombie creature token.",
+   why:"Removes an opponent's reanimation target and gives you a sacrifice body."},
+  {set:"M13", name:"Bloodhunter Bat", cost:"{3}{B}", rarity:"common", type:"Creature — Bat · 2/2", roles:["drain","fodder"],
+   text:"Flying\nWhen Bloodhunter Bat enters the battlefield, target player loses 2 life and you gain 2 life.",
+   why:"Drains when it enters and again when you sacrifice it."},
+
+  // ---------- Avacyn Restored ----------
+  {set:"AVR", name:"Blood Artist", cost:"{1}{B}", rarity:"uncommon", type:"Creature — Vampire · 0/1", roles:["drain"],
+   text:"Whenever Blood Artist or another creature dies, target player loses 1 life and you gain 1 life.",
+   why:"<b>A second Sephiroth trigger on every death</b>, yours or theirs. The best two-drop for this deck."},
+  {set:"AVR", name:"Exquisite Blood", cost:"{4}{B}", rarity:"rare", type:"Enchantment", roles:["drain"],
+   text:"Whenever an opponent loses life, you gain that much life.",
+   why:"With Sanguine Bond or Vito, a single Sephiroth drain loops until your opponents are dead."},
+  {set:"AVR", name:"Harvester of Souls", cost:"{4}{B}{B}", rarity:"rare", type:"Creature — Demon · 5/5", roles:["drain","fodder"],
+   text:"Deathtouch\nWhenever another nontoken creature dies, you may draw a card.",
+   why:"Draws a card when any nontoken creature dies, on any side of the table."},
+  {set:"AVR", name:"Griselbrand", cost:"{4}{B}{B}{B}{B}", rarity:"mythic", type:"Legendary Creature — Demon · 7/7", roles:["drain"],
+   text:"Flying, lifelink\nPay 7 life: Draw seven cards.",
+   why:"Sephiroth's lifegain pays for Griselbrand's draw-seven again and again."},
+  {set:"AVR", name:"Killing Wave", cost:"{X}{B}", rarity:"rare", type:"Sorcery", roles:["removal"],
+   text:"For each creature, its controller sacrifices it unless they pay X life.",
+   why:"You have the life to keep what you want. Your opponents have to choose between their life and their board."},
+  {set:"AVR", name:"Barter in Blood", cost:"{2}{B}{B}", rarity:"uncommon", type:"Sorcery", roles:["removal"],
+   text:"Each player sacrifices two creatures.",
+   why:"Up to eight deaths in a four-player game. Sacrifice two tokens while they lose real creatures."},
+  {set:"AVR", name:"Undying Evil", cost:"{B}", rarity:"common", type:"Instant", roles:["protect"],
+   text:"Target creature gains undying until end of turn. (When it dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)",
+   why:"One mana to <b>save Sephiroth</b> from removal. He comes back bigger and triggers his enter sacrifice again."},
+  {set:"AVR", name:"Butcher Ghoul", cost:"{1}{B}", rarity:"common", type:"Creature — Zombie · 1/1", roles:["fodder"],
+   text:"Undying",
+   why:"Sacrifice it twice: two deaths, two cards from Sephiroth."},
+  {set:"AVR", name:"Death Wind", cost:"{X}{B}", rarity:"common", type:"Instant", roles:["removal"],
+   text:"Target creature gets -X/-X until end of turn.",
+   why:"Instant-speed removal that gets past indestructible."},
+  {set:"AVR", name:"Driver of the Dead", cost:"{3}{B}", rarity:"common", type:"Creature — Vampire · 3/2", roles:["grave","fodder"],
+   text:"When Driver of the Dead dies, return target creature card with mana value 2 or less from your graveyard to the battlefield.",
+   why:"Sacrifice it and get Blood Artist or other small fodder back."},
+  {set:"AVR", name:"Dread Slaver", cost:"{3}{B}{B}", rarity:"rare", type:"Creature — Zombie Horror · 3/5", roles:["grave"],
+   text:"Whenever a creature dealt damage by Dread Slaver this turn dies, return it to the battlefield under your control. It's a black Zombie in addition to its other colors and types.",
+   why:"Blocks or gets blocked, and whatever it kills changes sides."},
+  {set:"AVR", name:"Grave Exchange", cost:"{4}{B}{B}", rarity:"common", type:"Sorcery", roles:["grave","removal"],
+   text:"Return target creature card from your graveyard to your hand. Target player sacrifices a creature.",
+   why:"Card advantage and an edict in one."},
+
+  // ---------- Strixhaven ----------
+  {set:"STX", name:"Plumb the Forbidden", cost:"{1}{B}", rarity:"rare", type:"Instant", roles:["fodder"],
+   text:"As an additional cost to cast this spell, you may sacrifice one or more creatures. When you do, copy this spell for each creature sacrificed this way.\nYou draw a card and you lose 1 life.",
+   why:"Instant-speed mass sacrifice. Sacrifice four and Sephiroth transforms while you draw five cards."},
+  {set:"STX", name:"Professor Onyx", cost:"{4}{B}{B}", rarity:"mythic", type:"Legendary Planeswalker — Onyx · Loyalty 5", roles:["drain","removal"],
+   text:"Magecraft — Whenever you cast or copy an instant or sorcery spell, each opponent loses 2 life and you gain 2 life.\n+1: You lose 1 life and look at the top three cards of your library. Put one of them into your hand and the rest into your graveyard.\n−3: Each opponent sacrifices a creature with the greatest power among creatures that player controls.\n−8: Each opponent may discard a card. If they don't, they lose 3 life. Repeat this process six more times.",
+   why:"Every removal spell drains the whole table. The −3 kills each opponent's biggest creature."},
+  {set:"STX", name:"Callous Bloodmage", cost:"{2}{B}", rarity:"rare", type:"Creature — Human Warlock · 2/1", roles:["fodder","grave"],
+   text:"When Callous Bloodmage enters the battlefield, choose one —\n• Create a 1/1 black and green Pest creature token with \"When this creature dies, you gain 1 life.\"\n• You draw a card and you lose 1 life.\n• Exile target player's graveyard.",
+   why:"Two bodies for your sacrifice engine, or a card, or graveyard hate against other reanimator decks."},
+  {set:"STX", name:"Sedgemoor Witch", cost:"{2}{B}", rarity:"mythic", type:"Creature — Human Warlock · 3/2", roles:["fodder"],
+   text:"Menace, ward—Pay 3 life.\nMagecraft — Whenever you cast or copy an instant or sorcery spell, create a 1/1 black and green Pest creature token with \"When this creature dies, you gain 1 life.\"",
+   why:"Every removal spell makes a Pest. Each Pest gains you life when you sacrifice it."},
+  {set:"STX", name:"Baleful Mastery", cost:"{3}{B}", rarity:"rare", type:"Instant", roles:["removal"],
+   text:"You may pay {1}{B} rather than pay this spell's mana cost.\nIf the {1}{B} cost was paid, an opponent draws two cards.\nExile target creature or planeswalker.",
+   why:"Answers indestructible creatures and planeswalkers.", note:"Exiles, so it won't trigger Sephiroth. Use it on threats that can't be killed any other way."},
+  {set:"STX", name:"Dark Ritual", cost:"{B}", rarity:"uncommon", setLabel:"Strixhaven Mystical Archive (STA)", type:"Instant", roles:["mana"],
+   text:"Add {B}{B}{B}.",
+   why:"Cast Sephiroth on turn one or two, or fire off a big X spell early."},
+  {set:"STX", name:"Village Rites", cost:"{B}", rarity:"uncommon", setLabel:"Strixhaven Mystical Archive (STA)", type:"Instant", roles:["fodder"],
+   text:"As an additional cost to cast this spell, sacrifice a creature.\nDraw two cards.",
+   why:"One mana: a death trigger and two cards. Save a creature from removal by sacrificing it first."},
+  {set:"STX", name:"Crux of Fate", cost:"{3}{B}{B}", rarity:"rare", setLabel:"Strixhaven Mystical Archive (STA)", type:"Sorcery", roles:["removal"],
+   text:"Choose one —\n• Destroy all Dragon creatures.\n• Destroy all non-Dragon creatures.",
+   why:"A full board wipe. Every creature dying triggers Sephiroth, so you'll drain a lot. If he's already transformed, the emblem keeps draining even after he dies in the wipe."},
+
+  // ---------- Staples ----------
+  {set:"STP", name:"Zulaport Cutthroat", cost:"{1}{B}", rarity:"common", type:"Creature — Human Rogue Ally · 1/1", roles:["drain"],
+   text:"Whenever Zulaport Cutthroat or another creature you control dies, each opponent loses 1 life and you gain 1 life.",
+   why:"Drains every opponent on each of your deaths."},
+  {set:"STP", name:"Bastion of Remembrance", cost:"{2}{B}", rarity:"uncommon", type:"Enchantment", roles:["drain","fodder"],
+   text:"When Bastion of Remembrance enters the battlefield, create a 1/1 white Human Soldier creature token.\nWhenever a creature you control dies, each opponent loses 1 life and you gain 1 life.",
+   why:"A drain effect that's an enchantment, so creature removal can't touch it."},
+  {set:"STP", name:"Vito, Thorn of the Dusk Rose", cost:"{2}{B}", rarity:"rare", type:"Legendary Creature — Vampire Cleric · 1/3", roles:["drain"],
+   text:"Whenever you gain life, target opponent loses that much life.\n{3}{B}{B}: Creatures you control gain lifelink until end of turn.",
+   why:"A cheaper Sanguine Bond. It combos with Exquisite Blood."},
+  {set:"STP", name:"Grave Pact", cost:"{1}{B}{B}{B}", rarity:"rare", type:"Enchantment", roles:["removal"],
+   text:"Whenever a creature you control dies, each other player sacrifices a creature.",
+   why:"Every sacrifice you make wipes a creature from each opponent. <b>The best removal engine for this deck.</b>"},
+  {set:"STP", name:"Dictate of Erebos", cost:"{3}{B}{B}", rarity:"rare", type:"Enchantment", roles:["removal"],
+   text:"Flash\nWhenever a creature you control dies, each opponent sacrifices a creature.",
+   why:"Grave Pact with flash. Cast it in response to a board wipe."},
+  {set:"STP", name:"Butcher of Malakir", cost:"{5}{B}{B}", rarity:"rare", type:"Creature — Vampire Warrior · 5/4", roles:["removal"],
+   text:"Flying\nWhenever Butcher of Malakir or another creature you control dies, each opponent sacrifices a creature.",
+   why:"Grave Pact on a flying body."},
+  {set:"STP", name:"Massacre Wurm", cost:"{3}{B}{B}{B}", rarity:"mythic", type:"Creature — Phyrexian Wurm · 6/5", roles:["removal","drain"],
+   text:"When Massacre Wurm enters the battlefield, creatures your opponents control get -2/-2 until end of turn.\nWhenever a creature an opponent controls dies, that player loses 2 life.",
+   why:"A one-sided sweeper. Each creature it kills is 3 life lost counting Sephiroth."},
+  {set:"STP", name:"Toxic Deluge", cost:"{2}{B}", rarity:"rare", type:"Sorcery", roles:["removal"],
+   text:"As an additional cost to cast this spell, pay X life.\nAll creatures get -X/-X until end of turn.",
+   why:"The best black board wipe. The life you pay comes back from the death triggers."},
+  {set:"STP", name:"Syr Konrad, the Grim", cost:"{3}{B}{B}", rarity:"uncommon", type:"Legendary Creature — Human Knight · 5/4", roles:["drain"],
+   text:"Whenever another creature dies, or a creature card is put into a graveyard from anywhere other than the battlefield, or a creature card leaves your graveyard, Syr Konrad, the Grim deals 1 damage to each opponent.\n{1}{B}: Each player mills a card.",
+   why:"Another deals-damage-on-every-death payoff that hits every opponent."},
+  {set:"STP", name:"Viscera Seer", cost:"{B}", rarity:"common", type:"Creature — Vampire Wizard · 1/1", roles:["fodder"],
+   text:"Sacrifice a creature: Scry 1.",
+   why:"The classic free sac outlet."},
+  {set:"STP", name:"Yawgmoth, Thran Physician", cost:"{2}{B}{B}", rarity:"mythic", type:"Legendary Creature — Human Cleric · 2/4", roles:["fodder","removal"],
+   text:"Protection from Humans\nPay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.\n{B}{B}, Discard a card: Proliferate.",
+   why:"Each sacrifice draws a card <b>and</b> shrinks an enemy creature. Sephiroth refunds the life."},
+  {set:"STP", name:"Skullclamp", cost:"{1}", rarity:"uncommon", type:"Artifact — Equipment", roles:["fodder"],
+   text:"Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+   why:"Put it on a 1-toughness token and it dies at once: two cards and a Sephiroth trigger for one mana."},
+  {set:"STP", name:"Bitterblossom", cost:"{1}{B}", rarity:"rare", type:"Kindred Enchantment — Faerie", roles:["fodder"],
+   text:"At the beginning of your upkeep, you lose 1 life and create a 1/1 black Faerie Rogue creature token with flying.",
+   why:"A token every turn for the sacrifice engine. The drain pays back the life."},
+  {set:"STP", name:"Deadly Dispute", cost:"{1}{B}", rarity:"common", type:"Instant", roles:["fodder","mana"],
+   text:"As an additional cost to cast this spell, sacrifice an artifact or creature.\nDraw two cards and create a Treasure token.",
+   why:"Two cards and it refunds its own mana."},
+  {set:"STP", name:"Reassembling Skeleton", cost:"{1}{B}", rarity:"uncommon", type:"Creature — Skeleton Warrior · 1/1", roles:["fodder","grave"],
+   text:"{1}{B}: Return Reassembling Skeleton from your graveyard to the battlefield tapped.",
+   why:"Fodder you can sacrifice every turn, forever."},
+  {set:"STP", name:"Bloodghast", cost:"{B}{B}", rarity:"rare", type:"Creature — Vampire Spirit · 2/1", roles:["fodder","grave"],
+   text:"Bloodghast can't block.\nBloodghast has haste as long as an opponent has 10 or less life.\nLandfall — Whenever a land you control enters, you may return Bloodghast from your graveyard to the battlefield.",
+   why:"Comes back for free every time you play a land."},
+  {set:"STP", name:"Animate Dead", cost:"{1}{B}", rarity:"uncommon", type:"Enchantment — Aura", roles:["grave"],
+   text:"Enchant creature card in a graveyard\nWhen Animate Dead enters the battlefield, if it's on the battlefield, it loses \"enchant creature card in a graveyard\" and gains \"enchant creature put onto the battlefield with Animate Dead.\" Return enchanted creature card to the battlefield under your control and attach Animate Dead to it. When Animate Dead leaves the battlefield, that creature's controller sacrifices it.\nEnchanted creature gets -1/-0.",
+   why:"Two-mana reanimation from <b>any graveyard</b>."},
+  {set:"STP", name:"Necromantic Selection", cost:"{4}{B}{B}{B}", rarity:"rare", type:"Sorcery", roles:["removal","grave"],
+   text:"Destroy all creatures, then return a creature card put into a graveyard this way to the battlefield under your control. It's a black Zombie in addition to its other colors and types. Exile Necromantic Selection.",
+   why:"Wipes the board, triggers Sephiroth on every death, and gives you the best creature that died."},
+  {set:"STP", name:"Mimic Vat", cost:"{3}", rarity:"rare", type:"Artifact", roles:["grave"],
+   text:"Imprint — Whenever a nontoken creature dies, you may exile that card. If you do, return each other card exiled with Mimic Vat to its owner's graveyard.\n{3}, {T}: Create a token that's a copy of a card exiled with Mimic Vat. It gains haste. Exile it at the beginning of the next end step.",
+   why:"Copies any creature that dies, including your opponents'. The token is exiled at end of turn, so sacrifice it to Sephiroth first for a card."},
+  {set:"STP", name:"Lightning Greaves", cost:"{2}", rarity:"uncommon", type:"Artifact — Equipment", roles:["protect"],
+   text:"Equipped creature has haste and shroud.\nEquip {0}",
+   why:"Free to move onto Sephiroth. He attacks the turn he comes down and can't be targeted."},
+  {set:"STP", name:"Swiftfoot Boots", cost:"{2}", rarity:"uncommon", type:"Artifact — Equipment", roles:["protect"],
+   text:"Equipped creature has hexproof and haste.\nEquip {1}",
+   why:"Like Greaves, but you can still target Sephiroth yourself, for example with Undying Evil."},
+  {set:"STP", name:"Darksteel Plate", cost:"{3}", rarity:"rare", type:"Artifact — Equipment", roles:["protect"],
+   text:"Indestructible\nEquipped creature has indestructible.\nEquip {2}",
+   why:"Makes Sephiroth survive destroy effects and your own Toxic Deluge or Crux of Fate."},
+  {set:"STP", name:"Feign Death", cost:"{B}", rarity:"common", type:"Instant", roles:["protect"],
+   text:"Until end of turn, target creature gains \"When this creature dies, return it to the battlefield tapped under its owner's control.\"",
+   why:"Saves Sephiroth from a wipe. He comes back and his enter trigger sacrifices again."},
+  {set:"STP", name:"Supernatural Stamina", cost:"{B}", rarity:"common", type:"Instant", roles:["protect"],
+   text:"Until end of turn, target creature gets +2/+0 and gains \"When this creature dies, return it to the battlefield tapped under its owner's control.\"",
+   why:"The same save as Feign Death, and it can also win a combat."},
+  {set:"STP", name:"Sol Ring", cost:"{1}", rarity:"uncommon", type:"Artifact", roles:["mana"],
+   text:"{T}: Add {C}{C}.",
+   why:"The best mana rock in Commander."},
+  {set:"STP", name:"Arcane Signet", cost:"{2}", rarity:"common", type:"Artifact", roles:["mana"],
+   text:"{T}: Add one mana of any color in your commander's color identity.",
+   why:"A two-mana rock that makes black."},
+  {set:"STP", name:"Phyrexian Altar", cost:"{3}", rarity:"rare", type:"Artifact", roles:["mana","fodder"],
+   text:"Sacrifice a creature: Add one mana of any color.",
+   why:"<b>Every sacrifice becomes mana.</b> A free outlet that pays you back."},
+  {set:"STP", name:"Ashnod's Altar", cost:"{3}", rarity:"uncommon", type:"Artifact", roles:["mana","fodder"],
+   text:"Sacrifice a creature: Add {C}{C}.",
+   why:"Two mana per sacrifice. Turn a board of tokens into a huge X spell."},
+  {set:"STP", name:"Cabal Coffers", cost:"", rarity:"uncommon", type:"Land", roles:["mana"],
+   text:"{2}, {T}: Add {B} for each Swamp you control.",
+   why:"The biggest mana land in mono-black. With Urborg or Crypt Ghast it gets even bigger."},
+  {set:"STP", name:"Urborg, Tomb of Yawgmoth", cost:"", rarity:"rare", type:"Legendary Land", roles:["mana"],
+   text:"Each land is a Swamp in addition to its other land types.",
+   why:"Makes your utility lands count as Swamps for Cabal Coffers, Crypt Ghast and Liliana."},
+  {set:"STP", name:"Nirkana Revenant", cost:"{4}{B}{B}", rarity:"mythic", type:"Creature — Vampire Shade · 4/4", roles:["mana"],
+   text:"Whenever you tap a Swamp for mana, add an additional {B}.\n{B}: Nirkana Revenant gets +1/+1 until end of turn.",
+   why:"A second Crypt Ghast that can pump itself with all that mana."},
+  {set:"STP", name:"Culling the Weak", cost:"{B}", rarity:"common", type:"Instant", roles:["mana","fodder"],
+   text:"As an additional cost to cast this spell, sacrifice a creature.\nAdd {B}{B}{B}{B}.",
+   why:"A death trigger and a mana burst in one."},
+  {set:"STP", name:"Pitiless Plunderer", cost:"{3}{B}", rarity:"uncommon", type:"Creature — Human Pirate · 1/4", roles:["mana"],
+   text:"Whenever another creature you control dies, create a Treasure token.",
+   why:"Each sacrifice gives you a Treasure, so the engine pays for itself."},
+  {set:"STP", name:"Black Market Connections", cost:"{2}{B}", rarity:"rare", type:"Enchantment", roles:["mana","fodder"],
+   text:"At the beginning of your precombat main phase, choose one or more —\n• Sell Contraband — Create a Treasure token. You lose 1 life.\n• Buy Information — Draw a card. You lose 2 life.\n• Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose 3 life.",
+   why:"Mana, cards and fodder every turn, paid for with the life Sephiroth drains."}
 ];
 
-const state = {role:"all", set:"all"};
-try{ const s = JSON.parse(localStorage.getItem("seph-filter")||"null"); if(s){ Object.assign(state,s); } }catch(e){}
+const state = {role:"all", set:"all", q:""};
+try{ const s = JSON.parse(localStorage.getItem("seph-filter")||"null"); if(s){ state.role=s.role||"all"; state.set=SETS[s.set]?s.set:"all"; } }catch(e){}
 
 function pips(cost){
   return (cost.match(/\{[^}]+\}/g)||[]).map(t=>{
     const v=t.slice(1,-1);
     const cls = v==="B"?"B":v==="U"?"U":"G";
-    const label = v==="B"?"":v==="U"?"":v;
+    const label = (v==="B"||v==="U")?"":v;
     const name = v==="B"?"black mana":v==="U"?"blue mana":v+" generic mana";
     return `<span class="pip ${cls}" title="${name}" aria-label="${name}">${label}</span>`;
   }).join("");
 }
 function scry(name){
-  const front = name.split(" // ")[0];
-  return "https://scryfall.com/search?q=" + encodeURIComponent('!"'+front+'"');
+  return "https://scryfall.com/search?q=" + encodeURIComponent('!"'+name.split(" // ")[0]+'"');
 }
 function cardHTML(c){
+  const s = SETS[c.set];
   const rl = c.rarityLabel || (c.rarity[0].toUpperCase()+c.rarity.slice(1));
-  const setName = c.setLabel || (SETS[c.set].name + " (" + c.set + ")");
-  return `<article class="card">
+  const setName = c.setLabel || (s.staple ? "Staple · many printings" : s.name + " (" + c.set + ")");
+  return `<article class="card" style="--c:var(${s.c})">
     <div class="top"><h3>${c.name}</h3><span class="cost">${pips(c.cost)}</span></div>
+    <div class="meta"><span class="setchip"><i></i>${setName}</span><span class="rar ${c.rarity}">${rl}</span></div>
     <div class="meta"><span>${c.type}</span></div>
-    <div class="meta"><span class="rar ${c.rarity}">${rl}</span><span>${setName}</span></div>
     <div class="tags">${c.roles.map(r=>`<span class="tag">${ROLES[r]}</span>`).join("")}</div>
     <p class="rules">${c.text.replace(/</g,"&lt;")}</p>
     <p class="why">${c.why}</p>
@@ -303,31 +606,40 @@ function cardHTML(c){
     <a class="img-link" href="${scry(c.name)}" target="_blank" rel="noopener">View card image on Scryfall ↗</a>
   </article>`;
 }
-function chips(el, opts, key){
+function chips(el, opts, key, colored){
   Object.entries(opts).forEach(([k,label])=>{
     const b=document.createElement("button");
-    b.className="chip"; b.type="button"; b.textContent=label; b.dataset.k=k;
+    b.className="chip"; b.type="button"; b.dataset.k=k;
+    if(colored && SETS[k]){ b.style.setProperty("--c",`var(${SETS[k].c})`); b.innerHTML=`<i></i>${label}`; } else b.textContent=label;
     b.addEventListener("click",()=>{ state[key]=k; save(); render(); });
     el.appendChild(b);
   });
 }
-function save(){ try{ localStorage.setItem("seph-filter",JSON.stringify(state)); }catch(e){} }
+function save(){ try{ localStorage.setItem("seph-filter",JSON.stringify({role:state.role,set:state.set})); }catch(e){} }
 function render(){
   document.querySelectorAll("#roleFilter .chip").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.k===state.role)));
   document.querySelectorAll("#setFilter .chip").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.k===state.set)));
+  const q = state.q.trim().toLowerCase();
   const out=[]; let n=0;
   Object.entries(SETS).forEach(([code,s])=>{
     if(state.set!=="all" && state.set!==code) return;
-    const list = CARDS.filter(c=>c.set===code && (state.role==="all"||c.roles.includes(state.role)));
+    const list = CARDS.filter(c=>c.set===code && (state.role==="all"||c.roles.includes(state.role)) && (!q || (c.name+" "+c.text).toLowerCase().includes(q)));
     n+=list.length;
-    out.push(`<section class="set"><div class="sethead"><h2>${s.name}</h2><span class="code">${s.code}</span><p>${s.blurb}</p></div>
-      ${list.length?`<div class="grid">${list.map(cardHTML).join("")}</div>`:`<p class="empty">No ${ROLES[state.role]?.toLowerCase()} cards from this set on the list.</p>`}</section>`);
+    if(!list.length && (q || state.role!=="all") && state.set==="all") return;
+    const head = s.staple
+      ? `<div class="divider"><span class="eyebrow">Separate list</span><h2>Beyond these sets</h2></div>`
+      : "";
+    out.push(`${head}<section class="set" style="--c:var(${s.c})"><div class="sethead"><h2>${s.name}</h2><span class="code">${s.code}</span><p>${s.blurb}</p></div>
+      ${list.length?`<div class="grid">${list.map(cardHTML).join("")}</div>`:`<p class="empty">Nothing from this set matches.</p>`}</section>`);
   });
-  document.getElementById("sections").innerHTML=out.join("");
+  document.getElementById("sections").innerHTML = out.join("") || `<p class="empty">No cards match. Try a different role or clear the search.</p>`;
   document.getElementById("count").textContent = n + (n===1?" card":" cards");
 }
+const setLabels = {all:"All sets"}; Object.entries(SETS).forEach(([k,s])=>setLabels[k]= s.staple ? "Staples" : s.name);
 chips(document.getElementById("roleFilter"), {all:"All", ...ROLES}, "role");
-chips(document.getElementById("setFilter"), {all:"All sets", FIN:"Final Fantasy", FRA:"Reality Fracture", ECL:"Lorwyn Eclipsed"}, "set");
+chips(document.getElementById("setFilter"), setLabels, "set", true);
+document.getElementById("legend").innerHTML = Object.entries(SETS).map(([k,s])=>`<span class="swatch" style="--c:var(${s.c})"><i></i>${s.staple?"Staples":s.name}<b>${s.code}</b></span>`).join("");
+document.getElementById("q").addEventListener("input",e=>{ state.q=e.target.value; render(); });
 document.querySelectorAll("[data-cost]").forEach(el=>el.innerHTML=pips(el.dataset.cost));
 render();
 </script>
