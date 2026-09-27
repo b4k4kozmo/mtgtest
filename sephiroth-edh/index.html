@@ -1,0 +1,333 @@
+<title>Sephiroth's Reunion List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f3f2f5; --surface:#ffffff; --ink:#1b1a22; --muted:#5d5a6b; --line:#dcd9e3;
+  --accent:#3d7f78; --accent-soft:#e1efec; --wing:#6c6780;
+  --c-common:#2b2a30; --c-uncommon:#7d8a99; --c-rare:#b08a2e; --c-mythic:#c2502a;
+  --pip-b:#2c2833; --pip-b-ink:#e9e4f2; --pip-u:#2f6fb0; --pip-g:#cfccd6; --pip-g-ink:#1b1a22;
+  --warn-bg:#fbf1e2; --warn-ink:#7a4d12;
+  --display:"Marcellus","Palatino Linotype",Georgia,serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#121117; --surface:#1b1a22; --ink:#ecebf2; --muted:#a19eb0; --line:#302e3a;
+    --accent:#7cc4b8; --accent-soft:#1f302e; --wing:#a39fb6;
+    --c-common:#cfcbd8; --c-uncommon:#9fb0c2; --c-rare:#d9b45a; --c-mythic:#e97a52;
+    --pip-b:#0b0a0e; --pip-b-ink:#e9e4f2; --pip-g:#3a3846; --pip-g-ink:#ecebf2;
+    --warn-bg:#2d2416; --warn-ink:#e8c48a;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#121117; --surface:#1b1a22; --ink:#ecebf2; --muted:#a19eb0; --line:#302e3a;
+  --accent:#7cc4b8; --accent-soft:#1f302e; --wing:#a39fb6;
+  --c-common:#cfcbd8; --c-uncommon:#9fb0c2; --c-rare:#d9b45a; --c-mythic:#e97a52;
+  --pip-b:#0b0a0e; --pip-b-ink:#e9e4f2; --pip-g:#3a3846; --pip-g-ink:#ecebf2;
+  --warn-bg:#2d2416; --warn-ink:#e8c48a;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;padding-inline:16px;padding-block:28px 56px}
+.wrap{max-width:1120px;margin:0 auto;display:grid;gap:36px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.1;letter-spacing:.01em}
+h2{font-size:26px}
+p{margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.lede{color:var(--muted);max-width:66ch;font-size:16px}
+
+/* commander */
+.cmdr{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow:hidden}
+.face{padding:22px;display:grid;gap:10px;align-content:start}
+.face + .face{border-left:1px solid var(--line)}
+.face .ttl{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.face h3{font-size:22px}
+.typeline{font-size:13px;color:var(--muted)}
+.rules{white-space:pre-line}
+.pt{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.clock{display:grid;gap:12px}
+.clock-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tick{border:1px solid var(--line);border-radius:4px;padding:10px;background:var(--surface);display:grid;gap:2px}
+.tick b{font-family:var(--mono);font-size:20px;color:var(--wing)}
+.tick:last-child{border-color:var(--accent);background:var(--accent-soft)}
+.tick:last-child b{color:var(--accent)}
+.tick span{font-size:13px;color:var(--muted)}
+
+/* filters */
+.bar{display:flex;flex-wrap:wrap;gap:18px;align-items:center;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding-block:10px;z-index:2;border-bottom:1px solid var(--line)}
+.group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.group .eyebrow{margin-right:4px}
+.chip{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.count{font-size:13px;color:var(--muted);margin-left:auto}
+
+/* sections + cards */
+section.set{display:grid;gap:16px}
+.sethead{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.sethead .code{font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);padding:1px 6px;border-radius:3px}
+.sethead p{color:var(--muted);font-size:14px;flex-basis:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:10px;align-content:start}
+.card .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.card h3{font-size:19px;line-height:1.25}
+.cost{display:inline-flex;gap:3px;flex-shrink:0;padding-top:2px}
+.pip{width:20px;height:20px;border-radius:50%;display:inline-grid;place-items:center;font-family:var(--mono);font-size:11px;line-height:1}
+.pip.B{background:var(--pip-b);color:var(--pip-b-ink);box-shadow:inset 0 0 0 1px var(--wing)}
+.pip.U{background:var(--pip-u);color:#fff}
+.pip.G{background:var(--pip-g);color:var(--pip-g-ink)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:12.5px;color:var(--muted)}
+.rar{display:inline-flex;align-items:center;gap:5px;font-weight:600}
+.rar::before{content:"";width:9px;height:9px;transform:rotate(45deg);background:currentColor;border-radius:1px}
+.rar.common{color:var(--c-common)} .rar.uncommon{color:var(--c-uncommon)} .rar.rare{color:var(--c-rare)} .rar.mythic{color:var(--c-mythic)}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;font-weight:600;padding:2px 7px;border-radius:3px;background:var(--accent-soft);color:var(--accent)}
+.card .rules{font-size:14px;border-left:2px solid var(--line);padding-left:10px}
+.why{font-size:14px}
+.why b{font-weight:600}
+.note{font-size:13px;background:var(--warn-bg);color:var(--warn-ink);padding:8px 10px;border-radius:4px}
+.img-link{font-size:13px;font-weight:500;text-decoration:none;justify-self:start}
+.img-link:hover{text-decoration:underline}
+.empty{color:var(--muted);font-size:14px}
+
+.callout{border:1px solid var(--line);border-radius:6px;padding:18px;background:var(--surface);display:grid;gap:8px}
+.callout ul{margin:0;padding-left:18px;display:grid;gap:4px}
+footer{font-size:13px;color:var(--muted);display:grid;gap:8px}
+footer ul{margin:0;padding-left:18px}
+
+@media (max-width:720px){
+  .cmdr{grid-template-columns:1fr}
+  .face + .face{border-left:0;border-top:1px solid var(--line)}
+  .clock-row{grid-template-columns:repeat(2,1fr)}
+  .count{margin-left:0;flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:12px">
+    <span class="eyebrow">Commander deck notes · Mono-black</span>
+    <h1>Sephiroth's Reunion List</h1>
+    <p class="lede">Cards from Final Fantasy, Reality Fracture and Lorwyn Eclipsed that feed Sephiroth, Fabled SOLDIER: removal that kills other players' creatures, drain and lifegain payoffs, sacrifice fodder, and ways to bring creatures back from graveyards. Final Fantasy gets the most slots.</p>
+  </header>
+
+  <div class="cmdr" aria-label="Commander">
+    <div class="face">
+      <span class="eyebrow">Front face</span>
+      <div class="ttl"><h3>Sephiroth, Fabled SOLDIER</h3><span class="cost" data-cost="{2}{B}"></span></div>
+      <div class="meta"><span class="typeline">Legendary Creature — Human Avatar Soldier</span><span class="rar mythic">Mythic</span><span>Final Fantasy (FIN)</span></div>
+      <p class="rules">Whenever Sephiroth enters or attacks, you may sacrifice another creature. If you do, draw a card.
+Whenever another creature dies, target opponent loses 1 life and you gain 1 life. If this is the fourth time this ability has resolved this turn, transform Sephiroth.</p>
+      <span class="pt">3 / 3</span>
+    </div>
+    <div class="face">
+      <span class="eyebrow">Back face</span>
+      <div class="ttl"><h3>Sephiroth, One-Winged Angel</h3></div>
+      <div class="meta"><span class="typeline">Legendary Creature — Human Avatar Soldier</span></div>
+      <p class="rules">Flying
+Super Nova — As this creature transforms into Sephiroth, One-Winged Angel, you get an emblem with "Whenever a creature dies, target opponent loses 1 life and you gain 1 life."
+Whenever Sephiroth attacks, you may sacrifice any number of other creatures. If you do, draw that many cards.</p>
+      <span class="pt">5 / 5</span>
+    </div>
+  </div>
+
+  <div class="clock">
+    <span class="eyebrow">The transform clock: any creature dying counts, yours or theirs</span>
+    <div class="clock-row">
+      <div class="tick"><b>1</b><span>Drain 1</span></div>
+      <div class="tick"><b>2</b><span>Drain 1</span></div>
+      <div class="tick"><b>3</b><span>Drain 1</span></div>
+      <div class="tick"><b>4</b><span>Transform. The emblem stays even if Sephiroth later dies.</span></div>
+    </div>
+  </div>
+
+  <div class="bar" role="toolbar" aria-label="Filter cards">
+    <div class="group" id="roleFilter"><span class="eyebrow">Role</span></div>
+    <div class="group" id="setFilter"><span class="eyebrow">Set</span></div>
+    <span class="count" id="count"></span>
+  </div>
+
+  <div id="sections" style="display:grid;gap:40px"></div>
+
+  <div class="callout">
+    <h2>Before you sleeve these up</h2>
+    <ul>
+      <li><b>Color identity:</b> Fabled SOLDIER is mono-black, so every card here is black or colorless. Sephiroth, Planet's Heir ({4}{U}{B}) is a different commander and can't go in this deck.</li>
+      <li><b>Casting spells from graveyards:</b> none of these three sets has a black card that recasts instants or sorceries from a graveyard. Reality Fracture's Stingcaster Mage does it, but it's red. For spell recursion you'd need older black cards.</li>
+      <li><b>Other people's graveyards:</b> Ardyn is the standout here. It copies creatures from any graveyard every turn. The Darkness Crystal steals opponents' dead creatures too.</li>
+      <li><b>Card images:</b> card image hosts were blocked from where this page was built, so each card links to its Scryfall page for the full image.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <span class="eyebrow">Sources for card text</span>
+    <ul>
+      <li>Scryfall, Gatherer and retailer listings for FIN, FRA, FRC, ECL and ECC cards, found by web search</li>
+      <li><a href="https://magic.wizards.com/en/news/feature/reality-fracture-release-notes">Reality Fracture release notes</a> · <a href="https://www.tcgplayer.com/content/article/Reality-Fracture-Limited-Magic-The-Gathering-Set-Review-Black/b252c861-ba3f-41e2-b78f-44143a1b7356/">TCGplayer black set review</a> · <a href="https://www.coolstuffinc.com/a/juliansison-seo-01132026-best-black-cards-for-commander-from-lorwyn-eclipsed">CoolStuffInc: best black Lorwyn Eclipsed cards</a></li>
+    </ul>
+    <p>Rules text was gathered from search results rather than read straight from a card database. Check the Scryfall link before buying.</p>
+  </footer>
+</div>
+
+<script>
+const SETS = {
+  FIN:{name:"Final Fantasy", code:"FIN", blurb:"The core of the list. Cheap black removal, drain payoffs and recursion printed alongside Sephiroth himself."},
+  FRA:{name:"Reality Fracture", code:"FRA / FRC", blurb:"Released October 2026. Efficient removal, reanimation, a free sacrifice outlet, and a precon angel that keeps your creatures coming back."},
+  ECL:{name:"Lorwyn Eclipsed", code:"ECL / ECC", blurb:"Token makers, drain engines and a mass reanimation spell."}
+};
+const ROLES = {removal:"Removal", drain:"Drain & lifegain", fodder:"Fodder & sac outlets", grave:"Graveyard"};
+
+const CARDS = [
+  // ---------- Final Fantasy ----------
+  {set:"FIN", name:"Sephiroth's Intervention", cost:"{3}{B}", rarity:"common", type:"Instant", roles:["removal","drain"],
+   text:"Destroy target creature. You gain 2 life.",
+   why:"Unconditional instant-speed kill that also gains life. The kill triggers Sephiroth for another drain."},
+  {set:"FIN", name:"Vayne's Treachery", cost:"{1}{B}", rarity:"common", type:"Instant", roles:["removal","fodder"],
+   text:"Kicker—Sacrifice an artifact or creature.\nTarget creature gets -2/-2 until end of turn. If this spell was kicked, that creature gets -6/-6 until end of turn instead.",
+   why:"Kicked with a creature, it counts as <b>two deaths</b> for two mana: your fodder and their creature. Halfway to transforming."},
+  {set:"FIN", name:"Overkill", cost:"{2}{B}", rarity:"uncommon", type:"Instant", roles:["removal"],
+   text:"Target creature gets -0/-9999 until end of turn.",
+   why:"Kills almost anything. Lowering toughness gets around indestructible and regeneration."},
+  {set:"FIN", name:"Cornered by Black Mages", cost:"{1}{B}{B}", rarity:"uncommon", type:"Sorcery", roles:["removal","fodder"],
+   text:"Target opponent sacrifices a creature of their choice. Create a 0/1 black Wizard creature token with \"Whenever you cast a noncreature spell, this token deals 1 damage to each opponent.\"",
+   why:"Edict plus a body you can feed to Sephiroth's attack trigger later."},
+  {set:"FIN", name:"Poison the Waters", cost:"{1}{B}", rarity:"uncommon", type:"Sorcery", roles:["removal"],
+   text:"Choose one —\n• All creatures get -1/-1 until end of turn.\n• Target player reveals their hand. You choose an artifact or creature card from it. That player discards that card.",
+   why:"Against token decks the first mode can trigger Sephiroth four-plus times at once. Your own 1/1s dying counts too."},
+  {set:"FIN", name:"Gaius van Baelsar", cost:"{2}{B}{B}", rarity:"uncommon", type:"Legendary Creature — Human Soldier", roles:["removal"],
+   text:"When Gaius van Baelsar enters, choose one —\n• Each player sacrifices a creature token of their choice.\n• Each player sacrifices a nontoken creature of their choice.\n• Each player sacrifices an enchantment of their choice.",
+   why:"In a four-player game this is up to four deaths from one card: an instant transform. Pick the mode where you have cheap fodder and they don't."},
+  {set:"FIN", name:"Qutrub Forayer", cost:"{2}{B}", rarity:"common", type:"Creature — Zombie Horror · 3/2", roles:["removal","fodder"],
+   text:"When this creature enters, choose one —\n• Destroy target creature that was dealt damage this turn.\n• Exile up to two target cards from a single graveyard.",
+   why:"Cleans up after combat, or exiles an opponent's reanimation targets. Then it's a body to sacrifice."},
+  {set:"FIN", name:"Summon: Anima", cost:"{4}{B}{B}", rarity:"uncommon", type:"Enchantment Creature — Saga Horror · 4/4", roles:["removal","drain"],
+   text:"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)\nI, II, III — Pain — You draw a card and you lose 1 life.\nIV — Oblivion — Each opponent sacrifices a creature of their choice and loses 3 life.",
+   why:"Three cards, then an edict on every opponent. The saga sacrificing itself is one more death trigger."},
+  {set:"FIN", name:"Al Bhed Salvagers", cost:"{2}{B}", rarity:"uncommon", type:"Creature — Human Artificer Warrior · 2/3", roles:["drain"],
+   text:"Whenever this creature or another creature or artifact you control dies, target opponent loses 1 life and you gain 1 life.",
+   why:"A second Sephiroth trigger on every one of your deaths. It also counts Treasures and other artifacts going to the graveyard."},
+  {set:"FIN", name:"Vincent Valentine // Galian Beast", cost:"{2}{B}{B}", rarity:"rare", type:"Legendary Creature — Assassin · 2/2 (transforms)", roles:["drain"],
+   text:"Whenever a creature an opponent controls dies, put a number of +1/+1 counters on Vincent Valentine equal to that creature's power.\nWhenever Vincent Valentine attacks, you may transform it.\nGalian Beast: Trample, lifelink. When Galian Beast dies, return it to the battlefield tapped.",
+   why:"Grows off every creature your removal kills, then turns into a big lifelink trampler that comes back when it dies."},
+  {set:"FIN", name:"Undercity Dire Rat", cost:"{1}{B}", rarity:"common", type:"Creature — Rat · 2/2", roles:["fodder"],
+   text:"Rat Tail — When this creature dies, create a Treasure token.",
+   why:"Ideal fodder. Sacrificing it draws a card from Sephiroth and pays you back a mana."},
+  {set:"FIN", name:"Ardyn, the Usurper", cost:"{5}{B}{B}{B}", rarity:"rare", type:"Legendary Creature — Elder Human Noble · 4/4", roles:["grave","drain"],
+   text:"Demons you control have menace, lifelink, and haste.\nStarscourge — At the beginning of combat on your turn, exile up to one target creature card from a graveyard. If you exiled a card this way, create a token that's a copy of that card, except it's a 5/5 black Demon.",
+   why:"<b>Pulls from any graveyard</b>, including opponents'. Every turn you get a hasty lifelink 5/5 copy of the best creature anyone has lost, and your removal keeps filling those graveyards."},
+  {set:"FIN", name:"The Darkness Crystal", cost:"{2}{B}{B}", rarity:"rare", type:"Legendary Artifact", roles:["drain","grave"],
+   text:"Black spells you cast cost {1} less to cast.\nIf a nontoken creature an opponent controls would die, instead exile it and you gain 2 life.\n{4}{B}{B}, {T}: Put target creature card exiled with The Darkness Crystal onto the battlefield tapped under your control with two additional +1/+1 counters on it.",
+   why:"Steals opponents' dead creatures and gains 2 life for each one.",
+   note:"Trade-off: opponents' nontoken creatures are exiled instead of dying, so those no longer trigger Sephiroth. Your own creatures still do."},
+  {set:"FIN", name:"Shambling Cie'th", cost:"{2}{B}", rarity:"uncommon", type:"Creature — Mutant Horror · 3/3", roles:["grave","fodder"],
+   text:"This creature enters tapped.\nWhenever you cast a noncreature spell, you may pay {B}. If you do, return this card from your graveyard to your hand.",
+   why:"Fodder that keeps coming back. Sacrifice it, cast a removal spell, pay {B}, and it's back in hand."},
+
+  // ---------- Reality Fracture ----------
+  {set:"FRA", name:"Vraska's Final Mercy", cost:"{B}{B}", rarity:"rare", type:"Sorcery", roles:["removal"],
+   text:"Choose one —\n• You lose 2 life. Destroy target creature or planeswalker.\n• You lose 2 life. Empower Jace 6. (Put six loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")",
+   why:"Two-mana hard removal that also hits planeswalkers. The drain triggers win back the life you pay."},
+  {set:"FRA", name:"Multiply by Zero", cost:"{1}{B}", rarity:"uncommon", type:"Instant", roles:["removal"],
+   text:"Target creature has base power and toughness 0/0 until end of turn.",
+   why:"Two-mana instant that kills most creatures. It misses creatures with +1/+1 counters or anthem boosts."},
+  {set:"FRA", name:"Loot, the Anomaly", cost:"{2}{B}", rarity:"uncommon", type:"Legendary Creature — Beast Horror", roles:["fodder"],
+   text:"If Loot's power is negative, he assigns combat damage as though his power were positive.\nThreshold — Sacrifice another creature or planeswalker: Loot gets -2/-0 until end of turn. Activate only if there are seven or more cards in your graveyard.",
+   why:"A <b>free sacrifice outlet</b> with no once-per-turn limit. With a few tokens out you can sacrifice four creatures in response to removal and transform Sephiroth right away."},
+  {set:"FRA", name:"Rewrite Regrets", cost:"{3}{B}", rarity:"uncommon", type:"Sorcery", roles:["grave"],
+   text:"Return target creature or planeswalker card with mana value 6 or less from your graveyard to the battlefield. Empower Jace 2.",
+   why:"Brings back whatever you sacrificed, even Gaius or Summon: Anima to repeat their enter effects."},
+  {set:"FRA", name:"Liliana the Repentant", cost:"{1}{B}", rarity:"uncommon", type:"Legendary Creature — Human Warlock · 2/2", roles:["grave"],
+   text:"Whenever another creature or planeswalker you control enters, mill two cards.\nExhaust — {5}{B}: Return target creature or planeswalker card from your graveyard to the battlefield. Put a +1/+1 counter on Liliana. Activate only as a sorcery.",
+   why:"Fills your graveyard quickly, which also turns on Loot's threshold, and reanimates your best creature once."},
+  {set:"FRA", name:"Avacyn, Angel of Horror", cost:"{5}{B}{B}{B}", rarity:"mythic", rarityLabel:"Precon commander", setLabel:"Reality Fracture Commander (FRC)", type:"Legendary Creature — Angel · 8/8", roles:["grave","fodder"],
+   text:"Flying, deathtouch\nWhenever Avacyn or another nontoken creature you control dies, return that card to the battlefield under your control at the beginning of the next end step.",
+   why:"Everything you sacrifice comes back at end of turn, so you can sacrifice your whole board to Sephiroth's attack trigger, draw that many, and get it all back."},
+
+  // ---------- Lorwyn Eclipsed ----------
+  {set:"ECL", name:"Grave Venerations", cost:"{3}{B}", rarity:"rare", setLabel:"Lorwyn Eclipsed Commander (ECC)", type:"Enchantment", roles:["drain","grave"],
+   text:"When this enchantment enters, you become the monarch.\nAt the beginning of your end step, if you're the monarch, return up to one target creature card from your graveyard to your hand.\nWhenever a creature you control dies, each opponent loses 1 life and you gain 1 life.",
+   why:"Drains <b>every</b> opponent, not just one, stacked on top of Sephiroth. The monarch draws you extra cards and it returns a creature to your hand each turn."},
+  {set:"ECL", name:"Bitterbloom Bearer", cost:"{B}{B}", rarity:"mythic", type:"Creature — Faerie Rogue · 1/1", roles:["fodder"],
+   text:"Flash\nFlying\nAt the beginning of your upkeep, you lose 1 life and create a 1/1 blue and black Faerie creature token with flying.",
+   why:"A free sacrifice body every turn. The drain triggers more than make up the 1 life."},
+  {set:"ECL", name:"Boggart Mischief", cost:"{2}{B}", rarity:"uncommon", type:"Enchantment", roles:["fodder","drain"],
+   text:"When this enchantment enters, you may blight 1. If you do, create two 1/1 black and red Goblin creature tokens. (To blight 1, put a -1/-1 counter on a creature you control.)\nWhenever a Goblin creature you control dies, each opponent loses 1 life and you gain 1 life.",
+   why:"Two sacrifice bodies that each drain the whole table when they die. Put the blight counter on a creature you plan to sacrifice anyway."},
+  {set:"ECL", name:"Blight Rot", cost:"{2}{B}", rarity:"common", type:"Instant", roles:["removal"],
+   text:"Put four -1/-1 counters on target creature.",
+   why:"Instant removal that gets around indestructible and shrinks a big creature permanently."},
+  {set:"ECL", name:"Nameless Inversion", cost:"{1}{B}", rarity:"uncommon", type:"Kindred Instant — Shapeshifter", roles:["removal"],
+   text:"Changeling (This card is every creature type.)\nTarget creature gets +3/-3 and loses all creature types until end of turn.",
+   why:"Cheap instant that kills most utility creatures and mana dorks."},
+  {set:"ECL", name:"Bloodline Bidding", cost:"{6}{B}{B}", rarity:"rare", type:"Sorcery", roles:["grave"],
+   text:"Convoke\nChoose a creature type. Return all creature cards of the chosen type from your graveyard to the battlefield.",
+   why:"Convoke lets your tokens pay most of the cost. A graveyard full of sacrificed creatures comes back at once. Sephiroth is a Human, and so are Ardyn, Gaius and Al Bhed Salvagers."},
+  {set:"ECL", name:"Dawnhand Dissident", cost:"{B}", rarity:"rare", type:"Creature — Elf Warlock · 1/2", roles:["grave"],
+   text:"{T}, Blight 1: Surveil 1.\n{T}, Blight 2: Exile target card from a graveyard.\nDuring your turn, you may cast creature spells from among cards you own exiled with this creature by removing three counters from among creatures you control in addition to paying their other costs.",
+   why:"Lets you <b>cast your own creatures again</b> after they die. It can also exile a card from an opponent's graveyard to shut down their recursion."}
+];
+
+const state = {role:"all", set:"all"};
+try{ const s = JSON.parse(localStorage.getItem("seph-filter")||"null"); if(s){ Object.assign(state,s); } }catch(e){}
+
+function pips(cost){
+  return (cost.match(/\{[^}]+\}/g)||[]).map(t=>{
+    const v=t.slice(1,-1);
+    const cls = v==="B"?"B":v==="U"?"U":"G";
+    const label = v==="B"?"":v==="U"?"":v;
+    const name = v==="B"?"black mana":v==="U"?"blue mana":v+" generic mana";
+    return `<span class="pip ${cls}" title="${name}" aria-label="${name}">${label}</span>`;
+  }).join("");
+}
+function scry(name){
+  const front = name.split(" // ")[0];
+  return "https://scryfall.com/search?q=" + encodeURIComponent('!"'+front+'"');
+}
+function cardHTML(c){
+  const rl = c.rarityLabel || (c.rarity[0].toUpperCase()+c.rarity.slice(1));
+  const setName = c.setLabel || (SETS[c.set].name + " (" + c.set + ")");
+  return `<article class="card">
+    <div class="top"><h3>${c.name}</h3><span class="cost">${pips(c.cost)}</span></div>
+    <div class="meta"><span>${c.type}</span></div>
+    <div class="meta"><span class="rar ${c.rarity}">${rl}</span><span>${setName}</span></div>
+    <div class="tags">${c.roles.map(r=>`<span class="tag">${ROLES[r]}</span>`).join("")}</div>
+    <p class="rules">${c.text.replace(/</g,"&lt;")}</p>
+    <p class="why">${c.why}</p>
+    ${c.note?`<p class="note">${c.note}</p>`:""}
+    <a class="img-link" href="${scry(c.name)}" target="_blank" rel="noopener">View card image on Scryfall ↗</a>
+  </article>`;
+}
+function chips(el, opts, key){
+  Object.entries(opts).forEach(([k,label])=>{
+    const b=document.createElement("button");
+    b.className="chip"; b.type="button"; b.textContent=label; b.dataset.k=k;
+    b.addEventListener("click",()=>{ state[key]=k; save(); render(); });
+    el.appendChild(b);
+  });
+}
+function save(){ try{ localStorage.setItem("seph-filter",JSON.stringify(state)); }catch(e){} }
+function render(){
+  document.querySelectorAll("#roleFilter .chip").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.k===state.role)));
+  document.querySelectorAll("#setFilter .chip").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.k===state.set)));
+  const out=[]; let n=0;
+  Object.entries(SETS).forEach(([code,s])=>{
+    if(state.set!=="all" && state.set!==code) return;
+    const list = CARDS.filter(c=>c.set===code && (state.role==="all"||c.roles.includes(state.role)));
+    n+=list.length;
+    out.push(`<section class="set"><div class="sethead"><h2>${s.name}</h2><span class="code">${s.code}</span><p>${s.blurb}</p></div>
+      ${list.length?`<div class="grid">${list.map(cardHTML).join("")}</div>`:`<p class="empty">No ${ROLES[state.role]?.toLowerCase()} cards from this set on the list.</p>`}</section>`);
+  });
+  document.getElementById("sections").innerHTML=out.join("");
+  document.getElementById("count").textContent = n + (n===1?" card":" cards");
+}
+chips(document.getElementById("roleFilter"), {all:"All", ...ROLES}, "role");
+chips(document.getElementById("setFilter"), {all:"All sets", FIN:"Final Fantasy", FRA:"Reality Fracture", ECL:"Lorwyn Eclipsed"}, "set");
+document.querySelectorAll("[data-cost]").forEach(el=>el.innerHTML=pips(el.dataset.cost));
+render();
+</script>
