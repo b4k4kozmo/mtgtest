@@ -332,7 +332,7 @@
   "name": "Hope Estheim",
   "tagline": "Gain life, mill the table. Doubling effects make it frightening.",
   "archetype": "Lifegain mill",
-  "overview": "Hope Estheim is a two-mana white-blue 2/2 lifelinker whose end-step trigger mills each opponent for as many cards as you gained life that turn. He is the whole plan on a stick: gain a lot of life in one turn and a library disappears.\n\nThe early game is lifegain you can trigger on your own turn, because Hope only counts life gained before your end step. Adventurer's Inn, Instant Ramen and Restoration Magic's Cura and Curaga modes add chunks of life, and lifelinkers such as Aerith Gainsborough, Minwu, Stiltzkin and Mangara gain more when they connect or Moogles' Valor makes a team of 1/2 lifelinkers. The Wind Crystal doubles all of your life gain, which is the single best card for the deck; The Water Crystal adds four extra cards to every mill, so even a single point of life gain mills at least five. Authority of the Consuls is protection first: it only feeds Hope when opposing creatures enter on your turn.\n\nThe turn-by-turn game plan is to keep Hope alive with Restoration Magic and Propaganda, then maximize lifegain per turn. Y'shtola Rhul blinks a creature at your end step and gives an additional end step, so Hope's trigger fires twice and the mill doubles. Gogo, Master of Mimicry can copy Hope's end-step trigger X times, and Jidoor, Aristocratic Capital's Overture adventure mills half a library outright.\n\nThe finish is a combined mill: Water Crystal's {4}{U}{U} activation mills opponents for each card in your hand, Hope's trigger takes care of the rest, and Wind Crystal's lifelink for all creatures turns an attack into a graveyard flood. Expect a long game but a decisive finish. If Hope is removed, the artifacts and Jidoor keep the plan alive.",
+  "overview": "Hope Estheim is a two-mana white-blue 2/2 lifelinker whose end-step trigger mills each opponent for as many cards as you gained life that turn. He is the whole plan on a stick: gain a lot of life in one turn and a library disappears.\n\nThe early game is lifegain you can trigger on your own turn, because Hope only counts life gained before your end step. Adventurer's Inn, Instant Ramen and Restoration Magic's Cura and Curaga modes add chunks of life, and lifelinkers such as Aerith Gainsborough, Minwu, Stiltzkin and Mangara gain more when they connect or Moogles' Valor makes a team of 1/2 lifelinkers. The Wind Crystal doubles all of your life gain, which is the single best card for the deck; The Water Crystal adds four extra cards to every mill, so even a single point of life gain mills at least five. Authority of the Consuls is protection first: it only feeds Hope when opposing creatures enter on your turn.\n\nThe turn-by-turn game plan is to keep Hope alive with Restoration Magic and Propaganda, then maximize lifegain per turn. Y'shtola Rhul blinks a creature at your end step and gives an additional end step, so Hope's trigger fires twice and the mill doubles. Gogo, Master of Mimicry can copy Hope's end-step trigger X times, and Jidoor, Aristocratic Capital's Overture adventure mills half a library outright.\n\nThe finish is a combined mill: Water Crystal's {4}{U}{U} activation mills opponents for each card in your hand, Hope's trigger takes care of the rest, and Wind Crystal's lifelink for all creatures turns an attack into a graveyard flood.",
   "synergies": [
    "lifegain",
    "control",
@@ -1210,7 +1210,7 @@
   "name": "Sabin, Master Monk",
   "tagline": "A double striker who keeps blitzing back from the graveyard.",
   "archetype": "Red blitz aggro",
-  "overview": "Sabin, Master Monk is a five-mana red 4/3 with double strike whose real text is the Blitz clause: you can cast him from the graveyard for {2}{R}{R} plus a discard, and he enters with haste, draws you a card if he dies, and is sacrificed at the next end step. That makes him a repeatable 8-damage hasty threat for four mana a turn, and a sacrifice-and-recast loop that is card-neutral.\n\nThe early game is about setting up equipment and discard fodder. Hero's Blade is the best partner: whenever a legendary creature enters, you may attach it to that creature, so every blitz is a 7/5 double striker with haste. Lightning Greaves and Skullclamp give free equip and card draw, Hero's Heirloom adds trample and haste, and Genji Glove or Godo, Bandit Warlord gives additional combat. Laughing Mad and Big Score pay the discard cost and draw you cards, and Anger from the graveyard gives your whole team haste.\n\nThe key synergy in this pool is Flayer of the Hatebound: whenever a creature enters from your graveyard, it deals damage equal to its power to any target. Each blitz of Sabin triggers Flayer for 4 or more extra damage to any target, plus a body that draws when it dies. Tome of Legends and Forge of Heroes reward your commander entering and attacking, and Gau, Feral Youth deals damage whenever cards leave the graveyard, including Sabin each turn.\n\nThe deck wins through repeated hasty double strike, with Rogue's Passage, Key to the City and Suplex clearing a path. Removal only delays him: a dead Sabin is just another blitz, and you can always choose to put him in the graveyard rather than the command zone. Graveyard exile effects are the cleanest answer.",
+  "overview": "Sabin, Master Monk is a five-mana red 4/3 with double strike whose real text is the Blitz clause: you can cast him from the graveyard for {2}{R}{R} plus a discard, and he enters with haste, draws you a card if he dies, and is sacrificed at the next end step. That makes him a repeatable 8-damage hasty threat for four mana a turn, and a sacrifice-and-recast loop that is card-neutral.\n\nThe early game is about setting up equipment and discard fodder. Hero's Blade is the best partner: whenever a legendary creature enters, you may attach it to that creature, so every blitz is a 7/5 double striker with haste. Lightning Greaves and Skullclamp give free equip and card draw, Hero's Heirloom adds trample and haste, and Genji Glove or Godo, Bandit Warlord gives additional combat. Laughing Mad and Big Score pay the discard cost and draw you cards, and Anger from the graveyard gives your whole team haste.\n\nThe key synergy in this pool is Flayer of the Hatebound: whenever a creature enters from your graveyard, it deals damage equal to its power to any target. Each blitz of Sabin triggers Flayer for 4 or more extra damage to any target, plus a body that draws when it dies. Tome of Legends and Forge of Heroes reward your commander entering and attacking, and Gau, Feral Youth deals damage whenever cards leave the graveyard, including Sabin each turn.\n\nThe deck wins through repeated hasty double strike, with Rogue's Passage, Key to the City and Suplex clearing a path.",
   "synergies": [
    "aggro",
    "voltron",
@@ -1288,7 +1288,7 @@
   "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
   "tagline": "Sacrifice engine that drains the table and transforms into an angel.",
   "archetype": "Mono-black aristocrats",
-  "overview": "Sephiroth, Fabled SOLDIER is a three-mana 3/3 black Human who is a one-card aristocrats engine. Whenever he enters or attacks you may sacrifice another creature to draw a card, and whenever another creature dies each opponent you choose loses 1 life while you gain 1. The fourth drain trigger in one turn transforms him into Sephiroth, One-Winged Angel, a flyer with a permanent emblem that drains whenever any creature dies, and a draw-per-sacrifice attack trigger.\n\nThe plan is a mono-black sacrifice deck with cheap fodder. Pitiless Plunderer makes Treasure for every creature that dies, Skullclamp turns small creatures into two cards each, and Deadly Dispute, Diabolic Intent, Midgar, City of Mako's Reactor Raid and High Market provide free sacrifice outlets. Bastion of Remembrance, Al Bhed Salvagers and Morbid Opportunist add more death triggers, and Ahriman and Shadow are cheap sacrifice-and-draw bodies.\n\nThe decisive piece is The Masamune: an equipped Sephiroth has his death triggers fire an additional time, which means every creature death drains for 2 and the transform threshold arrives after only two deaths. After flipping, the emblem is a permanent engine that does not need Sephiroth on the battlefield. The Final Days and Yawgmoth, Thran Physician give you more bodies and more sacrifice outlets, while Syr Konrad, the Grim pings opponents on every creature death.\n\nThe finish is a chain of sacrifices that drains the table: sacrifice a board of creatures for cards, Zodiark, Umbral God for a final sacrifice trigger, or Bolas's Citadel to cast the cards you draw. The deck is mono-black, so Reanimate and Vincent Valentine give it ways to recover from removal.",
+  "overview": "Sephiroth, Fabled SOLDIER is a three-mana 3/3 black Human who is a one-card aristocrats engine. Whenever he enters or attacks you may sacrifice another creature to draw a card, and whenever another creature dies target opponent loses 1 life while you gain 1. The fourth drain trigger in one turn transforms him into Sephiroth, One-Winged Angel, a flyer with a permanent emblem that drains whenever any creature dies, and a draw-per-sacrifice attack trigger.\n\nThe plan is a mono-black sacrifice deck with cheap fodder. Pitiless Plunderer makes Treasure for every creature that dies, Skullclamp turns small creatures into two cards each, and Deadly Dispute, Diabolic Intent, Midgar, City of Mako's Reactor Raid and High Market provide free sacrifice outlets. Bastion of Remembrance, Al Bhed Salvagers and Morbid Opportunist add more death triggers, and Ahriman and Shadow are cheap sacrifice-and-draw bodies.\n\nThe decisive piece is The Masamune: an equipped Sephiroth has his death triggers fire an additional time, which means every creature death drains for 2 and the transform threshold arrives after only two deaths. After flipping, the emblem is a permanent engine that does not need Sephiroth on the battlefield. The Final Days and Yawgmoth, Thran Physician give you more bodies and more sacrifice outlets, while Syr Konrad, the Grim pings opponents on every creature death.\n\nThe finish is a chain of sacrifices that drains the table: sacrifice a board of creatures for cards, Zodiark, Umbral God for a final sacrifice trigger, or Bolas's Citadel to cast the cards you draw. The deck is mono-black, so Reanimate and Vincent Valentine give it ways to recover from removal.",
   "synergies": [
    "aristocrats",
    "graveyard",
@@ -1634,8 +1634,8 @@
     "why": "Taps for each player to draw, usable on an opponent's turn so it produces a Treasure every round."
    },
    {
-    "card": "Scrawling Crawler",
-    "why": "Makes each player draw at their upkeep, but the extra draws still happen on the opponent's own turn, so it works with Loran-style draw abilities and keeps the table happy."
+    "card": "Restoration Angel",
+    "why": "A flash blinker: flash it in on an opponent's turn to reset Tataru, so her ETB draw happens off-turn and makes a Treasure."
    },
    {
     "card": "Mikokoro, Center of the Sea",
@@ -1675,5 +1675,315 @@
    "Use Promise of Loyalty and Propaganda-like effects to stay safe"
   ],
   "power": 4
+ },
+ {
+  "name": "Terra, Magical Adept // Esper Terra",
+  "tagline": "Mill five, transform into an Enchantress with Saga copies.",
+  "archetype": "Sagas enchantress",
+  "overview": "Terra, Magical Adept is a three-mana red-green 4/2 Wizard Warrior that mills five when she enters and lets you put an enchantment from the milled cards into your hand. In the Final Fantasy pool, Summon cards are enchantment-creature Sagas, so her ETB is a free tutor into a Summon. For {4}{R}{G} and a tap at sorcery speed she transforms into Esper Terra, a Saga that makes three hasty token copies of nonlegendary enchantments you control, then adds ten mana in all five colors and flips back.\n\nThe early game is Summon-based ramp and setup. Esper Origins and Summon: Fenrir fetch lands and cards, Summon: Titan mills and later returns lands to the battlefield, and Rydia, Summoner of Mist can return a Saga card with mana value X from your graveyard to the battlefield. Yuna, Hope of Spira gives your enchantment creatures trample, lifelink and ward, and returns an enchantment from your graveyard at each end step. Garnet, Princess of Alexandria removes lore counters from Sagas to grow herself.\n\nWhen Esper Terra arrives, each of chapters I to III copies a Summon with up to three extra lore counters, so the copy hits its later chapters at once. Copying Summon: Bahamut triggers all four chapters (destroy two permanents, draw two cards, then damage equal to your other permanents' total mana value); Summon: Knights of Round makes waves of Knights, Summon: Anima draws and forces sacrifices, and Summon: Primal Odin kills a creature and draws cards. Chapter IV produces WWUUBBRRGG, enough to cast another Summon the same turn before she flips back and mills again.\n\n",
+  "synergies": [
+   "summons",
+   "enchantments",
+   "graveyard"
+  ],
+  "keyFFCards": [
+   "Summon: Titan",
+   "Summon: Fenrir",
+   "Summon: Bahamut",
+   "Summon: Primal Odin",
+   "Summon: Yojimbo",
+   "Yuna, Hope of Spira",
+   "Summon: Knights of Round",
+   "Rydia, Summoner of Mist",
+   "Garnet, Princess of Alexandria",
+   "Summon: Valefor",
+   "Summon: Esper Valigarmanda",
+   "Summon: Shiva",
+   "Esper Origins",
+   "Summon: Kujata",
+   "Summon: Anima",
+   "Summon: Magus Sisters",
+   "Summon: G.F. Cerberus"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Sanctum Weaver",
+    "why": "Taps for mana equal to your enchantments and lets you ramp into Summon plays and Esper Terra's transformation."
+   },
+   {
+    "card": "Sythis, Harvest's Hand",
+    "why": "Draws and gains life each time you cast an enchantment, including every Saga cast and each copy Terra makes, if you cast the spells."
+   },
+   {
+    "card": "Enchantress's Presence",
+    "why": "Draws a card for each enchantment cast, so cheap Summons refill your hand."
+   },
+   {
+    "card": "Eidolon of Blossoms",
+    "why": "Draws a card when an enchantment enters, including token copies made by Esper Terra's chapters."
+   },
+   {
+    "card": "Tom Bombadil",
+    "why": "A Saga-focused legendary creature that rewards lore counters and Saga plays in a Sagas deck."
+   }
+  ],
+  "combos": [
+   "Esper Terra + Summon: Bahamut (all FF-pool): the token copy goes through all four chapters, destroying two permanents, drawing two and dealing a huge damage burst",
+   "Esper Terra chapter IV + Summon: Knights of Round (all FF-pool): ten mana in all colors casts the eight-mana Summon in the same turn",
+   "Terra + Summon: Titan (all FF-pool): her ETB mills five and Titan's chapter II returns all your lands, giving ramp and landfall value",
+   "Terra + Eidolon of Blossoms (needs outside card Eidolon of Blossoms): each token copy and each Summon you cast replaces itself with a card"
+  ],
+  "strengths": [
+   "Free tutor of an enchantment each time she enters",
+   "Esper Terra produces ten mana and makes Saga chapters happen all at once",
+   "Five-color access to the entire Summon suite and multicolor Sagas",
+   "Rydia and Yuna recur Sagas for ongoing value"
+  ],
+  "weaknesses": [
+   "Transforming costs six mana and requires leaving her tapped at sorcery speed",
+   "A 4/2 body dies easily before transforming",
+   "Counterspells and exile hit Esper Terra when she is a Saga",
+   "Mana is demanding in a three-color-plus deck"
+  ],
+  "tips": [
+   "Cast cheap Summons before Terra so she has copy targets",
+   "Put exactly enough lore counters on a copy to reach its final chapter, or fewer to keep it",
+   "Use chapter IV mana for a big Summon in the same turn",
+   "Keep Rydia ready to return a sacrificed Saga"
+  ],
+  "power": 6,
+  "pairs": "Back face: Esper Terra, a Saga that copies nonlegendary enchantments and adds {W}{W}{U}{U}{B}{B}{R}{R}{G}{G}."
+ },
+ {
+  "name": "The Destined Warrior",
+  "tagline": "Four-color party aggro with huge team pumps.",
+  "archetype": "Party aggro",
+  "overview": "The Destined Warrior is a four-mana white-blue-black 3/3 Warrior with first strike, vigilance and menace that rewards a full party, which means you control at least one Cleric, Rogue, Warrior and Wizard. Cleric, Rogue, Warrior and Wizard spells cost {1} less, and at the beginning of combat your creatures get +1/+0, or +3/+0 with a full party. In the Final Fantasy pool the party roles are packed into cheap legends, so this commander often has a full party on arrival.\n\nThe party fills in quickly: The Destined White Mage (Cleric) gains life and puts counters on creatures, The Destined Thief (Rogue) is unblockable and loots, and The Destined Black Mage (Wizard) pings the table with each noncreature spell. Rosa, Resolute White Mage, Mangara, Alisaie Leveilleur and Alphinaud Leveilleur, Dark Confidant, Locke Cole and Tymna the Weaver are all party members that also draw cards or gain value, and each costs one less with the commander out.\n\nOnce the party is assembled, every combat is a team pump: with a full party the Warrior gives creatures +3/+0, The Destined Thief gives a card, The Destined White Mage puts three counters on a creature, and The Destined Black Mage pings for three with every noncreature spell. Ardbert, Warrior of Darkness adds counters on legendary creatures for white and black spells, Thief's Knife and Akroma's Will add card flow and defense, and Champions from Beyond adds tokens for wide attacks.\n\nThe deck wins with fast, wide, evasive attacks and burn from The Destined Black Mage. The weakness is a board wipe or removal on the party pieces, so keep Restoration Magic and Chaos Shrine's Black Crystal to recover.",
+  "synergies": [
+   "soldiers",
+   "wizards",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "The Destined Thief",
+   "The Destined White Mage",
+   "The Destined Black Mage",
+   "Rosa, Resolute White Mage",
+   "Ardbert, Warrior of Darkness",
+   "Mangara, the Diplomat",
+   "Alisaie Leveilleur",
+   "Alphinaud Leveilleur",
+   "Dark Confidant",
+   "Chaos Shrine's Black Crystal",
+   "Locke Cole",
+   "Tymna the Weaver",
+   "Akroma's Will",
+   "Thief's Knife",
+   "Restoration Magic",
+   "Champions from Beyond",
+   "Papalymo Totolymo"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Burakos, Party Leader",
+    "why": "A party-matters commander piece that rewards a full party, giving extra pump and value when your four roles are present."
+   },
+   {
+    "card": "Multiclass Baldric",
+    "why": "Makes a creature count toward multiple party roles at once, helping you reach a full party with fewer cards."
+   },
+   {
+    "card": "Nalia de'Arnise",
+    "why": "Supports a party deck and rewards you for assembling varied creature roles."
+   },
+   {
+    "card": "Nimble Trapfinder",
+    "why": "A cheap Rogue that fills out the party without much mana."
+   },
+   {
+    "card": "Stick Together",
+    "why": "A party support card that helps you reach and use a full party."
+   }
+  ],
+  "combos": [
+   "The Destined Warrior + the three Destined legends (all FF-pool): White Mage, Thief and Black Mage are Cleric, Rogue and Wizard, so a full party is immediate",
+   "The Destined Black Mage + a full party (all FF-pool): each noncreature spell deals 3 damage to each opponent",
+   "The Destined Thief + a full party (all FF-pool): drawing three cards instead of loot whenever you connect with creatures",
+   "The Destined White Mage + lifelink creatures (all FF-pool): each life gain puts three counters on a creature with a full party"
+  ],
+  "strengths": [
+   "Cost reduction for the party roles makes cheap legends very efficient",
+   "A full party is easy to build with three legendary roles in the pool",
+   "First strike, vigilance and menace make him a safe attacker",
+   "Team pump is a large boost for evasive attackers"
+  ],
+  "weaknesses": [
+   "Four-color-ish mana (WUB) demands a good base",
+   "Party pieces are all fragile creatures and a sweeper hurts",
+   "A full party requires four specific creature types",
+   "Low removal in the pool for blockers"
+  ],
+  "tips": [
+   "Cast the Destined legends first, then the commander, to have a full party for the first combat",
+   "Use Restoration Magic or Akroma's Will to keep the party alive through sweepers",
+   "Keep The Destined Black Mage for noncreature spell turns",
+   "Equip Thief's Knife on a Rogue for extra draw"
+  ],
+  "power": 5
+ },
+ {
+  "name": "The Warring Triad",
+  "tagline": "Mana-making God that wakes up with eight cards in the graveyard.",
+  "archetype": "Self-mill artifacts",
+  "overview": "The Warring Triad is a colorless three-mana legendary artifact God that is only a 5/5 flying, trample, haste creature while eight or more cards are in your graveyard. Until then it is a mana source: tap and mill a card to add one mana of any color for a target player. Because it has no color, it is the commander of a deck built entirely from colorless cards, meaning only colorless artifacts and lands in the Final Fantasy pool.\n\nThe first job is to fill the graveyard. The Warring Triad's own ability mills one card for each mana, Millikin does the same for colorless mana, Eden, Seat of the Sanctum mills two, and Lunatic Pandora surveils. Skullclamp, Walking Ballista and Magic Pot sacrifice or lose creatures, while Wayfarer's Bauble and World Map put lands on the battlefield and into the graveyard. Once eight cards are there, the Triad becomes a hasty 5/5 flying trampler that also still taps for mana.\n\nThe second job is making the God a real threat. Hero's Heirloom, Champion's Helm and Wrecking Ball Arm (Equip legendary creature {3}, base 7/7) all love a legendary carrier, Swiftfoot Boots and Lightning Greaves protect it, Genji Glove gives double strike and an extra combat, and Ultima Weapon destroys a creature each attack. Colossus Hammer on a flying God would remove flying, so use it on another creature.\n\nThe deck closes with the God attacking in the air with equipment, supported by Ultima, Origin of Oblivion and Meteor Golem for control, and Relentless X-ATM092 to rebuy a threat. It is slow, but resilient: a dead God returns to your hand through recursion and the graveyard is also its fuel.",
+  "synergies": [
+   "artifacts",
+   "graveyard",
+   "big-mana"
+  ],
+  "keyFFCards": [
+   "Millikin",
+   "Eden, Seat of the Sanctum",
+   "Lunatic Pandora",
+   "Skullclamp",
+   "Ultima, Origin of Oblivion",
+   "Wrecking Ball Arm",
+   "Hero's Heirloom",
+   "Champion's Helm",
+   "Genji Glove",
+   "Ultima Weapon",
+   "Swiftfoot Boots",
+   "Lightning Greaves",
+   "Sol Ring",
+   "Walking Ballista",
+   "Wayfarer's Bauble",
+   "Everflowing Chalice",
+   "Meteor Golem",
+   "Relentless X-ATM092"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Codex Shredder",
+    "why": "Mills a player each turn at no cost and can return a card from your graveyard later, a perfect self-mill engine for The Warring Triad."
+   },
+   {
+    "card": "Junk Diver",
+    "why": "A flying artifact creature that returns an artifact when it dies, giving recursion without any colored mana."
+   },
+   {
+    "card": "Myr Retriever",
+    "why": "When it dies it returns another artifact from your graveyard to your hand, giving the graveyard value when it fills."
+   },
+   {
+    "card": "Scrap Trawler",
+    "why": "Returns artifacts of lesser mana value from the graveyard when artifacts die, a good outlet for self-mill value."
+   },
+   {
+    "card": "Crucible of Worlds",
+    "why": "Lets you replay lands from the graveyard, giving extra land drops and value from a milled land."
+   }
+  ],
+  "combos": [
+   "The Warring Triad + Millikin (all FF-pool): each tap mills a card and adds mana, filling the graveyard to eight quickly",
+   "The Warring Triad + Wrecking Ball Arm (all FF-pool): equip legendary creature {3}, making the God a 7/7 flier with trample and haste",
+   "The Warring Triad + Genji Glove (all FF-pool): double strike and an extra combat phase makes the God lethal in two attacks",
+   "The Warring Triad + Codex Shredder (needs outside card Codex Shredder): Shredder mills one a turn while the Triad grows"
+  ],
+  "strengths": [
+   "Colorless identity makes it simple to build and fix mana",
+   "Three-mana mana rock early, and a huge flier later",
+   "Equipment support is deep in colorless pool",
+   "Recursion artifacts keep cards flowing"
+  ],
+  "weaknesses": [
+   "Colorless pool is narrow: no colored removal or card draw",
+   "Needs eight cards in the graveyard, which can take several turns",
+   "Graveyard hate such as Scavenger Grounds or Elixir stops it",
+   "The God dies to artifact removal"
+  ],
+  "tips": [
+   "Use The Warring Triad's mana ability to mill whenever you have spare mana",
+   "Equip Hero's Heirloom or Wrecking Ball Arm early",
+   "Keep Swiftfoot Boots or Lightning Greaves on the God",
+   "Watch the graveyard count: Elixir can reset it"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Tifa Lockhart",
+  "tagline": "Landfall doubles her power; trample finishes games.",
+  "archetype": "Landfall voltron",
+  "overview": "Tifa Lockhart is a two-mana 1/2 green Monk with trample whose landfall trigger doubles her power until end of turn every time a land enters under your control. Doubling is exponential, so each land is multiplicative: three lands make her 8/9 on a normal day and many more in a deck that makes extra land drops. She is a landfall voltron that wins by a single huge trampling hit.\n\nThe early game is ramp and extra land drops. Azusa, Lost but Seeking gives two additional land drops each turn, Evolving Wilds, Rampant Growth, Cultivate, Three Visits and Nature's Lore each put lands onto the battlefield, and Sword of the Animist fetches a land whenever the equipped creature attacks. Tireless Tracker and Sazh, Chocobo and Ride the Shoopuf use landfall too, and Swiftfoot Boots protects Tifa and gives her haste.\n\nThe key interaction is Traveling Chocobo: if a land entering causes a triggered ability to trigger, that ability triggers an additional time, so Tifa's landfall doubles twice per land (a land enters, power times four). Add Primeval Titan or Reach the Horizon, which put two lands at once, and Prishe's Wanderings or PuPu UFO, which put lands in at instant speed during combat, and Tifa goes from 1 power to hundreds. Tifa's Limit Break doubles or triples power, and Summon: Titan returns every land from your graveyard to the battlefield for a flood of triggers.\n\nThe finish is attacking with Tifa, then during combat after blockers dropping lands at instant speed with Prishe's Wanderings, PuPu UFO or Evolving Wilds. Trample carries the damage past blockers, and Genji Glove gives double strike and a second combat.",
+  "synergies": [
+   "voltron",
+   "towns",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Evolving Wilds",
+   "Tifa's Limit Break",
+   "Ride the Shoopuf",
+   "Azusa, Lost but Seeking",
+   "Traveling Chocobo",
+   "Sword of the Animist",
+   "Swiftfoot Boots",
+   "Sazh's Chocobo",
+   "Tireless Tracker",
+   "Cultivate",
+   "Genji Glove",
+   "Summon: Titan",
+   "Prishe's Wanderings",
+   "Reach the Horizon",
+   "Primeval Titan",
+   "PuPu UFO",
+   "Sazh Katzroy"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Terramorphic Expanse",
+    "why": "A fetch land that adds a landfall trigger at instant speed, one more doubling during combat."
+   },
+   {
+    "card": "Harrow",
+    "why": "An instant that fetches two lands onto the battlefield for two doublings and refunds the cost."
+   },
+   {
+    "card": "Entish Restoration",
+    "why": "Puts one or two basic lands onto the battlefield, an easy way to chain landfall triggers."
+   },
+   {
+    "card": "Adventuring Gear",
+    "why": "Gives +2/+2 whenever a land enters, and Tifa's landfall plus Gear makes her very large."
+   },
+   {
+    "card": "Fabled Passage",
+    "why": "Another fetch land for combat-time landfall and a good land to fetch at instant speed."
+   }
+  ],
+  "combos": [
+   "Tifa + Traveling Chocobo (all FF-pool): each land entering doubles her power twice, so one land makes her power four times larger",
+   "Tifa + Primeval Titan + Traveling Chocobo (all FF-pool): two lands enter, each triggering twice for 16 times her power",
+   "Tifa + Prishe's Wanderings or PuPu UFO (all FF-pool): put lands in after blockers are declared at instant speed for a surprise lethal swing",
+   "Tifa + Summon: Titan (all FF-pool): chapter II returns every land from your graveyard to the battlefield for a massive number of landfall triggers"
+  ],
+  "strengths": [
+   "Exponential growth from landfall means a single land can turn her lethal",
+   "Trample and haste (with Boots) make her hard to stop",
+   "Green ramp creates many land drops",
+   "Tifa's Limit Break and Genji Glove make surprise lethal damage easy"
+  ],
+  "weaknesses": [
+   "Tifa herself is a 1/2 and dies to everything",
+   "Combat-focused: sweeper or fog stops the plan",
+   "Needs lots of land-entering effects in the same turn",
+   "Graveyard land recursion needs setup"
+  ],
+  "tips": [
+   "Keep landfall triggers for after blockers are declared and before damage",
+   "Play Traveling Chocobo to quadruple each land's effect",
+   "Protect Tifa with Swiftfoot Boots before attacking",
+   "Save Tifa's Limit Break as a finisher after the last land drop"
+  ],
+  "power": 5
  }
 ]
