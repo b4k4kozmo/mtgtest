@@ -148,11 +148,17 @@ Caps: the receiver rejects a `list` over 20 000 characters or 300 lines (a 100-c
 - The "before import" save is not capped at 30 (the Save button still caps).
 - Brave `--headless --dump-dom` hung here even on a blank page; checks ran through Brave's DevTools port instead.
 - Real Brave launch of `ffcodex:` links and the browser's one-time prompt are untested (needs Cosmo).
+- Deck Lab (28 Nov): registration is `bin/kami-decks-link --install` (desktop file + xdg-mime), not install.sh. The deck id is passed
+  before the token (`kami-decks <id>`) because `Api.token` is the last argument. `ff.of` counts non-basic cards, so basics never lower the ratio.
+  `codex_link` drops the Sideboard (the Codex skips it). `import_link` always makes a new deck, and raises (removing its own empty file) when no card resolves.
+  `src` other than `ff-codex` is stored as `link`. FF only uses `(e:fin OR e:fic OR e:fca)` as written; `ff-index.json` also lists `pfin`/`rfin`, left out.
+  The chip, Codex panel and star all hide when `st.ff` is null (no index). With no deck open there is no `st`, so the chip is also hidden then.
+  Opening a link while Deck Lab is already open starts a second window.
 
 ## 8. Status
 - [x] 1 ff-index.json
 - [x] 2 Codex send / import / outside group
 - [x] 3 Installer + ffcodex scheme
-- [ ] 4 Deck Lab backend + tests
-- [ ] 5 kami-decks-link + kamideck scheme
-- [ ] 6 Deck Lab UI
+- [x] 4 Deck Lab backend + tests
+- [x] 5 kami-decks-link + kamideck scheme
+- [x] 6 Deck Lab UI
