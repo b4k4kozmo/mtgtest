@@ -48,6 +48,20 @@ the card's overall EDHREC popularity. 6+ drops are capped at 8 and 7+ drops at
 | Linux desktop | `bash ff/linux/install.sh` adds **FF Commander Codex** to your app menu. It opens in an app window if Chromium, Chrome, Brave or Edge is installed. |
 | Anywhere, offline | `ff/dist/ff-commander.html` is one self-contained file. Open it in any browser. |
 
+### Sending decks to Kami Deck Lab
+
+The Codex only builds from Final Fantasy cards. To add any card, press **Send to Deck Lab** on the
+Deck page: it opens Kami Deck Lab (a separate app) with the deck. Decks coming back from Deck Lab open
+in the Codex with every card kept; cards that aren't Final Fantasy show in an **Outside FF (from Deck
+Lab)** group. Rebuild only uses FF cards, so it drops outside cards. If the commander isn't an FF one,
+the Codex says so and leaves your open deck alone. Your previous deck is saved as
+"<commander> (before import)" first.
+
+This works through two link schemes. `bash ff/linux/install.sh` registers `ffcodex:` and copies
+`ff-index.json` (FF card and commander names, built by `npm run ff:build`) for Deck Lab. A hand-made
+link looks like `ff-commander.html#import?name=..&list=<url-encoded list>`, where the list has
+`Commander` and `Deck` headers (or `*CMDR*` lines). Limit: 20 000 characters, 300 lines.
+
 Card images come from Scryfall when online. Without a connection, cards are
 drawn as text with their full rules.
 
@@ -57,7 +71,7 @@ Saved decks and your collection live in the browser you use. Export to keep a co
 
 ```bash
 npm run ff:fetch   # Scryfall card pool + EDHREC meta for every commander
-npm run ff:build   # writes ff/dist/ (single file, web build, hosted PWA build)
+npm run ff:build   # writes ff/dist/ (single file, web build, hosted PWA build, ff-index.json)
 ```
 
 - `ff/scripts/synergies.mjs` is the synergy taxonomy and card tagger.

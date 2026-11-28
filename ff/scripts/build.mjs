@@ -70,9 +70,27 @@ const data = {
   synergies: SYNERGIES.map((s) => ({ id: s.id, kind: s.kind, name: s.name, blurb: s.blurb, edh: s.edh, sf: SCRYFALL[s.id] || '', tribe: !!s.tribe })),
   cards: outCards, commanders, meta,
 };
+// Name index for Kami Deck Lab (ff-index.json): lets it tell which deck cards are FF and show commander info.
+const synName = new Map(SYNERGIES.map((s) => [s.id, s.name]));
+const idxCommanders = {};
+for (const m of commanders) {
+  const c = cards[m.i];
+  idxCommanders[c.n] = {
+    slug: c.n.split(' // ')[0].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 -]/g, '').trim().replace(/\s+/g, '-'),
+    tagline: m.w?.tagline || '', archetype: m.w?.archetype || '',
+    synergies: (m.w?.synergies || []).map((id) => synName.get(id)).filter(Boolean),
+    decks: m.ed?.decks || 0, rank: m.ed?.rank || 0, power: m.w?.power || 0,
+    themes: (m.ed?.themes || []).slice(0, 3).map((t) => t[0]),
+    key: (m.w?.key || []).map((i) => cards[i].n),
+  };
+}
+const ffNames = [...new Set(cards.flatMap((c) => [c.n, c.n.split(' // ')[0]]))].sort();
+const ffIndex = { built: data.built, sets: [...new Set(cards.flatMap((c) => c.sets))], cards: ffNames, commanders: idxCommanders };
 const json = JSON.stringify(data);
 await mkdir(here('../dist/web/'), { recursive: true });
 await writeFile(here('../dist/web/data.json'), json);
+const ffIndexJson = JSON.stringify(ffIndex);
+await writeFile(here('../dist/ff-index.json'), ffIndexJson);
 const html = await readFile(here('../app/app.html'), 'utf8');
 await writeFile(here('../dist/web/index.html'), html);
 // Inline the data for the single-file build. `</` can't appear inside a script.
@@ -87,4 +105,4 @@ await writeFile(new URL('data.json', pages), json);
 await copyFile(here('../app/manifest.json'), new URL('manifest.json', pages));
 await writeFile(new URL('sw.js', pages), (await readFile(here('../app/sw.js'), 'utf8')).replace('__VERSION__', version));
 for (const f of ['icon-192.png', 'icon-512.png', 'icon.svg']) await copyFile(here('../app/icons/' + f), new URL('icons/' + f, pages));
-console.log(`${outCards.length} cards, ${commanders.length} commanders (${missingWriteups} without writeups), data ${(json.length / 1024).toFixed(0)} KB`);
+console.log(`${outCards.length} cards, ${commanders.length} commanders (${missingWriteups} without writeups), data ${(json.length / 1024).toFixed(0)} KB, ff-index ${ffNames.length} names, ${Object.keys(idxCommanders).length} commanders, ${(ffIndexJson.length / 1024).toFixed(0)} KB`);

@@ -460,9 +460,9 @@ function vDeck() {
     bindSaved(); return;
   }
   const s = deckStats(m, deck.cards);
-  const order = ['Creature', 'Planeswalker', 'Battle', 'Instant', 'Sorcery', 'Artifact', 'Enchantment', 'Land', 'Other'];
+  const order = ['Creature', 'Planeswalker', 'Battle', 'Instant', 'Sorcery', 'Artifact', 'Enchantment', 'Land', 'Other', 'Outside'];
   const grouped = {}; const counts = {};
-  deck.cards.forEach((n, k) => { const c = lookup(n); const t = c ? c.type : 'Land'; (grouped[t] = grouped[t] || []).push([n, k, c]); });
+  deck.cards.forEach((n, k) => { const c = lookup(n); const t = c ? c.type : n === 'Wastes' ? 'Land' : 'Outside'; (grouped[t] = grouped[t] || []).push([n, k, c]); });
   const maxC = Math.max(1, ...s.curve);
   const targets = [['ramp', 'Ramp', 10], ['draw', 'Card draw', 10], ['removal', 'Removal', 8], ['wipe', 'Board wipes', 2], ['protection', 'Protection', 2], ['counterspell', 'Counterspells', 0]];
   const themeBars = (deck.themes || []).map((id) => [id, synById.get(id)?.name, 0]);
@@ -475,14 +475,14 @@ function vDeck() {
   const notOwned = deck.cards.filter((n) => lookup(n) && !lookup(n).basic && !owned[n]);
   view.innerHTML = `
   <div class="row" style="justify-content:space-between;align-items:end"><div><p class="small muted" style="margin:0">Deck · ${esc(NAMES[m.c.ci])}</p><h1><a href="#c-${m.slug}" style="color:inherit;text-decoration:none">${esc(m.c.n)}</a></h1></div>
-  <div class="row"><button class="btn cy" id="regen">⟳ Rebuild</button><button class="btn" id="save">Save</button><button class="btn" id="export">Export</button><button class="btn ghost" id="clear">Clear</button></div></div>
+  <div style="text-align:right"><div class="row"><button class="btn cy" id="regen" title="Rebuilds from the FF pool only. Cards from outside FF are not kept.">⟳ Rebuild</button><button class="btn" id="save">Save</button><button class="btn" id="export">Export</button><button class="btn" id="send">Send to Deck Lab</button><button class="btn ghost" id="clear">Clear</button></div><p class="tiny muted" style="margin:4px 0 0">Opens Kami Deck Lab, where you can add any card.</p></div></div>
   ${(deck.themes || []).length ? `<div class="row" style="margin:8px 0"><span class="small muted">Built around:</span>${deck.themes.map((t) => synChip(t, m.c.ci)).join('')}<button class="chip" id="themes">Change themes</button></div>` : `<div class="row" style="margin:8px 0"><button class="chip" id="themes">Choose themes</button></div>`}
   ${warn.length ? `<div class="notice small" style="margin-bottom:10px">${warn.map(esc).join('<br>')}</div>` : ''}
   <div class="grid2 wide">
    <div class="win" style="padding:10px 8px">
     <div class="row" style="padding:0 8px 6px"><b>${s.total}/100</b><span class="muted small">${s.lands} lands · avg MV ${s.avg.toFixed(2)} · ~$${s.usd.toFixed(0)}${s.gc ? ` · ${s.gc} game changer${s.gc > 1 ? 's' : ''}` : ''}${Object.keys(owned).length ? ` · ${notOwned.length} not owned` : ''}</span></div>
     <div class="li" data-card="${m.i}" style="background:#1a2f8a"><span><b>${esc(C[m.i].n)}</b> <span class="tiny muted">commander</span></span>${pips(C[m.i].mc)}<span></span></div>${m.partner ? `<div class="li" data-card="${m.partner.i}" style="background:#1a2f8a"><span><b>${esc(m.partner.c.n)}</b> <span class="tiny muted">partner</span></span>${pips(m.partner.c.mc)}<span></span></div>` : ''}
-    ${order.filter((t) => grouped[t]).map((t) => `<h3 style="margin:12px 8px 4px">${t === 'Other' ? 'Other' : t === 'Sorcery' ? 'Sorceries' : t + 's'} <span class="muted small">${grouped[t].length}</span></h3><div class="list">${groupRows(grouped[t])}</div>`).join('')}
+    ${order.filter((t) => grouped[t]).map((t) => `<h3 style="margin:12px 8px 4px">${t === 'Outside' ? 'Outside FF (from Deck Lab)' : t === 'Other' ? 'Other' : t === 'Sorcery' ? 'Sorceries' : t + 's'} <span class="muted small">${grouped[t].length}</span></h3><div class="list">${groupRows(grouped[t])}</div>`).join('')}
    </div>
    <div class="stack" style="align-content:start">
     <div class="win"><h3>Mana curve</h3><div class="curve">${s.curve.map((v, i) => `<div><span>${v || ''}</span><i style="height:${(100 * v) / maxC}%"></i><span class="muted">${i === 7 ? '7+' : i}</span></div>`).join('')}</div></div>
@@ -505,13 +505,14 @@ function vDeck() {
   document.getElementById('clear').onclick = (e) => { if (e.target.dataset.sure) { deck = { cmd: null, cards: [], themes: [] }; saveDeck(); vDeck(); } else { e.target.dataset.sure = 1; e.target.textContent = 'Tap again to clear'; } };
   document.getElementById('save').onclick = () => { const name = m.c.front + ' · ' + new Date().toLocaleDateString(); saved.unshift({ name, ...deck }); saved = saved.slice(0, 30); LS.set('ff.saved', saved); toast('Saved on this device'); vDeck(); };
   document.getElementById('export').onclick = () => exportModal(m);
+  document.getElementById('send').onclick = () => sendToLab(m);
   document.getElementById('themes').onclick = () => themeModal(m);
   bindSaved();
 }
 function groupRows(rows) {
   const seen = new Map();
   rows.forEach(([n, k, c]) => { if (seen.has(n)) seen.get(n).q++; else seen.set(n, { n, k, c, q: 1 }); });
-  return [...seen.values()].sort((a, b) => (a.c?.cmc || 0) - (b.c?.cmc || 0) || a.n.localeCompare(b.n)).map(({ n, k, c, q }) => `<div class="li" ${c ? `data-card="${c.i}"` : ''}><span>${q > 1 ? q + '× ' : ''}${esc(n)}${c && Object.keys(owned).length && !c.basic && !owned[n] ? ' <span class="tiny" style="color:var(--warn)">need</span>' : ''}</span>${c ? pips(c.mc) : '<span></span>'}<button class="x" data-rm="${esc(n)}" aria-label="Remove">×</button></div>`).join('');
+  return [...seen.values()].sort((a, b) => (a.c?.cmc || 0) - (b.c?.cmc || 0) || a.n.localeCompare(b.n)).map(({ n, k, c, q }) => `<div class="li" ${c ? `data-card="${c.i}"` : ''}><span>${q > 1 ? q + '× ' : ''}${c ? esc(n) : `<a href="https://scryfall.com/search?q=${encodeURIComponent('!"' + n + '"')}" target="_blank" rel="noopener">${esc(n)}</a> <span class="tiny muted">outside FF</span>`}${c && Object.keys(owned).length && !c.basic && !owned[n] ? ' <span class="tiny" style="color:var(--warn)">need</span>' : ''}</span>${c ? pips(c.mc) : '<span></span>'}<button class="x" data-rm="${esc(n)}" aria-label="Remove">×</button></div>`).join('');
 }
 function deckClicks(e) {
   const rm = e.target.closest('[data-rm]'); const ad = e.target.closest('[data-add]');
@@ -540,6 +541,59 @@ function exportModal(m) {
     document.getElementById('im').value.split('\n').forEach((line) => { const mm = line.trim().match(/^(\d+)x?\s+(.+?)(\s+\*CMDR\*|\s+\([A-Z0-9]+\).*)?$/i); if (!mm) return; const n = mm[2].trim(); const c = lookup(n); if (mm[3] && /CMDR/.test(mm[3])) return; for (let i = 0; i < +mm[1]; i++) out.push(c ? c.n : n); });
     if (out.length) { deck.cards = out.filter((n) => n.toLowerCase() !== m.c.n.toLowerCase()); saveDeck(); closeModal(); vDeck(); toast('Imported ' + out.length + ' cards'); }
   };
+}
+// ---------------------------------------------------------------- Deck Lab bridge
+// Out: kamideck:import?name=..&src=ff-codex&themes=..&list=.. (list uses Commander / Deck headers).
+// In: #import?name=..&src=deck-lab&list=.. (opened by the ffcodex: scheme handler). Caps match Deck Lab: 20000 chars, 300 lines.
+const BRIDGE_CAP = { chars: 20000, lines: 300 };
+function bridgeText(m) {
+  const cnt = new Map(); deck.cards.forEach((n) => cnt.set(n, (cnt.get(n) || 0) + 1));
+  const cmds = [bySlug.get(deck.cmd).c.n, ...(deck.partner && bySlug.has(deck.partner) ? [bySlug.get(deck.partner).c.n] : [])];
+  return 'Commander\n' + cmds.map((n) => `1 ${n}`).join('\n') + '\n\nDeck\n' + [...cnt].map(([n, q]) => `${q} ${n}`).join('\n');
+}
+function sendToLab(m) {
+  const txt = bridgeText(m);
+  if (txt.length > BRIDGE_CAP.chars || txt.split('\n').length > BRIDGE_CAP.lines) { toast('Deck is too large to send'); return; }
+  const themes = (deck.themes || []).map((id) => synById.get(id)?.name.replace(/,/g, '')).filter(Boolean).join(','); // list is comma-separated, so names lose commas
+  location.href = `kamideck:import?name=${encodeURIComponent(m.c.front)}&src=ff-codex&themes=${encodeURIComponent(themes)}&list=${encodeURIComponent(txt)}`;
+}
+// Parse a Commander/Deck list. Returns { cmds: [names], cards: [names], skipped }. Never drops a card other than Sideboard/Maybeboard sections.
+function parseBridge(text) {
+  const cmds = []; const cards = []; let sec = 'deck'; let skipped = 0;
+  text.split('\n').forEach((raw) => {
+    const line = raw.trim(); if (!line) return;
+    const h = line.match(/^(commander|commanders|deck|mainboard|main|sideboard|maybeboard|maybe|companion)\s*:?$/i);
+    if (h) { const k = h[1].toLowerCase(); sec = k.startsWith('commander') ? 'cmd' : /^(sideboard|maybe|companion)/.test(k) ? 'skip' : 'deck'; return; }
+    const mm = line.match(/^(\d+)x?\s+(.+?)(\s+\*CMDR\*)?$/i); if (!mm) return;
+    const n = mm[2].replace(/\s+\([A-Za-z0-9]+\)(\s+\S+)?(\s+\*[A-Za-z]+\*)*$/, '').trim(); const q = +mm[1];
+    if (sec === 'skip') { skipped += q; return; }
+    if (sec === 'cmd' || mm[3]) { if (cmds.length < 2) cmds.push(n); else cards.push(n); return; }
+    for (let i = 0; i < q; i++) cards.push(n);
+  });
+  return { cmds, cards, skipped };
+}
+function importPanel(html) { return `<div class="win" id="importpanel" style="margin-bottom:12px"><button class="btn sm ghost" style="float:right" onclick="document.getElementById('importpanel').remove()">Close</button>${html}</div>`; }
+function importFromLab(query) {
+  const q = new URLSearchParams(query); const list = q.get('list') || ''; const from = q.get('src') === 'deck-lab' ? 'Deck Lab' : 'another app';
+  let panel = null;
+  if (!list.trim() || list.length > BRIDGE_CAP.chars || list.split('\n').length > BRIDGE_CAP.lines) panel = `<h3>Nothing imported</h3><p>The list from ${esc(from)} was empty or too large (limit ${BRIDGE_CAP.lines} lines). Your deck is unchanged.</p>`;
+  else {
+    const { cmds, cards, skipped } = parseBridge(list);
+    const found = cmds.map((n) => { const c = lookup(n); return c && cmdByCard.get(c.i); });
+    if (!cmds.length) panel = `<h3>No commander found</h3><p>The list from ${esc(from)} has no Commander section or *CMDR* line, so the Codex can't analyse it. Your deck is unchanged.</p>`;
+    else if (!found[0]) panel = `<h3>Not a Final Fantasy commander</h3><p>${esc(cmds[0])} isn't a Final Fantasy commander, so the Codex can't analyse this deck. Edit it in Deck Lab. Your deck is unchanged.</p>`;
+    else {
+      const m1 = found[0]; const m2 = found[1] && found[1] !== m1 && partnerOptions(m1).includes(found[1]) ? found[1] : null;
+      if (cmds[1] && !m2) cards.unshift(cmds[1]);
+      if (deck.cards.length) { saved.unshift({ name: (deckCmd()?.c.front || 'Deck') + ' (before import)', ...deck }); LS.set('ff.saved', saved); }
+      const pm = combo(m1, m2); const names = cards.map((n) => lookup(n)?.n || n);
+      setCommander(pm, names, pm.themes);
+      toast(`Imported from ${from}: ${names.length + (m2 ? 2 : 1)} cards, ${names.filter((n) => !lookup(n) && n !== 'Wastes').length} from outside FF` + (skipped ? `, ${skipped} sideboard skipped` : ''));
+    }
+  }
+  history.replaceState(null, '', location.pathname + location.search + '#deck');
+  route();
+  if (panel) view.insertAdjacentHTML('afterbegin', importPanel(panel));
 }
 function themeModal(m) {
   const opts = SY.filter((s) => s.kind === 'theme');
@@ -658,6 +712,7 @@ function cardModal(c) {
 
 // ---------------------------------------------------------------- router
 function route() {
+  if (location.hash.startsWith('#import?')) return importFromLab(location.hash.slice(8));
   const h = decodeURIComponent(location.hash.slice(1)) || 'commanders';
   const base = h.split('-')[0];
   document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.v === (base === 'c' ? 'commanders' : base === 's' ? 'synergies' : base)));
