@@ -7,4 +7,4 @@ coverage/
 *.tgz
 
 # Build output — regenerate with `npm run build:static`
-dist/
+/dist/

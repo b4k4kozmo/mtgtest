@@ -1,0 +1,2583 @@
+[
+ {
+  "name": "Sephiroth, Planet's Heir",
+  "tagline": "A six-mana one-winged sweeper that grows with every corpse.",
+  "archetype": "Blink value control",
+  "overview": "Sephiroth is a 4/4 vigilance for six whose enter trigger gives your opponents' creatures -2/-2 until end of turn, and who grows whenever an opposing creature dies. On his own he is a mini-wrath on a body, which makes him a natural fit for the blink shell EDHREC players overwhelmingly choose: every re-entry is another one-sided sweep.\n\nThe game plan is to ramp into him with Solemn Simulacrum and friends, clear the small creatures, and keep him alive as an ever-growing vigilant threat. Pair him with -1/-1 effects and removal like Overkill so that each sweep also kills things outright; each death adds a counter, so a blinked Sephiroth can come back noticeably larger.\n\nIn a typical game you play a controlling Dimir game, answering early threats, then land Sephiroth to reset a go-wide board. Reanimation (Evil Reawakened) and blink effects turn the second copy of the trigger into a repeatable engine, with Ultimecia, Temporal Threat and Zenos yae Galvus adding top-end value. Outside the set, Massacre Wurm and Panharmonicon are the classic partners.",
+  "synergies": [
+   "blink",
+   "control",
+   "counters"
+  ],
+  "keyFFCards": [
+   "The Masamune",
+   "Overkill",
+   "Sephiroth's Intervention",
+   "Vincent Valentine",
+   "Morbid Opportunist",
+   "Ultimecia, Temporal Threat",
+   "Sephiroth, Fabled SOLDIER",
+   "Evil Reawakened",
+   "Treno, Dark City",
+   "Deadly Embrace",
+   "Zenos yae Galvus",
+   "Seymour Flux",
+   "Solemn Simulacrum",
+   "Baleful Strix",
+   "Relm's Sketching"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Massacre Wurm",
+    "why": "Another one-sided sweeper that stacks with Sephiroth's -2/-2"
+   },
+   {
+    "card": "Panharmonicon",
+    "why": "Doubles the enter trigger"
+   },
+   {
+    "card": "Conjurer's Closet",
+    "why": "Free blink every turn"
+   },
+   {
+    "card": "Displacer Kitten",
+    "why": "Blinks on noncreature casts"
+   },
+   {
+    "card": "Blood Artist",
+    "why": "Punishes the creatures dying"
+   },
+   {
+    "card": "Massacre Girl",
+    "why": "Chain-reaction sweeper"
+   },
+   {
+    "card": "Essence Flux",
+    "why": "Cheap flicker with protection"
+   }
+  ],
+  "combos": [
+   "Sephiroth + any flicker effect (e.g. Panharmonicon, outside the pool): each re-entry is another -2/-2 sweep"
+  ],
+  "strengths": [
+   "Repeatable one-sided sweeping",
+   "Grows into a real threat",
+   "Fits many value shells"
+  ],
+  "weaknesses": [
+   "Six mana is slow",
+   "Does nothing against few or large creatures",
+   "Dies to exile/bounce before blink is set up"
+  ],
+  "tips": [
+   "Hold him until the -2/-2 kills something",
+   "Save blink effects for after a sweep",
+   "Keep removal handy to protect board while ramping"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Serah Farron // Crystallized Serah",
+  "tagline": "Cheaper legends now, a +2/+2 legendary anthem later.",
+  "archetype": "Legends matter go-wide",
+  "overview": "Serah is a three-mana Selesnya legend that discounts the first legendary creature spell each turn by two. Once you control two other legendary creatures she can transform at combat into Crystallized Serah, which keeps the discount and gives all your legendary creatures +2/+2.\n\nThe deck is a legendary-creature pile: a high density of legends lets you deploy two a turn cheaply, flip Serah on turn four or five, and attack with oversized creatures. The FF set is full of green and white legends such as Venat, Heart of Hydaelyn, Elena, Turk Recruit, Loran of the Third Path, Wakka, Devoted Guardian and Aerith Gainsborough, so a mono-legend list is entirely feasible.\n\nTypical games are midrange: develop legends, protect Serah with Swiftfoot-style effects (Relic of Legends helps with mana), then swing with a +2/+2 team. The risk is a wrath or spot removal on a three-mana body, so having several legends that generate value alone keeps the plan resilient.",
+  "synergies": [
+   "legends",
+   "humans",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Venat, Heart of Hydaelyn",
+   "Elena, Turk Recruit",
+   "Loran of the Third Path",
+   "Wakka, Devoted Guardian",
+   "Relic of Legends",
+   "Mangara, the Diplomat",
+   "Bugenhagen, Wise Elder",
+   "Aerith Gainsborough",
+   "Rinoa Heartilly",
+   "Clive's Hideaway",
+   "Torgal, A Fine Hound",
+   "Shelinda, Yevon Acolyte",
+   "Thancred Waters",
+   "Gatta and Luzzu",
+   "Maester Seymour",
+   "Stroke of Midnight"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Heroes' Podium",
+    "why": "Legendary-matters anthem and card draw"
+   },
+   {
+    "card": "Reki, the History of Kamigawa",
+    "why": "Draws off legends"
+   },
+   {
+    "card": "Gandalf the White",
+    "why": "Powerful legend with ETB value"
+   },
+   {
+    "card": "Flowering of the White Tree",
+    "why": "Legendary anthem and protection"
+   },
+   {
+    "card": "Kolvori, God of Kinship",
+    "why": "Legend-matters payoff"
+   },
+   {
+    "card": "Urza's Ruinous Blast",
+    "why": "Legendary-safe sweeper"
+   }
+  ],
+  "combos": [],
+  "strengths": [
+   "Cheap deployment of big legends",
+   "Permanent team anthem",
+   "Many FF legends to choose from"
+  ],
+  "weaknesses": [
+   "Needs a high legend count",
+   "Fragile 3-drop commander",
+   "Legends are legend-rule limited"
+  ],
+  "tips": [
+   "Cast a legend each turn to use the discount",
+   "Flip Serah only once you can attack safely",
+   "Keep a protection spell for the commander"
+  ],
+  "power": 4,
+  "pairs": "Back face: Crystallized Serah, a legendary artifact with the same discount and +2/+2 to your legendary creatures."
+ },
+ {
+  "name": "Setzer, Wandering Gambler",
+  "tagline": "Roll up in the Blackjack and flip coins for Treasure.",
+  "archetype": "Vehicles coin-flip",
+  "overview": "Setzer makes The Blackjack, a 3/3 flying legendary Vehicle, when he enters, and whenever a Vehicle you control connects you flip a coin; each win creates two tapped Treasure tokens. The deck is a Rakdos vehicle shell in which every Vehicle becomes a mana engine as long as it connects.\n\nEDHREC lists lean on FF Vehicles like The Falcon, Airship Restored, The Regalia, Phantom Train and Adventurer's Airship, plus Smuggler's Copter and Professional Face-Breaker. The Gold Saucer (a coin-flip land) and Big Score round out the treasure payoffs. Coin-flip support outside the set such as Krark's Thumb, Tavern Scoundrel and Chance Encounter turns the gamble into something reliable.\n\nGames start with Setzer and the Blackjack crewed by a cheap body, then ramp via lucky flips into big Vehicles and treasures. It is a fun, aggressive deck that wins in combat; just remember that it needs creatures to crew and hits only when Vehicles connect, so evasion and removal matter.",
+  "synergies": [
+   "vehicles",
+   "treasure",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "The Gold Saucer",
+   "Smuggler's Copter",
+   "The Falcon, Airship Restored",
+   "The Regalia",
+   "Phantom Train",
+   "Professional Face-Breaker",
+   "Deadly Dispute",
+   "Adventurer's Airship",
+   "Big Score",
+   "Midgar, City of Mako",
+   "Locke, Treasure Hunter",
+   "Rogue's Passage",
+   "Hellkite Tyrant",
+   "Chaos Warp",
+   "Dragonskull Summit"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Krark's Thumb",
+    "why": "Doubles coin-flip odds"
+   },
+   {
+    "card": "Tavern Scoundrel",
+    "why": "Coin-flip treasure engine"
+   },
+   {
+    "card": "Chance Encounter",
+    "why": "Wins from repeated flips"
+   },
+   {
+    "card": "Hoard Hauler",
+    "why": "Vehicle-flavored Treasure support"
+   },
+   {
+    "card": "Magmatic Galleon",
+    "why": "Great Vehicle in red"
+   },
+   {
+    "card": "Mayhem Devil",
+    "why": "Pings off Treasure sacrifice"
+   }
+  ],
+  "combos": [],
+  "strengths": [
+   "Self-fueling ramp",
+   "Strong evasive Vehicles",
+   "Fun, forgiving gameplay"
+  ],
+  "weaknesses": [
+   "Coin flips are random",
+   "Needs creatures to crew",
+   "Weak to artifact removal"
+  ],
+  "tips": [
+   "Crew with the cheapest body",
+   "Flip engines make Setzer's Vehicles worth protecting",
+   "Keep Treasure for the turn you go big"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Seymour Flux",
+  "tagline": "Pay 1 life each turn to draw and grow.",
+  "archetype": "Self-damage card draw",
+  "overview": "Seymour Flux is a five-mana black creature that, each upkeep, lets you pay 1 life to draw a card and put a +1/+1 counter on it. It is a clean card-advantage engine that also turns into a sizable body, but it will not win on its own.\n\nBuilds add life-payment synergy: Sheoldred, the Apocalypse, Vilis, Broker of Blood and K'rrik, Son of Yawgmoth all love paying life. FF options like Night's Whisper, Overkill, Sephiroth's Intervention and keep the cards flowing, while The Darkness Crystal and Vincent Valentine supply value.\n\nPlay a controlling game: remove blockers, protect Seymour, and use the draw to find your payoffs. Watch your life total against aggressive decks; stop paying the life when the table is threatening.",
+  "synergies": [
+   "draw",
+   "counters",
+   "control"
+  ],
+  "keyFFCards": [
+   "Sephiroth's Intervention",
+   "Overkill",
+   "Summon: Anima",
+   "Summon: Primal Odin",
+   "Night's Whisper",
+   "K'rrik, Son of Yawgmoth",
+   "Sephiroth, Fabled SOLDIER",
+   "Thought Vessel",
+   "The Darkness Crystal",
+   "Rogue's Passage",
+   "Gix, Yawgmoth Praetor",
+   "Al Bhed Salvagers",
+   "Shinra Reinforcements",
+   "Vincent Valentine"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Sheoldred, the Apocalypse",
+    "why": "Punishes opponent draws and rewards your life payments"
+   },
+   {
+    "card": "Vilis, Broker of Blood",
+    "why": "Draws from life loss"
+   },
+   {
+    "card": "Whip of Erebos",
+    "why": "Lifelink for the life-payment plan"
+   },
+   {
+    "card": "Astarion's Thirst",
+    "why": "EDHREC high-synergy removal"
+   },
+   {
+    "card": "Necropotence",
+    "why": "Life-for-cards engine"
+   }
+  ],
+  "combos": [],
+  "strengths": [
+   "Reliable extra card each turn",
+   "Grows into a threat",
+   "Mono-black simplicity"
+  ],
+  "weaknesses": [
+   "Five mana and a slow start",
+   "Life payment is a real cost",
+   "No built-in defense"
+  ],
+  "tips": [
+   "Stop paying life when low",
+   "Deploy removal first",
+   "Use card flow to hit land drops and answers"
+  ],
+  "power": 3
+ },
+ {
+  "name": "Shadow, Mysterious Assassin",
+  "tagline": "Deathtouch ninja who sacrifices permanents to drain and draw.",
+  "archetype": "Sacrifice aggro",
+  "overview": "Shadow is a three-mana deathtouch Human Assassin whose Throw ability lets you sacrifice another nonland permanent when it hits a player: draw two cards and each opponent loses life equal to the sacrificed card's mana value. Sacrificing big, already-spent permanents turns every connection into a Wheel of Fortune-sized drain.\n\nThe EDHREC trend is Reanimator and sacrifice: Reanimate, Stitcher's Supplier and Ninja's Blades loot value, while Swiftfoot Boots, Trailblazer's Boots and Key to the City get Shadow through. Pair with Interceptor, Shadow's Hound for extra value.\n\nIn a game you play aggressively, using evasion to land the trigger, and feed Shadow tokens or cheap artifacts while he draws cards. Your life total is your resource, so watch the Reanimate costs.",
+  "synergies": [
+   "aristocrats",
+   "graveyard",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Interceptor, Shadow's Hound",
+   "Key to the City",
+   "Rogue's Passage",
+   "Solemn Simulacrum",
+   "Ninja's Blades",
+   "Stitch Together",
+   "Swiftfoot Boots",
+   "Stitcher's Supplier",
+   "Trailblazer's Boots",
+   "Morbid Opportunist",
+   "Sepulchral Primordial",
+   "Genji Glove",
+   "The Darkness Crystal",
+   "K'rrik, Son of Yawgmoth",
+   "Meteor Golem",
+   "Reanimate"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Junji, the Midnight Sky",
+    "why": "Big reanimation target"
+   },
+   {
+    "card": "Avatar of Woe",
+    "why": "Cheap drain fatty to sacrifice"
+   },
+   {
+    "card": "Bygone Colossus",
+    "why": "Sacrifice fodder with value"
+   },
+   {
+    "card": "Hollow Marauder",
+    "why": "Cheap evasive body"
+   },
+   {
+    "card": "Chitin Gravestalker",
+    "why": "Reanimator-friendly creature"
+   }
+  ],
+  "combos": [
+   "Sanguine Bond + Exquisite Blood style drain loops are outside the pool"
+  ],
+  "strengths": [
+   "Cheap and aggressive",
+   "Draws two cards per connect",
+   "Deathtouch discourages blocking"
+  ],
+  "weaknesses": [
+   "Needs to connect",
+   "Dies easily",
+   "Sacrificing is a real cost"
+  ],
+  "tips": [
+   "Equip protection and evasion first",
+   "Sacrifice only when it helps you",
+   "Keep removal ready"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Shantotto, Tactician Magician",
+  "tagline": "Cast big spells, swing for lethal, draw off expensive ones.",
+  "archetype": "Spellslinger voltron",
+  "overview": "Shantotto gets +X/+0 whenever you cast a noncreature spell, where X is the mana spent, and draws a card if X is four or more. That makes her a spell-powered Izzet voltron body: cast an expensive spell, attack with a huge Shantotto, and replace the spell.\n\nThe EDHREC FF list highlights The Emperor of Palamecia, Tellah, Great Sage, Prompto Argentum, Big Score and Relm's Sketching, plus rocks like Ring of the Lucii. X-spells and mana-doublers like Mana Geyser and Reiterate are the outside payoffs. Vivi Ornitier is a fantastic partner that provides a combo path.\n\nGames revolve around holding mana, keeping Shantotto alive, and picking the right turn to go off. Unblockable and evasion effects help; so do counterspells like Cryptic Command to protect her.",
+  "synergies": [
+   "spellslinger",
+   "voltron",
+   "big-mana"
+  ],
+  "keyFFCards": [
+   "The Emperor of Palamecia",
+   "Prompto Argentum",
+   "Tellah, Great Sage",
+   "Big Score",
+   "Nibelheim Aflame",
+   "Rogue's Passage",
+   "Sorceress's Schemes",
+   "Relm's Sketching",
+   "Ultros, Obnoxious Octopus",
+   "Thunder Magic",
+   "Ring of the Lucii",
+   "Vivi Ornitier",
+   "Ice Magic",
+   "Magic Damper",
+   "Red Mage's Rapier"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Chandra's Ignition",
+    "why": "Turns Shantotto into a massive fireball"
+   },
+   {
+    "card": "Mana Geyser",
+    "why": "X-spell mana burst"
+   },
+   {
+    "card": "Unexpected Windfall",
+    "why": "Cheap draw spell"
+   },
+   {
+    "card": "Rewind",
+    "why": "Counterspell that untaps lands"
+   },
+   {
+    "card": "Thran Dynamo",
+    "why": "Fast mana for big spells"
+   },
+   {
+    "card": "Gilded Lotus",
+    "why": "Ramp to X spells"
+   }
+  ],
+  "combos": [
+   "Reiterate + Mana Geyser (both outside the pool) copies a big spell and pumps Shantotto"
+  ],
+  "strengths": [
+   "Explosive turns",
+   "Replaces expensive spells with cards",
+   "Cheap commander"
+  ],
+  "weaknesses": [
+   "Removal-vulnerable commander",
+   "Needs mana investment",
+   "Lacks inherent evasion"
+  ],
+  "tips": [
+   "Cast a big spell precombat, then attack",
+   "Don't overextend into sweepers",
+   "Use unblockability or fear effects"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Shelinda, Yevon Acolyte",
+  "tagline": "Lifelink counter-engine that buffs every creature that enters.",
+  "archetype": "Counters go-wide",
+  "overview": "Shelinda is a two-mana Selesnya lifelinker. Whenever another creature enters under your control, it gets a +1/+1 counter if its power is lower than Shelinda's; otherwise Shelinda gets the counter. That makes every creature larger and Shelinda a growing lifelink threat.\n\nThe EDHREC FF list is a counters deck: Hardened Scales, Inspiring Call, Duskshell Crawler, Incubation Druid, Gyre Sage, Sphere Grid and The Earth Crystal. Walking Ballista and Adeline, Resplendent Cathar are easy adds. Outside the set, Conclave Mentor, Branching Evolution and Cathars' Crusade make the deck explode.\n\nPlay lots of cheap creatures, ramp with Incubation Druid, and swing with a buffed team. Shelinda gains life, so racing is difficult. Wrath is the main foe.",
+  "synergies": [
+   "counters",
+   "tokens",
+   "lifegain"
+  ],
+  "keyFFCards": [
+   "Inspiring Call",
+   "Hardened Scales",
+   "Duskshell Crawler",
+   "Incubation Druid",
+   "Damning Verdict",
+   "Sphere Grid",
+   "Gyre Sage",
+   "The Earth Crystal",
+   "Forgotten Ancient",
+   "Chocobo Knights",
+   "Maester Seymour",
+   "Tromell, Seymour's Butler",
+   "Walking Ballista",
+   "Aerith Gainsborough",
+   "Adeline, Resplendent Cathar",
+   "Wakka, Devoted Guardian"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Conclave Mentor",
+    "why": "Doubles counters"
+   },
+   {
+    "card": "Branching Evolution",
+    "why": "Doubles counters"
+   },
+   {
+    "card": "Cathars' Crusade",
+    "why": "Massive counter engine"
+   },
+   {
+    "card": "Abzan Falconer",
+    "why": "Gives flying to counter creatures"
+   },
+   {
+    "card": "Terrasymbiosis",
+    "why": "Draws on counters"
+   },
+   {
+    "card": "Arwen, Weaver of Hope",
+    "why": "Counter doubling and card draw"
+   }
+  ],
+  "combos": [
+   "Scurry Oak + Cathars' Crusade (outside the pool) creates an infinite counter engine"
+  ],
+  "strengths": [
+   "Cheap and robust",
+   "Lifelink protects against aggro",
+   "Strong counter shell"
+  ],
+  "weaknesses": [
+   "Weak to sweepers",
+   "Requires creature density",
+   "Needs enters-the-battlefield bodies"
+  ],
+  "tips": [
+   "Play the smallest creatures first",
+   "Keep Shelinda alive with protection",
+   "Use proliferate or doublers"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Siegfried, Famed Swordsman",
+  "tagline": "Mill three, then grow by twice your graveyard creatures.",
+  "archetype": "Self-mill voltron",
+  "overview": "Siegfried is a four-mana menace creature that mills three cards when he enters, then enters with +1/+1 counters equal to twice the creature cards in your graveyard. The deck is a self-mill/reanimator hybrid that aims to make him huge on arrival.\n\nFF support includes Stitcher's Supplier, Millikin, Syr Konrad, the Grim, Shinra Reinforcements, Ardyn, the Usurper, Rise of the Dark Realms and Rejoin the Fight. Blink or flicker effects bring Siegfried back for another mill-and-grow, so a Lightning Greaves or Swiftfoot Boots is a safe way to protect him.\n\nSet up the graveyard first, then drop Siegfried as a 10+ power menace threat. It can be a bit durdly, but it hits hard.",
+  "synergies": [
+   "graveyard",
+   "voltron",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Stitcher's Supplier",
+   "Millikin",
+   "The Warring Triad",
+   "Rogue's Passage",
+   "Syr Konrad, the Grim",
+   "Shinra Reinforcements",
+   "Ardyn, the Usurper",
+   "Swiftfoot Boots",
+   "Midgar, City of Mako",
+   "Rejoin the Fight",
+   "Lightning Greaves",
+   "Rise of the Dark Realms",
+   "Eden, Seat of the Sanctum",
+   "Overkill",
+   "Reanimate",
+   "Stitch Together"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Mire Triton",
+    "why": "Mill enabler"
+   },
+   {
+    "card": "Undead Butler",
+    "why": "Recursion body"
+   },
+   {
+    "card": "Avenger of the Fallen",
+    "why": "Big mill-based payoff"
+   },
+   {
+    "card": "Gravecrawler",
+    "why": "Recursive creature"
+   },
+   {
+    "card": "Phyrexian Altar",
+    "why": "Sacrifice engine"
+   },
+   {
+    "card": "Mindcrank",
+    "why": "Mill payoff"
+   }
+  ],
+  "combos": [
+   "Gravecrawler + Phyrexian Altar (outside the pool) is a known sacrifice loop"
+  ],
+  "strengths": [
+   "Huge menace body",
+   "Graveyard gives free value",
+   "Hard to block"
+  ],
+  "weaknesses": [
+   "Needs graveyard setup",
+   "Slow on its own",
+   "Vulnerable to exile effects"
+  ],
+  "tips": [
+   "Self-mill first",
+   "Reanimate Siegfried if killed",
+   "Protect him with equipment"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Sin, Spira's Punishment",
+  "tagline": "A flying Leviathan that copies your graveyard, land by land.",
+  "archetype": "Reanimator lands",
+  "overview": "Sin, Spira's Punishment is a seven-mana Flying Leviathan that copies a random permanent card from your graveyard every time it enters or attacks, and repeats if it finds a land. With a land-heavy graveyard it creates multiple tapped tokens.\n\nThe deck is Sultai self-mill with lands: Nature's Lore, Farseek, Three Visits, Dig Through Time, Resentful Revelation and Muldrotha, the Gravetide. FF support includes Summon: Titan, Summon: Leviathan and Diamond Weapon. Outside the set, The Gitrog Monster and Springheart Nantuko are known synergy.\n\nRamp to Sin, self-mill the right things, and then grow tokens each turn. Landfall payoffs get a lot of mileage out of the land copies.",
+  "synergies": [
+   "graveyard",
+   "towns",
+   "tokens"
+  ],
+  "keyFFCards": [
+   "Summon: Titan",
+   "Muldrotha, the Gravetide",
+   "Summon: Leviathan",
+   "Fang, Fearless l'Cie",
+   "Diamond Weapon",
+   "Vanille, Cheerful l'Cie",
+   "Nature's Lore",
+   "Evolving Wilds",
+   "Stitcher's Supplier",
+   "Three Visits",
+   "Dig Through Time",
+   "Zanarkand, Ancient Metropolis",
+   "Farseek",
+   "Swallowed by Leviathan",
+   "Eden, Seat of the Sanctum",
+   "Resentful Revelation"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Tatyova, Benthic Druid",
+    "why": "Landfall draw engine"
+   },
+   {
+    "card": "Harrow",
+    "why": "Ramp and fill graveyard"
+   },
+   {
+    "card": "Aesi, Tyrant of Gyre Strait",
+    "why": "Landfall draw"
+   },
+   {
+    "card": "Frantic Search",
+    "why": "Looting/ramp"
+   },
+   {
+    "card": "Hedron Crab",
+    "why": "Self-mill and land fuel"
+   },
+   {
+    "card": "The Gitrog Monster",
+    "why": "Land graveyard engine"
+   }
+  ],
+  "combos": [
+   "The Gitrog Monster + Dakmor Salvage (outside the pool)"
+  ],
+  "strengths": [
+   "Powerful value engine",
+   "Evasion",
+   "Flexible graveyard use"
+  ],
+  "weaknesses": [
+   "Seven mana",
+   "Random targets",
+   "Exile effects hurt"
+  ],
+  "tips": [
+   "Fill graveyard first",
+   "Include landfall payoffs",
+   "Keep a counterspell up"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Sin, Unending Cataclysm",
+  "tagline": "Eat your counters and become a huge flying trampler.",
+  "archetype": "Counters voltron",
+  "overview": "Sin enters by removing any number of counters from your permanents and gains twice that many +1/+1 counters. It's a six-mana counter-flipper that can turn a counters board into a single flying trampler. If it dies, its counters pass to another creature and it shuffles back into your library.\n\nThe deck is Simic counters: Forgotten Ancient, Gyre Sage, Incubation Druid, Hardened Scales, The Earth Crystal, Maester Seymour and Sphere Grid. Use Lightning Greaves and Swiftfoot Boots to keep Sin safe.\n\nBuild a wide counter board, then drop Sin and convert it into a large evasive attacker. It is slow but powerful.",
+  "synergies": [
+   "counters",
+   "voltron",
+   "flying"
+  ],
+  "keyFFCards": [
+   "Forgotten Ancient",
+   "Gyre Sage",
+   "The Earth Crystal",
+   "Fathom Mage",
+   "Incubation Druid",
+   "Hardened Scales",
+   "Maester Seymour",
+   "Chasm Skulker",
+   "Inspiring Call",
+   "Sphere Grid",
+   "Inexorable Tide",
+   "Tromell, Seymour's Butler",
+   "Swiftfoot Boots",
+   "Lightning Greaves",
+   "Bred for the Hunt",
+   "Lulu, Stern Guardian"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "The Ozolith",
+    "why": "Stores counters"
+   },
+   {
+    "card": "Branching Evolution",
+    "why": "Counter doubling"
+   },
+   {
+    "card": "Simic Ascendancy",
+    "why": "Win condition for counters"
+   },
+   {
+    "card": "Zimone, Paradox Sculptor",
+    "why": "Counter doubling"
+   },
+   {
+    "card": "Managorger Hydra",
+    "why": "Growing threat"
+   },
+   {
+    "card": "Vorel of the Hull Clade",
+    "why": "Doubles counters"
+   }
+  ],
+  "combos": [
+   "Body of Research + Simic Ascendancy (outside the pool)"
+  ],
+  "strengths": [
+   "Big evasive threat",
+   "Resilient: shuffles back",
+   "Counter synergy"
+  ],
+  "weaknesses": [
+   "Needs counters to be good",
+   "Six mana",
+   "Targeted removal before counters are moved"
+  ],
+  "tips": [
+   "Build a counter board first",
+   "Do not remove all counters if you need them elsewhere",
+   "Protect Sin with Greaves"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Snow Villiers",
+  "tagline": "Power equals creatures controlled; token swarm is the plan.",
+  "archetype": "Mono-white go-wide",
+  "overview": "Snow Villiers is a three-mana Vigilance creature whose power equals the number of creatures you control. It slots right into mono-white tokens: Adeline, Resplendent Cathar, Champions from Beyond, Skullclamp, and the Summon: Knights of Round.\n\nEquipment like Dragoon's Lance, Paladin's Arms and White Mage's Staff turns him into a huge attacker. Outside the set, Hero of Bladehold, Mentor of the Meek and Cathars' Crusade are the best cards.\n\nGo wide, hit for a lot, and use Akroma's Will for a one-turn kill. It's simple, but a wrath ruins it.",
+  "synergies": [
+   "tokens",
+   "equipment",
+   "soldiers"
+  ],
+  "keyFFCards": [
+   "Moogles' Valor",
+   "Adeline, Resplendent Cathar",
+   "Champions from Beyond",
+   "Summon: Knights of Round",
+   "Skullclamp",
+   "The Wind Crystal",
+   "Rogue's Passage",
+   "Aerith Rescue Mission",
+   "Slash of Light",
+   "The Crystal's Chosen",
+   "Dragoon's Lance",
+   "White Mage's Staff",
+   "Akroma's Will",
+   "Solemn Simulacrum",
+   "Paladin's Arms",
+   "Dwarven Castle Guard"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Hero of Bladehold",
+    "why": "Elite go-wide threat"
+   },
+   {
+    "card": "Mentor of the Meek",
+    "why": "Draw engine"
+   },
+   {
+    "card": "Lossarnach Captain",
+    "why": "Anthem"
+   },
+   {
+    "card": "Keeper of the Accord",
+    "why": "Token generation"
+   },
+   {
+    "card": "Elspeth, Storm Slayer",
+    "why": "Token generation"
+   },
+   {
+    "card": "Mondrak, Glory Dominus",
+    "why": "Token doubling"
+   }
+  ],
+  "combos": [
+   "Ashnod's Altar + Cathars' Crusade (outside the pool) is a common loop"
+  ],
+  "strengths": [
+   "Cheap",
+   "Big when wide",
+   "Strong mono-white tokens"
+  ],
+  "weaknesses": [
+   "Weak to wrath",
+   "Needs board",
+   "Plain strategy"
+  ],
+  "tips": [
+   "Hold Akroma's Will for the alpha strike",
+   "Skullclamp for card advantage",
+   "Don't overextend"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Squall, Gunblade Duelist",
+  "tagline": "Pick a number, punish attacks that match it.",
+  "archetype": "Forced combat chaos",
+  "overview": "Squall chooses a number as he enters, and whenever creatures attack an opponent and any has power or toughness equal to that number, he deals damage equal to his power to the defending player. It is a Mardu forced-combat deck that wants to attack with a wide variety of creatures.\n\nTop FF includes Seifer, Balamb Rival, Isshin, Two Heavens as One, Rinoa, Angel Wing, Bastion Protector and Fated Clash. Outside the set, Windcrag Siege, Breena, the Demagogue and Disrupt Decorum are strong.\n\nChoose a number that your creatures hit often (like 1 or 2), then attack with tokens. Forced combat spells make the opponents attack each other.",
+  "synergies": [
+   "aggro",
+   "tokens",
+   "equipment"
+  ],
+  "keyFFCards": [
+   "Seifer, Balamb Rival",
+   "Isshin, Two Heavens as One",
+   "Rinoa, Angel Wing",
+   "Bastion Protector",
+   "Fated Clash",
+   "Lightning, Army of One",
+   "Duelist's Flame",
+   "Squall, SeeD Mercenary",
+   "Adeline, Resplendent Cathar",
+   "Morbid Opportunist",
+   "Loran of the Third Path",
+   "Gix, Yawgmoth Praetor",
+   "Eye of Nidhogg",
+   "Professional Face-Breaker",
+   "Champion's Helm",
+   "Judgment of Alexander"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Windcrag Siege",
+    "why": "Mardu forced-combat payoff"
+   },
+   {
+    "card": "Breena, the Demagogue",
+    "why": "Forces opponents to attack"
+   },
+   {
+    "card": "Kardur, Doomscourge",
+    "why": "Forced combat"
+   },
+   {
+    "card": "Disrupt Decorum",
+    "why": "Forced combat"
+   },
+   {
+    "card": "Goblin Spymaster",
+    "why": "Token fodder"
+   },
+   {
+    "card": "Taunt from the Rampart",
+    "why": "Forced combat"
+   }
+  ],
+  "combos": [
+   "Aurelia, the Warleader + Helm of the Host (outside the pool)"
+  ],
+  "strengths": [
+   "Hits harder with tokens",
+   "Politics through forced combat",
+   "Fits aggro"
+  ],
+  "weaknesses": [
+   "Three colors",
+   "Needs attackers matching the number",
+   "Squall is fragile"
+  ],
+  "tips": [
+   "Choose a number your tokens hit",
+   "Attack with many small creatures",
+   "Use forced-combat to redirect"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Squall, SeeD Mercenary",
+  "tagline": "Double strike on solo attackers and recursion on every hit.",
+  "archetype": "Voltron recursion",
+  "overview": "Squall gives any creature that attacks alone double strike, and whenever he deals combat damage he returns a permanent with mana value 3 or less from your graveyard. With double strike he returns two permanents per attack.\n\nThe deck is Orzhov voltron/reanimator: Reanimate, Stitcher's Supplier, Millikin, Zack Fair, Buster Sword, Mask of Memory, Key to the City and Bastion Protector. cEDH players use Squall to recur stax pieces and combo pieces.\n\nAttack alone, protect with equipment, and rebuild your board each turn. The deck can win through commander damage or by recurring sacrifice engines.",
+  "synergies": [
+   "voltron",
+   "graveyard",
+   "equipment"
+  ],
+  "keyFFCards": [
+   "Key to the City",
+   "Mask of Memory",
+   "Rogue's Passage",
+   "Blitzball",
+   "Bastion Protector",
+   "Stitcher's Supplier",
+   "Swiftfoot Boots",
+   "Zack Fair",
+   "Puresteel Paladin",
+   "Buster Sword",
+   "Cloud, Midgar Mercenary",
+   "Fang, Fearless l'Cie",
+   "Trailblazer's Boots",
+   "Millikin",
+   "Danitha Capashen, Paragon",
+   "Command Beacon"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Accursed Marauder",
+    "why": "Sacrifice outlet creature"
+   },
+   {
+    "card": "Plaguecrafter",
+    "why": "Edict recursion"
+   },
+   {
+    "card": "Selfless Spirit",
+    "why": "Protection"
+   },
+   {
+    "card": "Jirina, Dauntless General",
+    "why": "Recursion"
+   },
+   {
+    "card": "Ripples of Undeath",
+    "why": "Self-mill enabler"
+   },
+   {
+    "card": "Buried Alive",
+    "why": "Tutor and mill"
+   }
+  ],
+  "combos": [
+   "Warren Soultrader + Gravecrawler + Blood Artist (outside the pool)"
+  ],
+  "strengths": [
+   "Resilient",
+   "Strong recursion",
+   "Flexible builds"
+  ],
+  "weaknesses": [
+   "Must attack alone",
+   "Vulnerable to removal",
+   "Needs unblockability"
+  ],
+  "tips": [
+   "Attack alone",
+   "Hold protection",
+   "Recur utility permanents"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Sram, Senior Edificer",
+  "tagline": "Every Aura, Equipment, or Vehicle you cast draws a card.",
+  "archetype": "Equipment voltron",
+  "overview": "Sram draws a card for every Aura, Equipment, or Vehicle spell you cast, making an equipment shell self-sustaining. It's a mono-white voltron deck with Puresteel Paladin, Danitha Capashen, Colossus Hammer, Darksteel Plate, Swiftfoot Boots, and Lightning Greaves.\n\nOutside the set, Sigarda's Aid, All That Glitters and Open the Armory help. Build with many equipments, cast them for value, and equip your best creature.\n\nIt wins by voltron damage or by overwhelming card advantage. Board wipes are a problem, but you can rebuild quickly.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "Puresteel Paladin",
+   "Danitha Capashen, Paragon",
+   "Colossus Hammer",
+   "Swiftfoot Boots",
+   "Dispatch",
+   "Sword of the Animist",
+   "Explorer's Scope",
+   "Cid, Freeflier Pilot",
+   "Mask of Memory",
+   "Rogue's Passage",
+   "Trailblazer's Boots",
+   "Cloud, Midgar Mercenary",
+   "Darksteel Plate",
+   "Lightning Greaves",
+   "Conqueror's Flail",
+   "Armory Automaton"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Sigarda's Aid",
+    "why": "Flash equipment"
+   },
+   {
+    "card": "All That Glitters",
+    "why": "Big Aura"
+   },
+   {
+    "card": "Open the Armory",
+    "why": "Tutor"
+   },
+   {
+    "card": "Bone Saw",
+    "why": "Free equipment"
+   },
+   {
+    "card": "Foundry Inspector",
+    "why": "Cost reduction"
+   },
+   {
+    "card": "Cathar's Shield",
+    "why": "Cheap equipment"
+   }
+  ],
+  "combos": [
+   "Sensei's Divining Top + Mystic Forge + Cloud Key (outside the pool) is a known engine"
+  ],
+  "strengths": [
+   "Card advantage",
+   "Cheap",
+   "Strong equipment synergy"
+  ],
+  "weaknesses": [
+   "Needs creatures",
+   "Sweepers hurt",
+   "Mono-white removal limits"
+  ],
+  "tips": [
+   "Cast cheap equipment",
+   "Equip protection",
+   "Draw before attacking"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Stiltzkin, Moogle Merchant",
+  "tagline": "Donate junk to opponents and draw cards from it.",
+  "archetype": "Donate group hug",
+  "overview": "Stiltzkin is a one-mana lifelinker whose ability gives an opponent control of another permanent you control and draws you a card. It's the classic Donate deck: give opponents Coveted Jewel, Cut a Deal, or Promise of Loyalty and draw.\n\nFF cards: Tataru Taru, Delivery Moogle, Secret Rendezvous, Moogles' Valor and Sun Titan. Outside the set, Nine Lives, Rust Elemental and Steel Golem are the chosen donate fodder.\n\nPlay politically: donate bad cards and make the table dependent on you. Win with a combo like Approach of the Second Sun.",
+  "synergies": [
+   "control",
+   "draw",
+   "moogles"
+  ],
+  "keyFFCards": [
+   "Tataru Taru",
+   "Delivery Moogle",
+   "Cut a Deal",
+   "Loran of the Third Path",
+   "Secret Rendezvous",
+   "Coveted Jewel",
+   "Moogles' Valor",
+   "Promise of Loyalty",
+   "Thought Vessel",
+   "Ishgard, the Holy See",
+   "Sun Titan",
+   "Summon: Good King Mog XII",
+   "Mangara, the Diplomat",
+   "Farewell",
+   "Archaeomancer's Map",
+   "Authority of the Consuls"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Nine Lives",
+    "why": "Donate fodder"
+   },
+   {
+    "card": "Steel Golem",
+    "why": "Restriction fodder"
+   },
+   {
+    "card": "Rust Elemental",
+    "why": "Fodder"
+   },
+   {
+    "card": "Transcendence",
+    "why": "Life-based donation"
+   },
+   {
+    "card": "Jinxed Idol",
+    "why": "Classic donate target"
+   },
+   {
+    "card": "Jinxed Choker",
+    "why": "Donate target"
+   }
+  ],
+  "combos": [
+   "Approach of the Second Sun + Reprieve (outside the pool)"
+  ],
+  "strengths": [
+   "Cheap",
+   "Cards on demand",
+   "Politics"
+  ],
+  "weaknesses": [
+   "Needs fodder",
+   "Donations may help opponents",
+   "Low pressure"
+  ],
+  "tips": [
+   "Donate permanents that harm opponents",
+   "Keep lifelink up",
+   "Choose targets carefully"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Strago and Relm",
+  "tagline": "Steal spells from opponents' libraries each turn.",
+  "archetype": "Theft chaos",
+  "overview": "Strago and Relm's Sketch and Lore ability exiles cards from an opponent's library until an instant, sorcery, or creature, and lets you cast it for free. Creatures get haste and sacrifice at end.\n\nThe deck is a red theft shell with Triple Triad, Gogo, Mysterious Mime, Chaos Warp and Ultimate Magic: Meteor. Outside the set, Wand of Wonder, Battlemage's Bracers and Rings of Brighthearth.\n\nPlay ramp, activate each turn at sorcery speed, and chain spells. It's inconsistent but fun.",
+  "synergies": [
+   "copy",
+   "spellslinger",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "Triple Triad",
+   "Summon: Esper Valigarmanda",
+   "Gogo, Mysterious Mime",
+   "Lightning Greaves",
+   "The Fire Crystal",
+   "Solemn Simulacrum",
+   "Chaos Warp",
+   "Arcane Signet",
+   "Ultimate Magic: Meteor",
+   "Thought Vessel",
+   "Ragavan, Nimble Pilferer",
+   "Mind Stone",
+   "Temple of the False God",
+   "Vaan, Street Thief",
+   "Big Score",
+   "Wayfarer's Bauble"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Battlemage's Bracers",
+    "why": "Doubles abilities"
+   },
+   {
+    "card": "Illusionist's Bracers",
+    "why": "Doubles abilities"
+   },
+   {
+    "card": "Rings of Brighthearth",
+    "why": "Copies abilities"
+   },
+   {
+    "card": "Wand of Wonder",
+    "why": "Chaos spell"
+   },
+   {
+    "card": "Plargg and Nassari",
+    "why": "Chaos value"
+   },
+   {
+    "card": "Etali, Primal Storm",
+    "why": "Free spells"
+   }
+  ],
+  "combos": [
+   "Reiterate + Jeska's Will (outside the pool)"
+  ],
+  "strengths": [
+   "Free spells",
+   "Disrupts opponents",
+   "Chaotic fun"
+  ],
+  "weaknesses": [
+   "Random",
+   "Slow ramp",
+   "Weak to removal"
+  ],
+  "tips": [
+   "Ramp first",
+   "Use at sorcery speed",
+   "Protect Strago"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Syr Konrad, the Grim",
+  "tagline": "Every creature death pings the table; also mills everyone.",
+  "archetype": "Aristocrats mill",
+  "overview": "Syr Konrad deals 1 damage to each opponent whenever a creature dies, a creature card goes to the graveyard from elsewhere, or a creature leaves your graveyard. {1}{B} mills each player.\n\nThe deck is Mono-black aristocrats/reanimator with Stitcher's Supplier, Millikin, Morbid Opportunist, Murderous Rider, Skullclamp, Yawgmoth, Thran Physician and Reanimate. Outside the set, Mindcrank and Mesmeric Orb are key.\n\nUse sacrifice outlets and mill to ping the table. Reanimate with Reanimate to pay off triggers.",
+  "synergies": [
+   "aristocrats",
+   "graveyard",
+   "control"
+  ],
+  "keyFFCards": [
+   "Stitcher's Supplier",
+   "Millikin",
+   "Morbid Opportunist",
+   "Solemn Simulacrum",
+   "Murderous Rider",
+   "Pitiless Plunderer",
+   "Rise of the Dark Realms",
+   "Skullclamp",
+   "Scavenger Grounds",
+   "Stitch Together",
+   "Bastion of Remembrance",
+   "High Market",
+   "Mind Stone",
+   "Commander's Sphere",
+   "Yawgmoth, Thran Physician",
+   "Reanimate"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Mindcrank",
+    "why": "Drain engine"
+   },
+   {
+    "card": "Mesmeric Orb",
+    "why": "Mill fuel"
+   },
+   {
+    "card": "Bloodchief Ascension",
+    "why": "Combo piece"
+   },
+   {
+    "card": "Gravecrawler",
+    "why": "Recursion"
+   },
+   {
+    "card": "Phyrexian Altar",
+    "why": "Sacrifice outlet"
+   },
+   {
+    "card": "Tortured Existence",
+    "why": "Recursion"
+   }
+  ],
+  "combos": [
+   "Mindcrank + Bloodchief Ascension (outside the pool)",
+   "Gravecrawler + Phyrexian Altar (outside)"
+  ],
+  "strengths": [
+   "Mono-black",
+   "Incremental damage",
+   "Strong recursion"
+  ],
+  "weaknesses": [
+   "Needs fodder",
+   "Slow",
+   "Graveyard hate"
+  ],
+  "tips": [
+   "Mill for triggers",
+   "Pair with Skullclamp",
+   "Target opponents with low life"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Tataru Taru",
+  "tagline": "Card draw for everyone; Treasure when they draw off-turn.",
+  "archetype": "Group hug Treasure",
+  "overview": "Tataru draws you a card, lets an opponent draw, and creates a Treasure whenever an opponent draws off-turn (once per turn). It supports blink and group hug decks.\n\nFF support: Loran of the Third Path, Cut a Deal, Secret Rendezvous, Thought Vessel, Champions from Beyond and Ishgard, the Holy See. Outside the set, Temple Bell and Mikokoro give off-turn draws.\n\nPlay politically and benefit from opponents' draws. Win with a combo or a few strong creatures.",
+  "synergies": [
+   "draw-punish",
+   "treasure",
+   "blink"
+  ],
+  "keyFFCards": [
+   "Loran of the Third Path",
+   "Cut a Deal",
+   "Secret Rendezvous",
+   "Thought Vessel",
+   "Champions from Beyond",
+   "Ishgard, the Holy See",
+   "Summon: Yojimbo",
+   "Promise of Loyalty",
+   "Sun Titan",
+   "Archaeomancer's Map",
+   "Mangara, the Diplomat",
+   "Scavenger Grounds",
+   "Inspiring Statuary",
+   "Summon: Knights of Round",
+   "Solemn Simulacrum",
+   "Authority of the Consuls"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Temple Bell",
+    "why": "Off-turn draws"
+   },
+   {
+    "card": "Mikokoro, Center of the Sea",
+    "why": "Group draw"
+   },
+   {
+    "card": "Wedding Ring",
+    "why": "Draw sharing"
+   },
+   {
+    "card": "Restoration Angel",
+    "why": "Flicker to retrigger"
+   },
+   {
+    "card": "Felidar Guardian",
+    "why": "Blink"
+   },
+   {
+    "card": "Ephemerate",
+    "why": "Blink"
+   }
+  ],
+  "combos": [
+   "Approach of the Second Sun + Reprieve (outside the pool)"
+  ],
+  "strengths": [
+   "Cheap",
+   "Value",
+   "Politics"
+  ],
+  "weaknesses": [
+   "Gives opponents cards",
+   "Slow",
+   "Low impact"
+  ],
+  "tips": [
+   "Use at instant speed",
+   "Don't help the leader",
+   "Blink for extra draws"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Teferi, Mage of Zhalfir",
+  "tagline": "Flash creatures, and opponents can only cast at sorcery speed.",
+  "archetype": "Flash control",
+  "overview": "Teferi gives your creature cards flash while not on the battlefield, and forces opponents to cast spells only at sorcery speed. He is a blue control commander that dominates the stack.\n\nFF support includes Venser, Shaper Savant, Cryptic Command, Snapcaster Mage, Archmage Emeritus, Rhystic Study, Counterspell, Force of Negation, Dig Through Time and Brainstorm.\n\nHold counterspells, flash in creatures, and win with Laboratory Maniac or Hullbreaker Horror. A cEDH-viable shell.",
+  "synergies": [
+   "control",
+   "counterspell",
+   "wizards"
+  ],
+  "keyFFCards": [
+   "Venser, Shaper Savant",
+   "Cryptic Command",
+   "Snapcaster Mage",
+   "Archmage Emeritus",
+   "Rhystic Study",
+   "Dig Through Time",
+   "Counterspell",
+   "Force of Negation",
+   "Propaganda",
+   "Laboratory Maniac",
+   "Pull from Tomorrow",
+   "Solemn Simulacrum",
+   "Brainstorm",
+   "Sublime Epiphany",
+   "Temple of the False God",
+   "Rite of Replication"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Knowledge Pool",
+    "why": "Lock piece"
+   },
+   {
+    "card": "Arcanis the Omnipotent",
+    "why": "Card draw"
+   },
+   {
+    "card": "Gadwick, the Wizened",
+    "why": "Draw engine"
+   },
+   {
+    "card": "Rewind",
+    "why": "Counterspell"
+   },
+   {
+    "card": "Azami, Lady of Scrolls",
+    "why": "Wizard engine"
+   },
+   {
+    "card": "Hullbreaker Horror",
+    "why": "Win condition"
+   }
+  ],
+  "combos": [
+   "Teferi + Knowledge Pool (outside)",
+   "Hullbreaker Horror + Sol Ring (outside)"
+  ],
+  "strengths": [
+   "Counter wars",
+   "Flash threats",
+   "Lock pieces"
+  ],
+  "weaknesses": [
+   "Five mana with UUU",
+   "Reactive",
+   "Commander taxes"
+  ],
+  "tips": [
+   "Hold counters",
+   "Flash threats at end of turn",
+   "Cast spells on your turn"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Tellah, Great Sage",
+  "tagline": "Cast a spell, make a Hero; cast a big one, draw two.",
+  "archetype": "Spellslinger tokens X",
+  "overview": "Tellah makes a Hero token whenever you cast a noncreature spell, draws two cards on four-plus mana, and with eight-plus mana sacrifices himself for damage equal to that mana to each opponent.\n\nThe deck is Izzet spellslinger/X-spells: The Emperor of Palamecia, Prompto Argentum, Big Score, Everflowing Chalice, Shantotto, Skullclamp, Ultros and Vivi Ornitier. Outside: Mana Geyser, Reiterate, Comet Storm and Crackle with Power.\n\nBuild up a Hero army, then cast a huge X spell to finish the game.",
+  "synergies": [
+   "spellslinger",
+   "tokens",
+   "big-mana"
+  ],
+  "keyFFCards": [
+   "The Emperor of Palamecia",
+   "Prompto Argentum",
+   "Big Score",
+   "Everflowing Chalice",
+   "Shantotto, Tactician Magician",
+   "Skullclamp",
+   "Thought Vessel",
+   "Ring of the Lucii",
+   "Ultros, Obnoxious Octopus",
+   "Vivi Ornitier",
+   "Relm's Sketching",
+   "Pull from Tomorrow",
+   "Memories Returning",
+   "Lindblum, Industrial Regency",
+   "Cryptic Command",
+   "Sorceress's Schemes"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Mana Geyser",
+    "why": "Mana for big casts"
+   },
+   {
+    "card": "Comet Storm",
+    "why": "Finisher"
+   },
+   {
+    "card": "Crackle with Power",
+    "why": "Finisher"
+   },
+   {
+    "card": "Jaya's Immolating Inferno",
+    "why": "Finisher"
+   },
+   {
+    "card": "Thran Dynamo",
+    "why": "Ramp"
+   },
+   {
+    "card": "Rewind",
+    "why": "Counterspell"
+   }
+  ],
+  "combos": [
+   "Reiterate + Mana Geyser (outside the pool)"
+  ],
+  "strengths": [
+   "Explosive",
+   "Card advantage",
+   "Spells matter"
+  ],
+  "weaknesses": [
+   "Needs mana",
+   "Sacrifices himself",
+   "Removal"
+  ],
+  "tips": [
+   "Cast big spells",
+   "Make heroes first",
+   "Keep him alive"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Terra, Herald of Hope",
+  "tagline": "Mill two each combat and reanimate small creatures.",
+  "archetype": "Mardu reanimator",
+  "overview": "Terra mills two cards each combat, gains flying, and when she deals combat damage lets you pay {2} to return a creature with power 3 or less from your graveyard. It's an aggro reanimator deck.\n\nFF: Celes, Rune Knight, Stitcher's Supplier, Reanimate, Priest of Fell Rites, Anger, Stitch Together, Siegfried, Famed Swordsman and Locke, Treasure Hunter. Outside: Karmic Guide, Buried Alive, Faithless Looting.\n\nAttack each turn, reanimate value creatures, and combo with Ashnod's Altar if you want.",
+  "synergies": [
+   "graveyard",
+   "aristocrats",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Celes, Rune Knight",
+   "Stitcher's Supplier",
+   "Reanimate",
+   "Priest of Fell Rites",
+   "Anger",
+   "Stitch Together",
+   "Siegfried, Famed Swordsman",
+   "Locke, Treasure Hunter",
+   "Meteor Golem",
+   "General Leo Cristophe",
+   "Gogo, Mysterious Mime",
+   "Banon, the Returners' Leader",
+   "Rise of the Dark Realms",
+   "Key to the City",
+   "High Market",
+   "Solemn Simulacrum"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Karmic Guide",
+    "why": "Reanimation combo"
+   },
+   {
+    "card": "Sister Hospitaller",
+    "why": "Combo piece"
+   },
+   {
+    "card": "Buried Alive",
+    "why": "Tutor"
+   },
+   {
+    "card": "Faithless Looting",
+    "why": "Discard outlet"
+   },
+   {
+    "card": "Alesha, Who Laughs at Fate",
+    "why": "Recursion"
+   },
+   {
+    "card": "Accursed Marauder",
+    "why": "Sacrifice outlet"
+   }
+  ],
+  "combos": [
+   "Karmic Guide + Ashnod's Altar + Terra (outside the pool)"
+  ],
+  "strengths": [
+   "Self-sustaining",
+   "Evasion",
+   "Many builds"
+  ],
+  "weaknesses": [
+   "Power 3 or less",
+   "Three colors",
+   "Fragile"
+  ],
+  "tips": [
+   "Mill for targets",
+   "Pay 2 for reanimation",
+   "Protect Terra"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Terra, Magical Adept // Esper Terra",
+  "tagline": "Mill five, transform into an Enchantress with Saga copies.",
+  "archetype": "Sagas enchantress",
+  "overview": "Terra mills five and returns an enchantment, then transforms for {4}{R}{G}. Esper Terra copies nonlegendary enchantments (Sagas especially) and adds a big burst of mana.\n\nFF Summons (Saga creatures) are the core: Summon: Titan, Fenrir, Bahamut, Primal Odin, Yojimbo, Knights of Round, Valefor, Esper Valigarmanda, Shiva, Kujata, Ixion and more.\n\nCast Sagas, transform Terra, and copy them. Outside: Sythis, Enchantress's Presence, Eidolon of Blossoms.",
+  "synergies": [
+   "summons",
+   "enchantments",
+   "graveyard"
+  ],
+  "keyFFCards": [
+   "Summon: Titan",
+   "Summon: Fenrir",
+   "Summon: Bahamut",
+   "Summon: Primal Odin",
+   "Summon: Yojimbo",
+   "Yuna, Hope of Spira",
+   "Summon: Knights of Round",
+   "Rydia, Summoner of Mist",
+   "Garnet, Princess of Alexandria",
+   "Summon: Valefor",
+   "Summon: Esper Valigarmanda",
+   "Summon: Shiva",
+   "Esper Origins",
+   "Summon: Kujata",
+   "Summon: Ixion",
+   "O'aka, Traveling Merchant"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Sythis, Harvest's Hand",
+    "why": "Enchantress draw"
+   },
+   {
+    "card": "Enchantress's Presence",
+    "why": "Enchantress draw"
+   },
+   {
+    "card": "Eidolon of Blossoms",
+    "why": "Enchantress draw"
+   },
+   {
+    "card": "Tom Bombadil",
+    "why": "Saga payoff"
+   },
+   {
+    "card": "Narci, Fable Singer",
+    "why": "Saga support"
+   },
+   {
+    "card": "Weaver of Harmony",
+    "why": "Saga support"
+   }
+  ],
+  "combos": [
+   "Terra + Summon: Esper Valigarmanda + Clash of the Eikons"
+  ],
+  "strengths": [
+   "Strong Saga synergy",
+   "Flexible",
+   "Ramp"
+  ],
+  "weaknesses": [
+   "Five colors",
+   "Complex",
+   "Needs mana"
+  ],
+  "tips": [
+   "Flip when sagas are available",
+   "Keep sagas in hand",
+   "Use ramp"
+  ],
+  "power": 6,
+  "pairs": "Back face: Esper Terra, a Saga that copies nonlegendary enchantments and adds {W}{W}{U}{U}{B}{B}{R}{R}{G}{G}."
+ },
+ {
+  "name": "Thancred Waters",
+  "tagline": "Flash blocker that makes your legend indestructible.",
+  "archetype": "Legends protection",
+  "overview": "Thancred has flash and gives another legendary permanent indestructible while he stays, and gains indestructible whenever you cast a noncreature spell.\n\nFF: Venat, Rosa, Elena, Dancer's Chakrams, The Wind Crystal, Tataru Taru, Adeline, Vanquish the Horde, Cleansing Nova. Outside: Odric, Minas Tirith, Gandalf the White, Reprieve.\n\nA mono-white legends pillow-fort deck. Low power.",
+  "synergies": [
+   "legends",
+   "protection",
+   "control"
+  ],
+  "keyFFCards": [
+   "Venat, Heart of Hydaelyn",
+   "Rosa, Resolute White Mage",
+   "Elena, Turk Recruit",
+   "Dancer's Chakrams",
+   "The Wind Crystal",
+   "Tataru Taru",
+   "Adeline, Resplendent Cathar",
+   "Vanquish the Horde",
+   "Cleansing Nova",
+   "Restoration Magic",
+   "Loran of the Third Path",
+   "Aerith Gainsborough",
+   "Mangara, the Diplomat",
+   "Bastion Protector",
+   "Ultimate Magic: Holy",
+   "Auron, Venerated Guardian"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Odric, Lunarch Marshal",
+    "why": "Keyword sharing"
+   },
+   {
+    "card": "Gandalf the White",
+    "why": "Legend"
+   },
+   {
+    "card": "Flowering of the White Tree",
+    "why": "Protection"
+   },
+   {
+    "card": "Reprieve",
+    "why": "Protection"
+   },
+   {
+    "card": "Ephemerate",
+    "why": "Protection"
+   },
+   {
+    "card": "Minas Tirith",
+    "why": "Land"
+   }
+  ],
+  "combos": [
+   "Approach of the Second Sun + Reprieve (outside the pool)"
+  ],
+  "strengths": [
+   "Flash",
+   "Protection",
+   "Cheap"
+  ],
+  "weaknesses": [
+   "Low power",
+   "Five mana",
+   "Narrow"
+  ],
+  "tips": [
+   "Hold flash",
+   "Protect your best legend",
+   "Use noncreature spells"
+  ],
+  "power": 3
+ },
+ {
+  "name": "The Destined Black Mage",
+  "tagline": "Pings opponents when you cast noncreature spells.",
+  "archetype": "Black spellslinger burn",
+  "overview": "The Destined Black Mage is a deathtouch 3-drop that deals 1 damage to each opponent when you cast noncreature spells, 3 with a full party.\n\nFF: Black Mage's Rod, Circle of Power, Transpose, Cornered by Black Mages, Night's Whisper, Fandaniel, The Darkness Crystal, Dark Confidant, Snuff Out, Exsanguinate.\n\nCast many cheap noncreature spells and ping. A fun deck.",
+  "synergies": [
+   "spellslinger",
+   "wizards",
+   "control"
+  ],
+  "keyFFCards": [
+   "Black Mage's Rod",
+   "Circle of Power",
+   "Transpose",
+   "Cornered by Black Mages",
+   "Night's Whisper",
+   "Fandaniel, Telophoroi Ascian",
+   "The Darkness Crystal",
+   "Dark Confidant",
+   "Snuff Out",
+   "Morbid Opportunist",
+   "Exsanguinate",
+   "Varragoth, Bloodsky Sire",
+   "Dark Ritual",
+   "Syphon Mind",
+   "Midgar, City of Mako",
+   "Overkill"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Burakos, Party Leader",
+    "why": "Party support"
+   },
+   {
+    "card": "Changeling Outcast",
+    "why": "Party fodder"
+   },
+   {
+    "card": "Multiclass Baldric",
+    "why": "Party support"
+   },
+   {
+    "card": "Maskwood Nexus",
+    "why": "Party support"
+   },
+   {
+    "card": "Vito, Thorn of the Dusk Rose",
+    "why": "Life drain"
+   },
+   {
+    "card": "Basilisk Collar",
+    "why": "Deathtouch"
+   }
+  ],
+  "combos": [
+   "Vito + Exquisite Blood (outside the pool)"
+  ],
+  "strengths": [
+   "Cheap",
+   "Burn damage",
+   "Deathtouch"
+  ],
+  "weaknesses": [
+   "Slow damage",
+   "Fragile",
+   "Needs party"
+  ],
+  "tips": [
+   "Cast cheap spells",
+   "Build a party",
+   "Keep him alive"
+  ],
+  "power": 4
+ },
+ {
+  "name": "The Destined Thief",
+  "tagline": "Unblockable looter that draws three with a full party.",
+  "archetype": "Party unblockable",
+  "overview": "The Destined Thief is unblockable, makes another creature unblockable, and loots when your creatures connect; with a full party it draws three.\n\nFF: Jill, Shiva's Dominant, Astrologian's Planisphere, Sage's Nouliths, Chasm Skulker, An Offer You Can't Refuse, Swiftfoot Boots, Cryptic Command, Venser.\n\nA mono-blue evasive deck. Outside: Mist-Cloaked Herald and Nimble Trapfinder.",
+  "synergies": [
+   "flying",
+   "draw",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Jill, Shiva's Dominant",
+   "Astrologian's Planisphere",
+   "Sage's Nouliths",
+   "Chasm Skulker",
+   "An Offer You Can't Refuse",
+   "Swiftfoot Boots",
+   "Cryptic Command",
+   "Sword of the Animist",
+   "Genji Glove",
+   "Blue Mage's Cane",
+   "Fishing Gear",
+   "Rogue's Passage",
+   "Arcane Denial",
+   "Lightning Greaves",
+   "Thought Vessel",
+   "Venser, Shaper Savant"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Mist-Cloaked Herald",
+    "why": "Unblockable"
+   },
+   {
+    "card": "Geist of Saint Thalia",
+    "why": "Evasion"
+   },
+   {
+    "card": "Ioreth of the Healing House",
+    "why": "Party"
+   },
+   {
+    "card": "Nimble Trapfinder",
+    "why": "Party"
+   },
+   {
+    "card": "Vizier of Tumbling Sands",
+    "why": "Untap"
+   },
+   {
+    "card": "Amoeboid Changeling",
+    "why": "Party"
+   }
+  ],
+  "combos": [
+   "Ioreth + Vizier (outside the pool)"
+  ],
+  "strengths": [
+   "Evasion",
+   "Card draw",
+   "Cheap"
+  ],
+  "weaknesses": [
+   "Low impact",
+   "Needs creatures",
+   "Weak"
+  ],
+  "tips": [
+   "Make creatures unblockable",
+   "Use equipment",
+   "Counter threats"
+  ],
+  "power": 3
+ },
+ {
+  "name": "The Destined Warrior",
+  "tagline": "Four-color party aggro with huge team pumps.",
+  "archetype": "Party aggro",
+  "overview": "The Destined Warrior gives first strike, vigilance, menace, cost reduction for party classes, and +1/+0 or +3/+0 team pump with a full party.\n\nFF: The Destined Thief, White Mage, Black Mage, Rosa, Ardbert, Alisaie, Alphinaud, Dark Confidant, Locke Cole. Outside: Nalia de'Arnise, Burakos.\n\nBuild a full party fast and attack. Four-color mana.",
+  "synergies": [
+   "soldiers",
+   "wizards",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "The Destined Thief",
+   "The Destined White Mage",
+   "The Destined Black Mage",
+   "Rosa, Resolute White Mage",
+   "Ardbert, Warrior of Darkness",
+   "Mangara, the Diplomat",
+   "Alisaie Leveilleur",
+   "Alphinaud Leveilleur",
+   "Dark Confidant",
+   "Chaos Shrine's Black Crystal",
+   "Locke Cole",
+   "Tymna the Weaver",
+   "Akroma's Will",
+   "Thief's Knife",
+   "Restoration Magic",
+   "Champions from Beyond"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Nalia de'Arnise",
+    "why": "Party support"
+   },
+   {
+    "card": "Burakos, Party Leader",
+    "why": "Party"
+   },
+   {
+    "card": "Stick Together",
+    "why": "Party"
+   },
+   {
+    "card": "Linvala, Shield of Sea Gate",
+    "why": "Party"
+   },
+   {
+    "card": "Coveted Prize",
+    "why": "Party"
+   },
+   {
+    "card": "Multiclass Baldric",
+    "why": "Party"
+   }
+  ],
+  "combos": [
+   "Walking Ballista + The Destined White Mage (outside)"
+  ],
+  "strengths": [
+   "Cost reduction",
+   "Team pump",
+   "Evasion"
+  ],
+  "weaknesses": [
+   "Four colors",
+   "Fragile",
+   "Sweepers"
+  ],
+  "tips": [
+   "Party first",
+   "Alpha strike",
+   "Mana"
+  ],
+  "power": 5
+ },
+ {
+  "name": "The Destined White Mage",
+  "tagline": "Lifelink commander that turns lifegain into counters.",
+  "archetype": "Lifegain counters",
+  "overview": "The Destined White Mage gives lifelink and grows creatures whenever you gain life (three counters with full party).\n\nFF: Aerith Gainsborough, Minwu, White Mage, The Wind Crystal, Adventurer's Inn, Authority of the Consuls, Restoration Magic, Rosa, Alisaie, Walking Ballista.\n\nA mono-white lifegain deck. Outside: Soul Warden, Soul's Attendant.",
+  "synergies": [
+   "lifegain",
+   "counters",
+   "protection"
+  ],
+  "keyFFCards": [
+   "Aerith Gainsborough",
+   "Minwu, White Mage",
+   "The Wind Crystal",
+   "Adventurer's Inn",
+   "Authority of the Consuls",
+   "Restoration Magic",
+   "Rosa, Resolute White Mage",
+   "Alisaie Leveilleur",
+   "Damning Verdict",
+   "Excalibur II",
+   "Sunscorch Regent",
+   "Walking Ballista",
+   "Resourceful Defense",
+   "Mangara, the Diplomat",
+   "Ultimate Magic: Holy",
+   "White Mage's Staff"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Soul Warden",
+    "why": "Lifegain"
+   },
+   {
+    "card": "Soul's Attendant",
+    "why": "Lifegain"
+   },
+   {
+    "card": "Cleric Class",
+    "why": "Party"
+   },
+   {
+    "card": "Voice of the Blessed",
+    "why": "Lifegain"
+   },
+   {
+    "card": "Heliod, Sun-Crowned",
+    "why": "Combo"
+   },
+   {
+    "card": "Exemplar of Light",
+    "why": "Lifegain"
+   }
+  ],
+  "combos": [
+   "Walking Ballista + The Destined White Mage (outside)"
+  ],
+  "strengths": [
+   "Lifegain",
+   "Counters",
+   "Cheap"
+  ],
+  "weaknesses": [
+   "Slow",
+   "Narrow",
+   "Vulnerable"
+  ],
+  "tips": [
+   "Gain life",
+   "Spread counters",
+   "Hold removal"
+  ],
+  "power": 4
+ },
+ {
+  "name": "The Emperor of Palamecia // The Lord Master of Hell",
+  "tagline": "Mana rock with a transform that burns for every spell in your graveyard.",
+  "archetype": "Izzet spellslinger",
+  "overview": "The Emperor taps for U or R for noncreature spells and grows when you cast big noncreature spells, then transforms into The Lord Master of Hell that burns each opponent.\n\nFF: Big Score, Ring of the Lucii, Shantotto, Everflowing Chalice, Tellah, Prompto, Mizzix's Mastery, Sorceress's Schemes, Laughing Mad.\n\nOutside: Traumatize, Cut Your Losses, Riverchurn Monument.",
+  "synergies": [
+   "spellslinger",
+   "graveyard",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Big Score",
+   "Ring of the Lucii",
+   "Shantotto, Tactician Magician",
+   "Everflowing Chalice",
+   "Tellah, Great Sage",
+   "Rogue's Passage",
+   "Prompto Argentum",
+   "Mizzix's Mastery",
+   "Sorceress's Schemes",
+   "Swiftfoot Boots",
+   "Cryptic Command",
+   "Lightning Greaves",
+   "Laughing Mad",
+   "Nibelheim Aflame",
+   "Snort",
+   "Syncopate"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Traumatize",
+    "why": "Self-mill"
+   },
+   {
+    "card": "Cut Your Losses",
+    "why": "Self-mill"
+   },
+   {
+    "card": "Riverchurn Monument",
+    "why": "Mill"
+   },
+   {
+    "card": "Fact or Fiction",
+    "why": "Draw"
+   },
+   {
+    "card": "Hedron Archive",
+    "why": "Ramp"
+   },
+   {
+    "card": "Rewind",
+    "why": "Counter"
+   }
+  ],
+  "combos": [
+   "Riverchurn Monument + Traumatize (outside)"
+  ],
+  "strengths": [
+   "Mana",
+   "Flip",
+   "Good"
+  ],
+  "weaknesses": [
+   "Needs spells",
+   "Fragile",
+   "Slow"
+  ],
+  "tips": [
+   "Cast big spells",
+   "Flip",
+   "Protect"
+  ],
+  "power": 6,
+  "pairs": "Back face: The Lord Master of Hell, which deals damage equal to noncreature, nonland cards in your graveyard on attack."
+ },
+ {
+  "name": "The Wandering Minstrel",
+  "tagline": "Five-color Towns deck with free untapped lands.",
+  "archetype": "Towns lands",
+  "overview": "The Minstrel makes lands enter untapped, creates 2/2 all-color Elementals if you control five Towns, and pumps your team with five mana.\n\nFF Towns: Guadosalam, Gongaga, Gohn, Windurst, Sharlayan, Baron, Treno, Rabanastre, Balamb Garden, Insomnia, Crossroads Village, Vector, Zanarkand, Starting Town, Capital City.\n\nOutside: Tatyova, Lotus Cobra, Exploration, Springheart Nantuko.",
+  "synergies": [
+   "towns",
+   "big-mana",
+   "tokens"
+  ],
+  "keyFFCards": [
+   "Guadosalam, Farplane Gateway",
+   "Gongaga, Reactor Town",
+   "Gohn, Town of Ruin",
+   "Windurst, Federation Center",
+   "Sharlayan, Nation of Scholars",
+   "Baron, Airship Kingdom",
+   "Treno, Dark City",
+   "Rabanastre, Royal City",
+   "Balamb Garden, SeeD Academy",
+   "Insomnia, Crown City",
+   "Crossroads Village",
+   "Vector, Imperial Capital",
+   "Zanarkand, Ancient Metropolis",
+   "Starting Town",
+   "Capital City",
+   "Reach the Horizon"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Tatyova, Benthic Druid",
+    "why": "Landfall"
+   },
+   {
+    "card": "Lotus Cobra",
+    "why": "Landfall"
+   },
+   {
+    "card": "Exploration",
+    "why": "Extra land drops"
+   },
+   {
+    "card": "Aesi, Tyrant of Gyre Strait",
+    "why": "Landfall"
+   },
+   {
+    "card": "Crop Rotation",
+    "why": "Tutor"
+   },
+   {
+    "card": "Dryad of the Ilysian Grove",
+    "why": "Landfall"
+   }
+  ],
+  "combos": [
+   "Springheart Nantuko + Lotus Cobra (outside)"
+  ],
+  "strengths": [
+   "Lands",
+   "Tokens",
+   "Ramp"
+  ],
+  "weaknesses": [
+   "Weak commander",
+   "Five colors",
+   "Needs Towns"
+  ],
+  "tips": [
+   "Play Towns",
+   "Protect Minstrel",
+   "Use Elementals"
+  ],
+  "power": 5
+ },
+ {
+  "name": "The Warring Triad",
+  "tagline": "Mana-making God that wakes up with eight cards in the graveyard.",
+  "archetype": "Self-mill artifacts",
+  "overview": "The Warring Triad is a 3-mana God that isn't a creature until eight cards are in your graveyard; it taps and mills a card for mana of any color.\n\nFF: Millikin, Eden, Summon: Bahamut, Ultima, Wayfarer's Bauble, Trailblazer's Boots, Meteor Golem, World Map, Coveted Jewel, Blitzball.\n\nOutside: Codex Shredder, Crucible of Worlds, Junk Diver.",
+  "synergies": [
+   "artifacts",
+   "graveyard",
+   "big-mana"
+  ],
+  "keyFFCards": [
+   "Millikin",
+   "Eden, Seat of the Sanctum",
+   "Summon: Bahamut",
+   "Ultima, Origin of Oblivion",
+   "Wayfarer's Bauble",
+   "Trailblazer's Boots",
+   "Meteor Golem",
+   "World Map",
+   "Coveted Jewel",
+   "Blitzball",
+   "PuPu UFO",
+   "Sword of the Animist",
+   "Commander's Sphere",
+   "Chromatic Lantern",
+   "Capital City",
+   "Exotic Orchard"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Codex Shredder",
+    "why": "Mill"
+   },
+   {
+    "card": "Crucible of Worlds",
+    "why": "Land recursion"
+   },
+   {
+    "card": "Scrap Trawler",
+    "why": "Recursion"
+   },
+   {
+    "card": "Myr Retriever",
+    "why": "Recursion"
+   },
+   {
+    "card": "Junk Diver",
+    "why": "Recursion"
+   },
+   {
+    "card": "Blackblade Reforged",
+    "why": "Equipment"
+   }
+  ],
+  "combos": [
+   "Basalt Monolith + Forsaken Monument (outside)"
+  ],
+  "strengths": [
+   "Mana",
+   "Colorless",
+   "Flying haste"
+  ],
+  "weaknesses": [
+   "Needs graveyard",
+   "Weak",
+   "Slow"
+  ],
+  "tips": [
+   "Mill",
+   "Mana",
+   "Protect"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Thrasios, Triton Hero",
+  "tagline": "Partner ramp-and-draw engine for any four-mana investment.",
+  "archetype": "Simic value partner",
+  "overview": "Thrasios scries and either puts a land onto the battlefield or draws a card for {4}. It's a partner commander for Simic good-stuff, ramp, and combo.\n\nFF: Kinnan, Birds of Paradise, Rhystic Study, Laboratory Maniac, Force of Negation, An Offer You Can't Refuse, Azusa, Nyxbloom Ancient, Walking Ballista, Brainstorm, Counterspell.\n\nOutside: Thassa's Oracle, Eternal Witness, Cyclonic Rift, Mystic Remora.",
+  "synergies": [
+   "draw",
+   "ramp",
+   "counterspell"
+  ],
+  "keyFFCards": [
+   "Kinnan, Bonder Prodigy",
+   "Birds of Paradise",
+   "Rhystic Study",
+   "Laboratory Maniac",
+   "Force of Negation",
+   "An Offer You Can't Refuse",
+   "Azusa, Lost but Seeking",
+   "Nyxbloom Ancient",
+   "Nature's Claim",
+   "Carpet of Flowers",
+   "Walking Ballista",
+   "Arcane Denial",
+   "Brainstorm",
+   "Counterspell",
+   "Nature's Lore",
+   "Thought Vessel"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Thassa's Oracle",
+    "why": "Win"
+   },
+   {
+    "card": "Eternal Witness",
+    "why": "Value"
+   },
+   {
+    "card": "Cyclonic Rift",
+    "why": "Removal"
+   },
+   {
+    "card": "Mystic Remora",
+    "why": "Draw"
+   },
+   {
+    "card": "Seedborn Muse",
+    "why": "Untap"
+   },
+   {
+    "card": "Wilderness Reclamation",
+    "why": "Mana"
+   }
+  ],
+  "combos": [
+   "Kinnan + Basalt Monolith (outside)"
+  ],
+  "strengths": [
+   "Cheap",
+   "Partner",
+   "Value"
+  ],
+  "weaknesses": [
+   "No win condition",
+   "Four mana",
+   "Weak"
+  ],
+  "tips": [
+   "Pair",
+   "Ramp",
+   "Draw"
+  ],
+  "power": 6,
+  "pairs": "Partner (Thrasios can pair with any other partner commander)."
+ },
+ {
+  "name": "Tidus, Blitzball Star",
+  "tagline": "Artifacts grow Tidus and tap blockers.",
+  "archetype": "Artifact voltron",
+  "overview": "Tidus gets +1/+1 counters when artifacts enter and taps a creature when attacking.\n\nFF: Blitzball, Rikku, Blitzball Stadium, Rook Turret, Dispatch, Machinist's Arsenal, Swiftfoot Boots, Combat Tutorial, Ashe, Magic Damper, White Auracite, Relm's Sketching, Genji Glove.\n\nOutside: Foundry Inspector, Sai, Etherium Sculptor.",
+  "synergies": [
+   "artifacts",
+   "voltron",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Blitzball",
+   "Rikku, Resourceful Guardian",
+   "Blitzball Stadium",
+   "Rook Turret",
+   "Dispatch",
+   "Machinist's Arsenal",
+   "Swiftfoot Boots",
+   "Combat Tutorial",
+   "Ashe, Princess of Dalmasca",
+   "Magic Damper",
+   "Rogue's Passage",
+   "White Auracite",
+   "Relm's Sketching",
+   "Genji Glove",
+   "Weapons Vendor",
+   "Sage's Nouliths"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Foundry Inspector",
+    "why": "Cost reduction"
+   },
+   {
+    "card": "Sai, Master Thopterist",
+    "why": "Tokens"
+   },
+   {
+    "card": "Etherium Sculptor",
+    "why": "Cost reduction"
+   },
+   {
+    "card": "Mendicant Core",
+    "why": "Counters"
+   },
+   {
+    "card": "Thopter Spy Network",
+    "why": "Artifact"
+   },
+   {
+    "card": "Urza, Lord High Artificer",
+    "why": "Combo"
+   }
+  ],
+  "combos": [
+   "Urza + Animation Module + Kappa Cannoneer (outside)"
+  ],
+  "strengths": [
+   "Grows",
+   "Taps",
+   "Artifacts"
+  ],
+  "weaknesses": [
+   "Fragile",
+   "Two colors",
+   "Slow"
+  ],
+  "tips": [
+   "Cast artifacts",
+   "Attack",
+   "Equip"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Tidus, Yuna's Guardian",
+  "tagline": "Move counters, draw a card and proliferate every attack.",
+  "archetype": "Counters proliferate",
+  "overview": "Tidus moves counters between creatures and draws and proliferates when creatures with counters connect.\n\nFF: Sphere Grid, Yuna, Rikku, Damning Verdict, Wakka, Gyre Sage, Hardened Scales, Maester Seymour, Nesting Grounds, Incubation Druid, Shelinda, Protection Magic, Inspiring Call, Fathom Mage, Grateful Apparition, Luminous Broodmoth.\n\nOutside: Tekuthal, Herald of Secret Streams, Innkeeper's Talent.",
+  "synergies": [
+   "counters",
+   "draw",
+   "voltron"
+  ],
+  "keyFFCards": [
+   "Sphere Grid",
+   "Yuna, Grand Summoner",
+   "Rikku, Resourceful Guardian",
+   "Damning Verdict",
+   "Wakka, Devoted Guardian",
+   "Gyre Sage",
+   "Hardened Scales",
+   "Maester Seymour",
+   "Nesting Grounds",
+   "Incubation Druid",
+   "Shelinda, Yevon Acolyte",
+   "Protection Magic",
+   "Inspiring Call",
+   "Fathom Mage",
+   "Grateful Apparition",
+   "Luminous Broodmoth"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Tekuthal, Inquiry Dominus",
+    "why": "Proliferate"
+   },
+   {
+    "card": "Herald of Secret Streams",
+    "why": "Evasion"
+   },
+   {
+    "card": "Innkeeper's Talent",
+    "why": "Counters"
+   },
+   {
+    "card": "The Ozolith",
+    "why": "Counters"
+   },
+   {
+    "card": "Kami of Whispered Hopes",
+    "why": "Mana"
+   },
+   {
+    "card": "Arwen, Mortal Queen",
+    "why": "Counters"
+   }
+  ],
+  "combos": [
+   "Gatta and Luzzu + Hardened Scales + Walking Ballista"
+  ],
+  "strengths": [
+   "Card draw",
+   "Proliferate",
+   "Flexible"
+  ],
+  "weaknesses": [
+   "Three colors",
+   "Needs counters",
+   "Fragile"
+  ],
+  "tips": [
+   "Move counters",
+   "Attack",
+   "Protect"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Tifa Lockhart",
+  "tagline": "Landfall doubles her power; trample finishes games.",
+  "archetype": "Landfall voltron",
+  "overview": "Tifa doubles her power each land drop; with fetchlands and ramp she goes huge.\n\nFF: Evolving Wilds, Tifa's Limit Break, Ride the Shoopuf, Azusa, Traveling Chocobo, Sword of the Animist, Swiftfoot Boots, Tireless Tracker, Cultivate, Genji Glove, Summon: Titan, Prishe's Wanderings, Nature's Lore, Chocobo Racetrack, Sazh Katzroy.\n\nOutside: Scale Up, Terramorphic Expanse, Harrow.",
+  "synergies": [
+   "voltron",
+   "towns",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Evolving Wilds",
+   "Tifa's Limit Break",
+   "Ride the Shoopuf",
+   "Azusa, Lost but Seeking",
+   "Traveling Chocobo",
+   "Sword of the Animist",
+   "Swiftfoot Boots",
+   "Sazh's Chocobo",
+   "Tireless Tracker",
+   "Cultivate",
+   "Genji Glove",
+   "Summon: Titan",
+   "Prishe's Wanderings",
+   "Nature's Lore",
+   "Chocobo Racetrack",
+   "Sazh Katzroy"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Scale Up",
+    "why": "Pump"
+   },
+   {
+    "card": "Terramorphic Expanse",
+    "why": "Landfall"
+   },
+   {
+    "card": "Harrow",
+    "why": "Ramp"
+   },
+   {
+    "card": "Fabled Passage",
+    "why": "Landfall"
+   },
+   {
+    "card": "Adventuring Gear",
+    "why": "Equipment"
+   },
+   {
+    "card": "Mightform Harmonizer",
+    "why": "Doubles"
+   }
+  ],
+  "combos": [
+   "Scale Up + Evolving Wilds + Tifa"
+  ],
+  "strengths": [
+   "Mono-green",
+   "Trample",
+   "Landfall"
+  ],
+  "weaknesses": [
+   "Fragile",
+   "One-note",
+   "Needs lands"
+  ],
+  "tips": [
+   "Fetch",
+   "Attack",
+   "Protect"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Tifa, Martial Artist",
+  "tagline": "Seven-power creatures untap your team and add combats.",
+  "archetype": "Extra combats",
+  "overview": "Tifa has melee and, when creatures with power seven or more connect, untaps your team and adds a combat.\n\nFF: Lightning, Sephiroth, Bugenhagen, Professional Face-Breaker, Vincent, Tifa's Limit Break, Lightning Greaves, Clever Concealment, Sword of the Animist, Cloud, Buster Sword, Slayers' Stronghold, Nature's Lore, Birds of Paradise, Bastion Protector, Jumbo Cactuar.\n\nOutside: Goreclaw, Iroas, Xenagos, Karlach.",
+  "synergies": [
+   "aggro",
+   "voltron",
+   "equipment"
+  ],
+  "keyFFCards": [
+   "Lightning, Army of One",
+   "Sephiroth, Fallen Hero",
+   "Bugenhagen, Wise Elder",
+   "Professional Face-Breaker",
+   "Vincent, Vengeful Atoner",
+   "Tifa's Limit Break",
+   "Lightning Greaves",
+   "Clever Concealment",
+   "Sword of the Animist",
+   "Cloud, Ex-SOLDIER",
+   "Buster Sword",
+   "Slayers' Stronghold",
+   "Nature's Lore",
+   "Birds of Paradise",
+   "Bastion Protector",
+   "Jumbo Cactuar"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Goreclaw, Terror of Qal Sisma",
+    "why": "Power"
+   },
+   {
+    "card": "Iroas, God of Victory",
+    "why": "Combat"
+   },
+   {
+    "card": "Xenagos, God of Revels",
+    "why": "Haste"
+   },
+   {
+    "card": "Karlach, Fury of Avernus",
+    "why": "Extra combat"
+   },
+   {
+    "card": "Anzrag, the Quake-Mole",
+    "why": "Combat"
+   },
+   {
+    "card": "Garruk's Uprising",
+    "why": "Draw"
+   }
+  ],
+  "combos": [
+   "Jumbo Cactuar + Selvala (outside)"
+  ],
+  "strengths": [
+   "Extra combat",
+   "Untap",
+   "Power"
+  ],
+  "weaknesses": [
+   "Three colors",
+   "Needs seven power",
+   "Fragile"
+  ],
+  "tips": [
+   "Pump creatures",
+   "Attack",
+   "Protect"
+  ],
+  "power": 5
+ }
+]

@@ -1,0 +1,174 @@
+[
+ {
+  "name": "Edgar, Master Machinist",
+  "tagline": "Recast an artifact from the graveyard every turn, then swing as a giant.",
+  "archetype": "Artifact recursion",
+  "overview": "Edgar, Master Machinist is a four-mana 2/4 that turns your graveyard into a second hand for artifacts. Once during each of your turns you may cast an artifact spell from your graveyard (it enters tapped), and whenever Edgar attacks he gets +X/+0, where X is the greatest mana value among artifacts you control. Every artifact is both a repeatable resource and a power source.\n\nThe early game is cheap rocks and value: Mind Stone, Wayfarer's Bauble, Commander's Sphere and Solemn Simulacrum all leave the battlefield on their own, so Edgar can recast them for another land, card or Treasure-style payoff each turn. Millikin and Combustible Gearhulk help fill the yard, and Skullclamp on a 0/1 Millikin kills it for two cards, after which Edgar recasts the Millikin for two mana. Big targets like Meteor Golem (destroy a nonland permanent) and Combustible Gearhulk become recurring removal and card advantage once they hit the graveyard, and Walking Ballista returns with a new X.\n\nThe deck closes by making Edgar enormous. Angel of the Ruins and Meteor Golem are mana value 7, so one on board means Edgar attacks as a 9-power creature; Ultima Weapon adds +7/+7 and destroys a blocker each attack; Machinist's Arsenal gives +2/+2 for every artifact; and Key to the City or Smuggler's Copter push damage past blockers.\n\nEdgar himself is a fragile 2/4, but the artifacts keep working without him. Angel of the Ruins and Dispatch answer problem permanents.",
+  "synergies": [
+   "artifacts",
+   "graveyard",
+   "equipment"
+  ],
+  "keyFFCards": [
+   "Angel of the Ruins",
+   "Combustible Gearhulk",
+   "Machinist's Arsenal",
+   "Solemn Simulacrum",
+   "Meteor Golem",
+   "Mind Stone",
+   "Wayfarer's Bauble",
+   "Bronze Guardian",
+   "Skullclamp",
+   "Millikin",
+   "Walking Ballista",
+   "Ultima Weapon",
+   "Key to the City",
+   "Dispatch",
+   "Commander's Sphere",
+   "Smuggler's Copter"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Foundry Inspector",
+    "why": "Makes every artifact spell cost {1} less, so each Edgar recast from the graveyard is cheaper and you can recast an artifact and cast a second one from hand in the same turn."
+   },
+   {
+    "card": "Metalwork Colossus",
+    "why": "A huge artifact that can return itself from the graveyard by sacrificing another artifact; it is also a big mana value for Edgar's attack bonus."
+   },
+   {
+    "card": "Daretti, Scrap Savant",
+    "why": "Lets you sacrifice an artifact to reanimate another, stacking with Edgar's one-per-turn graveyard cast so you replay two artifacts per turn."
+   },
+   {
+    "card": "Goblin Engineer",
+    "why": "Tutors an artifact straight into the graveyard on entering, where Edgar can cast it, and can sacrifice artifacts to reuse others."
+   },
+   {
+    "card": "Scrap Trawler",
+    "why": "Whenever an artifact goes to the graveyard it fetches back a cheaper artifact card, feeding Edgar and rebuilding the board after sacrifice effects."
+   },
+   {
+    "card": "Slobad, Iron Goblin",
+    "why": "Turns spare artifacts into card draw by sacrificing them, putting more cheap artifacts into the graveyard for Edgar to recast."
+   },
+   {
+    "card": "Krark-Clan Ironworks",
+    "why": "Sacrifice artifacts for mana to power out big recasts, and each sacrificed artifact becomes another Edgar target."
+   }
+  ],
+  "combos": [
+   "Skullclamp + Millikin + Edgar (all FF-pool): equip Skullclamp to Millikin, it dies and draws two, then Edgar recasts Millikin for 2; repeat each turn.",
+   "Edgar + Mind Stone or Wayfarer's Bauble (all FF-pool): both sacrifice themselves, so Edgar recasts them every turn for repeating ramp and cards.",
+   "Edgar + Walking Ballista (all FF-pool): shoot it empty, then recast it from the graveyard with a bigger X each turn.",
+   "Edgar + Meteor Golem (all FF-pool, needs a way to put Golem in the yard such as chump blocks): recast it every turn as repeatable removal.",
+   "Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Foundry Inspector (needs outside cards): EDHREC's infinite artifact loop in the same shell."
+  ],
+  "strengths": [
+   "Turns every artifact that dies or sacrifices itself into a repeatable value engine",
+   "Attack power scales off your most expensive artifact, so a single 7-drop makes Edgar a real threat",
+   "Recurring Meteor Golem and Combustible Gearhulk give removal and card advantage without spending cards",
+   "Boros gives both artifact tools and equipment-style removal like Dispatch and Angel of the Ruins"
+  ],
+  "weaknesses": [
+   "Edgar is a 2/4 that dies to most removal and becomes a graveyard-only engine only while he lives",
+   "Graveyard hate such as Rest in Peace or Bojuka Bog shuts the whole plan down",
+   "Only one graveyard cast per turn, so the deck still needs a strong hand of artifacts",
+   "Artifact wipes hurt the board, and the recursion will not return noncreature non-artifact answers"
+  ],
+  "tips": [
+   "Prioritise artifacts that trigger when entering or sacrificing themselves: Solemn, Mind Stone, Bauble, Ballista",
+   "Count the mana value before attacking: with Angel of the Ruins or Meteor Golem out, Edgar swings for 9",
+   "Tutor and discard artifacts into the graveyard early so Edgar has a target the turn he lands",
+   "Use Skullclamp on Millikin as a cheap draw engine and keep Dispatch up as a cheap answer"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Exdeath, Void Warlock // Neo Exdeath, Dimension's End",
+  "tagline": "A three-mana Golgari mill engine that flips into a huge trampler.",
+  "archetype": "Self-mill reanimator",
+  "overview": "Exdeath, Void Warlock is a three-mana 3/3 that gains you 3 life on entering and transforms at your end step once six or more permanent cards sit in your graveyard. His flip side, Neo Exdeath, has trample and power equal to the number of permanent cards in your graveyard, so a deck that mills itself heavily turns a modest early play into a lethal attacker. Almost every self-mill creature in Black and Green is a good enabler.\n\nThe plan is to fill the yard quickly. Stitcher's Supplier on turn one mills three, Town Greeter mills four and finds a land, Shinra Reinforcements mills three and gains life, and Siegfried mills three then grows with the creatures it finds. Millikin ramps while milling, and Resentful Revelation sorts the top of your deck. Then you get value from the yard: Vanille, Cheerful l'Cie returns a permanent each time she enters, Fang, Fearless l'Cie draws whenever cards leave your graveyard, and Reanimate, Evil Reawakened and Fight On! turn dead creatures into threats. Diamond Weapon costs {1} less per permanent card in your yard, so it often lands on turn five as an 8/8 that cannot be damaged in combat.\n\nThe finish is Neo Exdeath with 10 or more power, Diamond Weapon, Gran Pulse Ochu pumped by its {8} ability, or Rise of the Dark Realms, which puts every creature from every graveyard onto your side. Syr Konrad pings and Cloud of Darkness removes blockers, and Vanille plus Fang can meld into Ragnarok.\n\nGraveyard hate is its nightmare, but life gain and recursion help it rebuild.",
+  "synergies": [
+   "graveyard",
+   "ramp",
+   "big-mana"
+  ],
+  "keyFFCards": [
+   "Diamond Weapon",
+   "Stitcher's Supplier",
+   "Cloud of Darkness",
+   "Vanille, Cheerful l'Cie",
+   "Fang, Fearless l'Cie",
+   "Summon: Titan",
+   "Town Greeter",
+   "Shinra Reinforcements",
+   "Siegfried, Famed Swordsman",
+   "Evil Reawakened",
+   "Syr Konrad, the Grim",
+   "Millikin",
+   "Resentful Revelation",
+   "Reanimate",
+   "Rise of the Dark Realms",
+   "Gran Pulse Ochu",
+   "Jumbo Cactuar",
+   "Sepulchral Primordial"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Splinterfright",
+    "why": "Mills you two cards every upkeep and grows with every creature card in the yard, working like a second Neo Exdeath that fills the graveyard for him."
+   },
+   {
+    "card": "Lord of Extinction",
+    "why": "Its power equals the cards in all graveyards, and it is a big cheap threat while your self-mill is also filling Exdeath's count."
+   },
+   {
+    "card": "Golgari Grave-Troll",
+    "why": "Dredge lets you refill the graveyard instead of drawing, so Neo Exdeath's power keeps climbing and you can still dig for answers."
+   },
+   {
+    "card": "Jarad, Golgari Lich Lord",
+    "why": "His size scales with creature cards in your yard and he can sacrifice a Jumbo Cactuar for a huge life-loss drain."
+   },
+   {
+    "card": "Satyr Wayfinder",
+    "why": "Mills the cards it does not take, grabbing a land while adding permanent cards that count for Neo Exdeath."
+   },
+   {
+    "card": "Grisly Salvage",
+    "why": "Pulls a creature or land from the top five and mills the rest, a cheap source of both card selection and graveyard fuel."
+   },
+   {
+    "card": "Aftermath Analyst",
+    "why": "Mills three when entering and later returns every land card from your graveyard to the battlefield, which converts the lands you milled into ramp."
+   }
+  ],
+  "combos": [
+   "Vanille, Cheerful l'Cie + Fang, Fearless l'Cie (all FF-pool): pay {3}{B}{G} at your first main phase to meld them into Ragnarok, a 7/6 with haste, trample and menace.",
+   "Jarad, Golgari Lich Lord + Jumbo Cactuar (needs outside card Jarad): attack with Cactuar for +9999 power, then sacrifice it to Jarad to drain the table.",
+   "Syr Konrad + Stitcher's Supplier or Millikin (all FF-pool): every creature card milled pings each opponent and every self-mill effect adds damage.",
+   "Reanimate or Evil Reawakened + Diamond Weapon (all FF-pool): Diamond Weapon is cheap to cast and strong to reanimate when milled."
+  ],
+  "strengths": [
+   "Cheap enablers: many one- to three-mana creatures mill three or four cards",
+   "Neo Exdeath is a large trampler that grows automatically with the graveyard",
+   "Plenty of recursion and life gain keeps the deck stable while it mills",
+   "Diamond Weapon and Rise of the Dark Realms provide explosive late-game finishers"
+  ],
+  "weaknesses": [
+   "Graveyard exile effects stop both the flip and the reanimator plan",
+   "Milling yourself can bin key pieces and requires careful sequencing",
+   "Exdeath needs to survive until your end step to flip, so removal on him delays the plan",
+   "Many enablers are small bodies that do little against a fast aggro deck"
+  ],
+  "tips": [
+   "Play the cheapest mill creature first so you flip Exdeath at your first end step after landing",
+   "Count only permanent cards: instants and sorceries in the yard do not add power",
+   "Use Reanimate on a big target an opponent just lost and spend the life loss with Shinra Reinforcements or Exdeath",
+   "Keep Fight On! for a key creature after a wipe, then replay Siegfried for counters"
+  ],
+  "power": 5,
+  "pairs": "Back face: Neo Exdeath, Dimension's End; transforms at six permanent cards in your graveyard."
+ }
+]

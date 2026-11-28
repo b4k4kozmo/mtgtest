@@ -1,0 +1,2587 @@
+[
+ {
+  "name": "Cloud, Midgar Mercenary",
+  "tagline": "A two-mana tutor that doubles every Equipment trigger.",
+  "archetype": "Equipment toolbox",
+  "overview": "Cloud costs WW, fetches any Equipment from your library the moment he lands, and then, once he is wearing something, doubles every triggered ability on himself or his gear. That makes him one of the best Equipment commanders ever printed: the tutor makes sure you always have the right piece, and the doubling turns ordinary Equipment into engines.\n\nThe deck is mono-white Equipment with a pile of cheap artifacts. Puresteel Paladin and Sram, Senior Edificer draw cards and make equip costs vanish, Danitha Capashen discounts the gear, and Buster Sword, Sword of the Animist and Genji Glove give Cloud real teeth. Once Cloud is equipped, ETB, attack and damage triggers on his gear fire twice, so a single connecting hit can draw, ramp and grow your board.\n\nIn a typical game you land Cloud on turn two, tutor Skullclamp, Buster Sword or a key Sword, and snowball. He is fragile at 2/1, so protect him with Swiftfoot Boots and a plan for removal; because he is cheap, recasting him re-tutors and keeps the gas flowing.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "Puresteel Paladin",
+   "Sram, Senior Edificer",
+   "Buster Sword",
+   "Sword of the Animist",
+   "Genji Glove",
+   "Cid, Freeflier Pilot",
+   "Danitha Capashen, Paragon",
+   "Dispatch",
+   "Colossus Hammer",
+   "Swiftfoot Boots",
+   "Zack Fair",
+   "Ultima Weapon",
+   "Skullclamp",
+   "Mask of Memory",
+   "Hero's Heirloom",
+   "Weapons Vendor"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Stoneforge Mystic",
+    "why": "Another Equipment tutor that cheats Batterskull-style bombs in."
+   },
+   {
+    "card": "Sword of Feast and Famine",
+    "why": "Top-tier protection and a doubled trigger on every connect."
+   },
+   {
+    "card": "Sword of Fire and Ice",
+    "why": "Doubled damage and card draw each hit."
+   },
+   {
+    "card": "Sigarda's Aid",
+    "why": "Flashes Equipment in and attaches for free."
+   },
+   {
+    "card": "Forge Anew",
+    "why": "Free equips once per turn with Puresteel-style pacing."
+   },
+   {
+    "card": "Hammer of Nazahn",
+    "why": "Indestructible, auto-attaching Equipment that fuels the tutor chain."
+   },
+   {
+    "card": "Steelshaper's Gift",
+    "why": "Another Equipment tutor."
+   }
+  ],
+  "combos": [
+   "Cloud + Puresteel Paladin (both FF-pool): Equipment ETBs and metalcraft draw, equips cost nothing so Cloud is dressed instantly",
+   "Cloud + Sword of Fire and Ice (outside): damage and draw triggers fire twice per hit"
+  ],
+  "strengths": [
+   "Tutors the exact Equipment you need on arrival",
+   "Cheap, resilient to recasting, and doubles card-advantage triggers",
+   "Huge Equipment pool across FF products"
+  ],
+  "weaknesses": [
+   "Dies easily to removal and wraths before gear matters",
+   "FF-only pool lacks the premium Swords and Stoneforge",
+   "Mono-white has limited interaction with big boards"
+  ],
+  "tips": [
+   "Tutor for Skullclamp or Puresteel Paladin early to start drawing before committing gear",
+   "Hold Swiftfoot Boots for Cloud in the face of open mana",
+   "Don't over-equip into a wrath; keep a second body ready"
+  ],
+  "power": 7
+ },
+ {
+  "name": "Cloud, Planet's Champion",
+  "tagline": "Double strike and indestructible on your turn: a Boros Equipment bruiser.",
+  "archetype": "Equipment voltron",
+  "overview": "Planet's Champion is a 4/4 for five that gets double strike and indestructible during your turn whenever it is equipped, and any equip activation targeting it is two mana cheaper. That is a very clean Voltron plan: one piece of gear turns him into a hard-to-block, hard-to-kill 21-damage clock.\n\nBoros colors give you a large pool of FF Equipment plus red extra-combat tools. Ultima Weapon, Buster Sword and Samurai's Katana provide stats, Firion and Freya Crescent make Equipment cheaper to deploy and attach, and Gilgamesh can drop several pieces from the top of your library. Beatrix and Steiner round out the knightly support.\n\nTypical games are fast: Cloud lands on five with a piece already out, equips for free-ish, and starts swinging with double strike. Indestructible only covers your turn, so protect him from exile and bounce effects on the opposing turn, and keep going wide with cheap equip bodies in case he gets answered.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Ultima Weapon",
+   "Beatrix, Loyal General",
+   "Adelbert Steiner",
+   "Puresteel Paladin",
+   "Freya Crescent",
+   "Danitha Capashen, Paragon",
+   "Samurai's Katana",
+   "Sram, Senior Edificer",
+   "Buster Sword",
+   "Firion, Wild Rose Warrior",
+   "Slash of Light",
+   "Gilgamesh, Master-at-Arms",
+   "Cloud, Midgar Mercenary",
+   "Swiftfoot Boots",
+   "Judgment Bolt"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Sword of Feast and Famine",
+    "why": "Protection plus untap lands; with double strike it triggers twice."
+   },
+   {
+    "card": "Embercleave",
+    "why": "Cheap, trample and double damage on a double striker."
+   },
+   {
+    "card": "Kaldra Compleat",
+    "why": "Haste, indestructible, and an Equipment fetch on connection."
+   },
+   {
+    "card": "Aggravated Assault",
+    "why": "Extra combats stack with double strike."
+   },
+   {
+    "card": "Stoneforge Mystic",
+    "why": "Tutors and cheats a bomb Equipment."
+   },
+   {
+    "card": "Open the Armory",
+    "why": "Tutors the Equipment you need."
+   },
+   {
+    "card": "Sigarda's Aid",
+    "why": "Flash Equipment onto a surprise attacker."
+   }
+  ],
+  "combos": [
+   "Cloud + any Equipment + Aggravated Assault (outside): repeated double-strike combats with enough mana",
+   "Gilgamesh + Cloud (both FF-pool): dump Equipment from the library onto the battlefield and attach for cheap"
+  ],
+  "strengths": [
+   "Double strike and indestructible makes a very real clock",
+   "Equip cost reduction lets him re-dress after removal",
+   "Strong Equipment toolbox from FIN, FIC and FCA"
+  ],
+  "weaknesses": [
+   "Only protected on your own turn",
+   "Five mana with no built-in tutor",
+   "Weak to exile, bounce and sweeper effects at instant speed"
+  ],
+  "tips": [
+   "Play cheap Equipment first so Cloud can attack the turn he lands",
+   "Keep Swiftfoot Boots mana up on opposing turns",
+   "Use the cheaper equip to rebuild after a wrath rather than overextending"
+  ],
+  "power": 7
+ },
+ {
+  "name": "Cyan, Vengeful Samurai",
+  "tagline": "A discounted double-striker that grows whenever your graveyard is used.",
+  "archetype": "Reanimator voltron",
+  "overview": "Cyan costs seven but gets cheaper for each creature in your graveyard, and has double strike and a +1/+1 counter whenever creatures leave your graveyard. The pitch is self-mill into a cheap, snowballing double-striker that doubles as a reanimation payoff.\n\nIn mono-white you do not have much natural self-mill, so the deck leans on recursion and sacrifice instead: Sun Titan, Millikin, Angel of the Ruins and General Leo Cristophe all pull creatures out of the yard, and each exile or reanimation puts a counter on Cyan. Zack Fair and Key to the City help dump cards.\n\nTypical games are slow: you chump, trade and stock the graveyard until Cyan can be cast for two or three mana, then start hitting. He is more a slow value engine than a fast threat, and you will want a plan for sweeper effects that wipes your board, since the graveyard is your real hand.",
+  "synergies": [
+   "graveyard",
+   "voltron",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Sun Titan",
+   "Millikin",
+   "The Warring Triad",
+   "Zack Fair",
+   "Key to the City",
+   "Angel of the Ruins",
+   "Luminous Broodmoth",
+   "Rogue's Passage",
+   "General Leo Cristophe",
+   "Coin of Fate",
+   "Mask of Memory",
+   "Cloudbound Moogle",
+   "Skullclamp",
+   "Phoenix Down",
+   "Elena, Turk Recruit"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Selfless Spirit",
+    "why": "Sacrificing it fills the yard and protects the team."
+   },
+   {
+    "card": "Selfless Samurai",
+    "why": "Another sacrifice outlet that fills the graveyard cheaply."
+   },
+   {
+    "card": "Cathar Commando",
+    "why": "Cheap graveyard filler."
+   },
+   {
+    "card": "Smile at Death",
+    "why": "Mass returns small creatures, triggering counters."
+   },
+   {
+    "card": "Kami of False Hope",
+    "why": "Fog effect that fills the yard on sacrifice."
+   },
+   {
+    "card": "Benevolent Bodyguard",
+    "why": "Protects your threats and fills the graveyard."
+   }
+  ],
+  "combos": [
+   "Cyan + Sun Titan (both FF-pool): each Titan trigger returns a permanent and grows Cyan",
+   "Cyan + sacrifice outlet + Luminous Broodmoth (both FF-pool): recursion chain that grows Cyan on every exit"
+  ],
+  "strengths": [
+   "Gets cheaper and bigger as the game goes on",
+   "Double strike makes commander damage fast",
+   "Plays well with recursion that is naturally in white"
+  ],
+  "weaknesses": [
+   "Mono-white has few ways to fill the graveyard",
+   "Slow start and weak to graveyard hate",
+   "Seven mana without enough creatures is clunky"
+  ],
+  "tips": [
+   "Do not hard-cast Cyan; wait until your graveyard has four or five creatures",
+   "Hold Sun Titan to recur your cheap cost-reducers",
+   "Keep a sacrifice outlet to protect value from removal"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Danitha Capashen, Paragon",
+  "tagline": "A three-mana lifelink bruiser that makes Auras and Equipment cheaper.",
+  "archetype": "Equipment-Aura voltron",
+  "overview": "Danitha is a Knight with first strike, vigilance and lifelink for three, and she makes every Aura and Equipment cost one less. That is a bundle of defensive keywords and tax reduction on the same body, and it makes her an excellent first target for any gear you have.\n\nThe deck leans on the white Equipment toolbox: Puresteel Paladin and Sram, Senior Edificer are the best, with Colossus Hammer, Genji Glove and Sword of the Animist for power. Swiftfoot Boots, Champion's Helm and Hero's Blade add efficient protection and stats, while Auras are scarce in the FF pool, so Equipment is the main plan.\n\nGames usually go like this: land Danitha, play two cheap pieces in a turn, attach, and attack with a lifelinking first striker that wins combat. Because she gains life and has vigilance she can keep attacking while still holding the ground. The main risk is removal, so keep Swiftfoot Boots around.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "lifegain"
+  ],
+  "keyFFCards": [
+   "Puresteel Paladin",
+   "Sram, Senior Edificer",
+   "Colossus Hammer",
+   "Swiftfoot Boots",
+   "Mask of Memory",
+   "Hero's Heirloom",
+   "Rogue's Passage",
+   "Weapons Vendor",
+   "Adelbert Steiner",
+   "Genji Glove",
+   "Sword of the Animist",
+   "Hero's Blade",
+   "Champion's Helm",
+   "Explorer's Scope",
+   "Dragoon's Lance"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "All That Glitters",
+    "why": "A cheap Aura that scales with artifacts and enchantments."
+   },
+   {
+    "card": "Sigarda's Aid",
+    "why": "Flash in Equipment and attach."
+   },
+   {
+    "card": "Blackblade Reforged",
+    "why": "Huge boost for a legendary body."
+   },
+   {
+    "card": "Armored Ascension",
+    "why": "A Voltron Aura that gets cheaper."
+   },
+   {
+    "card": "Open the Armory",
+    "why": "Tutors an Equipment or Aura."
+   },
+   {
+    "card": "Thran Power Suit",
+    "why": "Cheap Equipment that gives big stats."
+   }
+  ],
+  "combos": [
+   "Danitha + Puresteel Paladin (both FF-pool): cheaper gear and free equips",
+   "Danitha + Colossus Hammer (both FF-pool): cheap to cast and brutal to equip"
+  ],
+  "strengths": [
+   "Resilient first strike, vigilance and lifelink body",
+   "Cheap Equipment and Auras make for a fast start",
+   "Gains life while attacking"
+  ],
+  "weaknesses": [
+   "Few Auras in the FF pool",
+   "Dies to board wipes and exile",
+   "Needs gear to threaten more than a 2/2"
+  ],
+  "tips": [
+   "Cast Danitha before your gear to get the discount",
+   "Pair lifelink with Boots to make her safe",
+   "Don't overload on Auras without protection"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Diamond Weapon",
+  "tagline": "An 8/8 reach body that cannot be damaged in combat.",
+  "archetype": "Self-mill ramp",
+  "overview": "Diamond Weapon is a nine-mana artifact creature that costs one less for each permanent card in your graveyard. With reach, 8/8 stats and a prevention shield on combat damage, it is the biggest blocker and attacker in the format once it arrives.\n\nThe plan is green self-mill and ramp that gets it down on turn four to six. Town Greeter and Summon: Titan fill the graveyard while ramping, Millikin and The Warring Triad add mill, and lands such as Evolving Wilds and Ash Barrens feed both the graveyard and the board. After that, the deck uses a standard green top-end to finish.\n\nTypical games feel like slow Golgari-style ramp without the black: you fill the yard, drop the Weapon and refuse to die in combat. Beware of that it is just an 8/8, so exile and bounce answer it completely; the deck needs a plan beyond a single threat.",
+  "synergies": [
+   "graveyard",
+   "ramp",
+   "big-mana"
+  ],
+  "keyFFCards": [
+   "Town Greeter",
+   "Summon: Titan",
+   "Lifestream's Blessing",
+   "Evolving Wilds",
+   "Millikin",
+   "The Warring Triad",
+   "Ash Barrens",
+   "Bugenhagen, Wise Elder",
+   "Eden, Seat of the Sanctum",
+   "Summon: Fenrir",
+   "Esper Origins",
+   "Wayfarer's Bauble",
+   "Fight Rigging",
+   "Demolition Field",
+   "Gysahl Greens"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Aftermath Analyst",
+    "why": "Self-mills and returns lands, fueling the discount."
+   },
+   {
+    "card": "Satyr Wayfinder",
+    "why": "Fills the graveyard and fetches a land."
+   },
+   {
+    "card": "Brawn",
+    "why": "Grants trample and fills the graveyard."
+   },
+   {
+    "card": "Circle of the Land Druid",
+    "why": "Self-mill and ramp together."
+   },
+   {
+    "card": "Sakura-Tribe Elder",
+    "why": "Ramp that puts a permanent in the graveyard."
+   },
+   {
+    "card": "Greater Good",
+    "why": "Sacrifices Diamond Weapon for cards."
+   }
+  ],
+  "combos": [
+   "Diamond Weapon + Greater Good (outside): sacrifice for a pile of cards and replay it cheaper",
+   "Diamond Weapon + Summon: Titan (both FF-pool): ramp, mill, and the discount in one card"
+  ],
+  "strengths": [
+   "Cost reduction makes it nearly free late",
+   "Combat damage immunity makes it a wall and a threat",
+   "Strong self-mill ramp package in green"
+  ],
+  "weaknesses": [
+   "Single-threat plan; exile or bounce shuts it down",
+   "Mono-green lacks interaction beyond fight spells",
+   "Early turns can be slow"
+  ],
+  "tips": [
+   "Play land-based mill early to enable a turn-four Weapon",
+   "Don't cast Weapon into open exile without a backup",
+   "Hold ramp spells until they enable the discount"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Dion, Bahamut's Dominant // Bahamut, Warden of Light",
+  "tagline": "A Knight lord that flips into a Saga dragon for a mass pump and a wrath.",
+  "archetype": "Knights tokens",
+  "overview": "Dion makes a 2/2 Knight when he enters and gives all Knights flying on your turn. For six mana he can also transform into Bahamut, a Saga that pumps and gives flying to the rest of your team twice and then destroys any permanent before returning as Dion again.\n\nWhite Knights is deep with both FF cards and outside staples. Summon: Knights of Round, Chocobo Knights and Adeline, Resplendent Cathar are the core, and Herald's Horn, Battle Menu and Path of Ancestry round out the tribal tools. The flying makes your Knights evasive, and the transform turns a middling board into a lethal alpha strike.\n\nIn practice you make a go-wide Knight board, hit with flying, and transform at six mana to close the game. Every loop, Dion also recurs as a creature and brings a fresh 2/2 token, which gives a repeatable value engine against removal-light tables.",
+  "synergies": [
+   "soldiers",
+   "tokens",
+   "flying"
+  ],
+  "keyFFCards": [
+   "Summon: Knights of Round",
+   "Adeline, Resplendent Cathar",
+   "Chocobo Knights",
+   "Herald's Horn",
+   "Battle Menu",
+   "Path of Ancestry",
+   "The Wind Crystal",
+   "Restoration Magic",
+   "Dragoon's Lance",
+   "Akroma's Will",
+   "Paladin's Arms",
+   "Ishgard, the Holy See",
+   "Ultimate Magic: Holy",
+   "Cut a Deal",
+   "Adelbert Steiner"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Knight Exemplar",
+    "why": "Indestructible Knights and a lord."
+   },
+   {
+    "card": "The Circle of Loyalty",
+    "why": "Cost reduction and anthem for Knights."
+   },
+   {
+    "card": "Valiant Knight",
+    "why": "Valiant Knight is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Kinsbaile Cavalier",
+    "why": "Double strike to Knights."
+   },
+   {
+    "card": "Acclaimed Contender",
+    "why": "Tutors and plays well with Knights."
+   },
+   {
+    "card": "History of Benalia",
+    "why": "Two bodies for two mana."
+   }
+  ],
+  "combos": [
+   "Dion + Cathars' Crusade (outside): Knight tokens snowball into a huge team",
+   "Dion + Summon: Knights of Round (both FF-pool): Knights dropping in as a mass of bodies with flying"
+  ],
+  "strengths": [
+   "Evasive Knights make for a fast clock",
+   "Transform doubles as removal and mass pump",
+   "Large Knights pool in FF products"
+  ],
+  "weaknesses": [
+   "Transform costs six and only on sorcery speed",
+   "Mono-white can be swept",
+   "Loses momentum if Dion is removed before the loop"
+  ],
+  "tips": [
+   "Wait until you have a board before transforming",
+   "Use the Saga destroy on the best blocker or threat",
+   "Keep Akroma's Will for the alpha strike"
+  ],
+  "power": 6,
+  "pairs": "Back face: Bahamut, Warden of Light, a Saga Dragon that pumps your team and destroys a permanent."
+ },
+ {
+  "name": "Edea, Possessed Sorceress",
+  "tagline": "Steal a creature each combat and get a card when it dies.",
+  "archetype": "Theft Grixis",
+  "overview": "Edea has ward 2 and, each combat, takes control of an opposing creature, untaps it and gives it haste. If a creature you control but do not own dies, it returns to its owner and you draw a card. That makes every theft effect free value and gives you a permanent combat engine.\n\nGrixis theft wants sacrifice outlets and synergy. Deadly Dispute and High Market sacrifice stolen creatures for value, Morbid Opportunist and Pitiless Plunderer turn those deaths into cards and Treasure, and Garland, Royal Kidnapper stacks with the commander's plan. Gogo, Master of Mimicry can copy Edea's trigger.\n\nTypical games: stay alive until turn five, steal the best creature each turn, swing it back at its owner, and sacrifice it. This is a politically heavy deck that loses its edge if the table is creature-light, so you want some flexibility in how you win.",
+  "synergies": [
+   "aristocrats",
+   "control",
+   "copy"
+  ],
+  "keyFFCards": [
+   "Deadly Dispute",
+   "Chaos Shrine's Black Crystal",
+   "High Market",
+   "Morbid Opportunist",
+   "Pitiless Plunderer",
+   "Garland, Royal Kidnapper",
+   "Gogo, Master of Mimicry",
+   "Diabolic Intent",
+   "Propaganda",
+   "Locke, Treasure Hunter",
+   "Midgar, City of Mako",
+   "Baleful Strix",
+   "Ultimecia, Temporal Threat",
+   "Stolen Uniform",
+   "Unexpected Request"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Breath of Fury",
+    "why": "Moves to a stolen creature for infinite combats."
+   },
+   {
+    "card": "Braids, Arisen Nightmare",
+    "why": "Sacrifice engine that punishes opponents."
+   },
+   {
+    "card": "Ayara, Widow of the Realm",
+    "why": "Turns stolen creatures into drain."
+   },
+   {
+    "card": "Saw in Half",
+    "why": "Doubles a stolen creature for value."
+   },
+   {
+    "card": "Ashnod's Altar",
+    "why": "Sacrifice outlet that makes mana."
+   },
+   {
+    "card": "Don Andres, the Renegade",
+    "why": "Extra bodies from stolen creatures."
+   }
+  ],
+  "combos": [
+   "Edea + Breath of Fury (outside): attach to a stolen creature, sacrifice it, and repeat for extra combats",
+   "Edea + Gogo, Master of Mimicry (both FF-pool): copy the combat trigger"
+  ],
+  "strengths": [
+   "Ward and a repeatable steal each turn",
+   "Stolen creatures turn into cards",
+   "Strong sacrifice synergy in black"
+  ],
+  "weaknesses": [
+   "Three colors makes mana hard",
+   "Weak when opponents have few creatures",
+   "Reliant on combat phase"
+  ],
+  "tips": [
+   "Steal a creature whose value triggers first and sacrifice the one that can hurt you",
+   "Use the draw trigger when stolen creatures die",
+   "Protect Edea from removal that dodges ward"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Edgar, King of Figaro",
+  "tagline": "A six-mana artifact draw engine with coin-flip dreams.",
+  "archetype": "Artifact value",
+  "overview": "Edgar draws a card for each artifact you control when he enters, and his Two-Headed Coin ability makes coin flips always succeed. At six mana that means a big refill in an artifact-heavy deck, and his body is a fine 4/5.\n\nThe deck is blue artifact ramp. Everflowing Chalice, Mind Stone, Thought Vessel and Arcane Signet fill the board, Urza, Lord High Artificer makes the mana, and The Gold Saucer rewards coin flips. Laboratory Maniac, Solemn Simulacrum and Walking Ballista add reach and card flow.\n\nTypical games revolve around an early artifact base, then Edgar for a refill and Urza or blink effects for more. He is more of a value body than a commander you want out every game, so the goal is to use blink to reuse his ETB.",
+  "synergies": [
+   "artifacts",
+   "draw",
+   "blink"
+  ],
+  "keyFFCards": [
+   "Urza, Lord High Artificer",
+   "The Gold Saucer",
+   "Everflowing Chalice",
+   "Mind Stone",
+   "Laboratory Maniac",
+   "Thought Vessel",
+   "Arcane Signet",
+   "Solemn Simulacrum",
+   "Relm's Sketching",
+   "An Offer You Can't Refuse",
+   "Y'shtola Rhul",
+   "Walking Ballista",
+   "PuPu UFO",
+   "Force of Negation",
+   "Wayfarer's Bauble"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Etherium Sculptor",
+    "why": "Etherium Sculptor is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Foundry Inspector",
+    "why": "Foundry Inspector is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Displacer Kitten",
+    "why": "Blink Edgar for repeated draws."
+   },
+   {
+    "card": "Treasure Vault",
+    "why": "Makes artifacts and Treasure."
+   },
+   {
+    "card": "Seat of the Synod",
+    "why": "Artifact land that counts toward Edgar."
+   },
+   {
+    "card": "Sai, Master Thopterist",
+    "why": "Makes thopters from artifacts."
+   }
+  ],
+  "combos": [
+   "Edgar + Displacer Kitten (outside): cast an artifact, blink Edgar for another full draw",
+   "Edgar + The Gold Saucer (both FF-pool): coin flips always win, so Treasure-making cheats win"
+  ],
+  "strengths": [
+   "Strong artifact refill",
+   "Resilient, large toughness body",
+   "Many free artifacts to enable him"
+  ],
+  "weaknesses": [
+   "Six mana is slow",
+   "Mono-blue has weak early interaction",
+   "Coin-flip text rarely matters"
+  ],
+  "tips": [
+   "Keep artifacts on board before casting Edgar",
+   "Use blink to reuse his ETB",
+   "Play ramp first so Edgar lands on turn five"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Edgar, Master Machinist",
+  "tagline": "Recast artifacts from the graveyard and attack as a growing Machinist.",
+  "archetype": "Artifact recursion",
+  "overview": "Edgar, Master Machinist lets you cast one artifact from your graveyard each turn and gets +X/+0 when he attacks, where X is the greatest mana value among your artifacts. That means every artifact you own is a resource, and the biggest one doubles as his power.\n\nThe deck is Boros artifacts with a recursion toolbox. Angel of the Ruins, Combustible Gearhulk and Machinist's Arsenal give value while Solemn Simulacrum, Meteor Golem and Bronze Guardian are all good targets to recast. Key to the City and Coin of Fate round out the artifact package.\n\nTypical games: ramp with cheap rocks, fill the yard with expensive artifacts, then recast them with Edgar for value every turn. His attack becomes big once you have a Gearhulk or Ultima on board.",
+  "synergies": [
+   "artifacts",
+   "graveyard",
+   "equipment"
+  ],
+  "keyFFCards": [
+   "Angel of the Ruins",
+   "Combustible Gearhulk",
+   "Machinist's Arsenal",
+   "Solemn Simulacrum",
+   "Key to the City",
+   "Meteor Golem",
+   "Wayfarer's Bauble",
+   "Bronze Guardian",
+   "Dispatch",
+   "The Warring Triad",
+   "Coin of Fate",
+   "Ruin Grinder",
+   "Mind Stone",
+   "Commander's Sphere",
+   "Ultima Weapon"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Foundry Inspector",
+    "why": "Foundry Inspector is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Metalwork Colossus",
+    "why": "Huge artifact that returns from the graveyard."
+   },
+   {
+    "card": "Daretti, Scrap Savant",
+    "why": "Reanimates and reuses artifacts."
+   },
+   {
+    "card": "Goblin Engineer",
+    "why": "Goblin Engineer is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Voyager Quickwelder",
+    "why": "More artifacts to recast."
+   },
+   {
+    "card": "Slobad, Iron Goblin",
+    "why": "Slobad, Iron Goblin is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Edgar + Solemn Simulacrum (both FF-pool): recast it every turn for ramp and cards",
+   "Edgar + Metalwork Colossus (outside): a huge artifact that recasts for almost nothing"
+  ],
+  "strengths": [
+   "Repeatable artifact recursion",
+   "Attacks as a large threat",
+   "Great artifact toolbox in both colors"
+  ],
+  "weaknesses": [
+   "Needs a stocked graveyard",
+   "Fragile 2/4 body",
+   "Artifact removal hurts"
+  ],
+  "tips": [
+   "Prioritize casting a large artifact each turn",
+   "Attack when X is high",
+   "Keep cheap rocks for recasting"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Elena, Turk Recruit",
+  "tagline": "A cheap Assassin that grows with historic spells.",
+  "archetype": "Historic value",
+  "overview": "Elena returns a historic card from your graveyard and gets a counter whenever you cast a historic spell. Artifacts, legendaries and Sagas are all historic, so she scales with a lot of the white pool.\n\nThe deck is mono-white historic: Puresteel Paladin, Wayfarer's Bauble, Dispatch and Loran of the Third Path give the artifact base, Zack Fair and Cloud, Midgar Mercenary are legendary support, and Venat and Unfinished Business push the recursion. Cheap artifacts let her trigger several times a turn.\n\nIn play, Elena is a value engine more than a threat: you chain cheap artifacts, grow her, and rebuy the best one. Given her small size she is not a Voltron plan, so build around the value chain.",
+  "synergies": [
+   "artifacts",
+   "legends",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Dispatch",
+   "Wayfarer's Bauble",
+   "Puresteel Paladin",
+   "Loran of the Third Path",
+   "Zack Fair",
+   "Hero's Heirloom",
+   "Cloud, Midgar Mercenary",
+   "Venat, Heart of Hydaelyn",
+   "Unfinished Business",
+   "Machinist's Arsenal",
+   "Relic of Legends",
+   "Solemn Simulacrum",
+   "Darksteel Plate",
+   "Sram, Senior Edificer"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Teshar, Ancestor's Apostle",
+    "why": "Free recasts for historic spells."
+   },
+   {
+    "card": "Jhoira's Familiar",
+    "why": "Cheaper historic spells."
+   },
+   {
+    "card": "Gandalf the White",
+    "why": "Recasts historic spells."
+   },
+   {
+    "card": "Monumental Henge",
+    "why": "Cheap historic enabler."
+   },
+   {
+    "card": "Urza's Saga",
+    "why": "Urza's Saga is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Layla Hassan",
+    "why": "Gets value from historic."
+   }
+  ],
+  "combos": [
+   "Elena + Teshar (outside): cast cheap historic spells for repeated Elena triggers",
+   "Elena + Puresteel Paladin (both FF-pool): cheap artifacts draw cards and grow Elena"
+  ],
+  "strengths": [
+   "Cheap and flexible",
+   "Excellent historic value",
+   "Resilient 1/4 body"
+  ],
+  "weaknesses": [
+   "Low raw power",
+   "Needs many historic spells",
+   "Mono-white lacks card advantage"
+  ],
+  "tips": [
+   "Use Elena's ETB on your best artifact or legend",
+   "Chain cheap spells in a single turn",
+   "Play her when you have two or more historic spells in hand"
+  ],
+  "power": 3
+ },
+ {
+  "name": "Emet-Selch of the Third Seat",
+  "tagline": "Cheap graveyard spells and a free flashback each turn.",
+  "archetype": "Spellslinger recursion",
+  "overview": "Emet-Selch of the Third Seat makes spells you cast from the graveyard cost two less, and whenever opponents lose life lets you cast an instant or sorcery from your graveyard for free once per turn. It is a recursion engine for spell-heavy Dimir decks.\n\nThe core pairs with Fandaniel, Telophoroi Ascian and Exsanguinate for the life loss, and with Transpose, Circle of Power and Cornered by Black Mages for the spells. Reanimate and Archmage Emeritus are strong support, and Emet-Selch, Unsundered is another recursion piece.\n\nIn practice you play a few spells, drain or ping, and then recast your best spells each turn. He is a value engine rather than a finisher, so you want an actual win condition like Exsanguinate for X.",
+  "synergies": [
+   "spellslinger",
+   "graveyard",
+   "draw"
+  ],
+  "keyFFCards": [
+   "Fandaniel, Telophoroi Ascian",
+   "Circle of Power",
+   "Exsanguinate",
+   "Transpose",
+   "Emet-Selch, Unsundered",
+   "Archmage Emeritus",
+   "Black Mage's Rod",
+   "Cornered by Black Mages",
+   "Reanimate",
+   "Rise of the Dark Realms",
+   "Sunken Ruins",
+   "Millikin",
+   "Overkill",
+   "Dig Through Time",
+   "Resentful Revelation"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Vohar, Vodalian Desecrator",
+    "why": "Recasts spells from the graveyard."
+   },
+   {
+    "card": "Frantic Search",
+    "why": "Fills the graveyard cheaply."
+   },
+   {
+    "card": "Secrets of the Dead",
+    "why": "Draws from graveyard casts."
+   },
+   {
+    "card": "Fact or Fiction",
+    "why": "Fact or Fiction is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Scrawling Crawler",
+    "why": "Scrawling Crawler is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Neerdiv, Devious Diver",
+    "why": "Value engine for graveyard."
+   }
+  ],
+  "combos": [
+   "Emet-Selch + Exsanguinate (both FF-pool): life loss enables a free graveyard recast",
+   "Emet-Selch + Fandaniel (both FF-pool): life loss each end step turns on the free spell"
+  ],
+  "strengths": [
+   "Strong recursion engine",
+   "Good spell density",
+   "Free spells every turn"
+  ],
+  "weaknesses": [
+   "Needs opponents to lose life",
+   "Weak to graveyard hate",
+   "Slower to win"
+  ],
+  "tips": [
+   "Hold cheap spells to chain recasts",
+   "Use the drain trigger to flashback your best",
+   "Keep a way to win in the graveyard"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Emet-Selch, Unsundered // Hades, Sorcerer of Eld",
+  "tagline": "A looter that flips into a free-for-all graveyard engine.",
+  "archetype": "Graveyard reanimator",
+  "overview": "Emet-Selch is a three-mana vigilant looter that draws and discards on entering and attacking, then flips into Hades once you have fourteen cards in the graveyard. Hades lets you play cards from the graveyard on your turn while exiling anything that would go there.\n\nThe deck is Dimir self-mill and reanimation. Stitcher's Supplier, Laboratory Maniac and Millikin fill the yard and enable the flip, Reanimate and Syr Konrad, the Grim punish it, and The Warring Triad and Rise of the Dark Realms refill and reanimate. Emet-Selch of the Third Seat adds more recursion.\n\nIn play, Emet-Selch is a card selection engine that gets you to the flip in a few turns. Once Hades arrives you play lands and spells from the graveyard every turn. The risk is that the engine is slow and exiling your own graveyard reduces future reanimation.",
+  "synergies": [
+   "graveyard",
+   "draw",
+   "spellslinger"
+  ],
+  "keyFFCards": [
+   "Emet-Selch of the Third Seat",
+   "Stitcher's Supplier",
+   "Fandaniel, Telophoroi Ascian",
+   "Laboratory Maniac",
+   "Millikin",
+   "Reanimate",
+   "Syr Konrad, the Grim",
+   "The Warring Triad",
+   "Ultimecia, Time Sorceress",
+   "Rise of the Dark Realms",
+   "Stitch Together",
+   "Zenos yae Galvus",
+   "The Final Days",
+   "Dark Ritual",
+   "Dig Through Time"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Glimpse the Unthinkable",
+    "why": "Glimpse the Unthinkable is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Frantic Search",
+    "why": "Frantic Search is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Ripples of Undeath",
+    "why": "Fills the graveyard and recurs."
+   },
+   {
+    "card": "Windfall",
+    "why": "Fills the graveyard while drawing."
+   },
+   {
+    "card": "Ledger Shredder",
+    "why": "Ledger Shredder is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Likeness Looter",
+    "why": "Likeness Looter is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Emet-Selch + Laboratory Maniac (both FF-pool): flipping Hades with an empty library wins",
+   "Hades + Reanimate (both FF-pool): free play from graveyard with cheap reanimation"
+  ],
+  "strengths": [
+   "Looting plus a flip threat",
+   "Consistent graveyard payoff",
+   "Strong mill suite"
+  ],
+  "weaknesses": [
+   "Slow flip",
+   "Weak to graveyard hate",
+   "Exiling your own graveyard can hurt"
+  ],
+  "tips": [
+   "Mill hard to hit fourteen cards",
+   "Hold reanimation for the flip",
+   "Use Hades' exile effect to your advantage"
+  ],
+  "power": 6,
+  "pairs": "Back face: Hades, Sorcerer of Eld; flips when there are fourteen cards in your graveyard."
+ },
+ {
+  "name": "Estinien Varlineau",
+  "tagline": "A growing Dragoon that draws cards when he or a Dragon connects.",
+  "archetype": "Dragon voltron",
+  "overview": "Estinien grows each time you cast a noncreature spell and gains flying until end of turn, and at the second main phase you draw cards and lose life for each opponent dealt combat damage by him or a Dragon. That is a cheap evasive threat with a built-in card advantage engine.\n\nWhite-black Dragons has strong FF support. Sunscorch Regent, Eye of Nidhogg, Zenos yae Galvus and Summon: Bahamut are your Dragons, Crux of Fate wipes the non-Dragons, and Ardbert plus Restoration Magic fill out the rest. Night's Whisper and Vindicate keep cards flowing.\n\nTypical games: land a Dragon, cast noncreature spells to grow Estinien, then swing in the air. The life loss is a real cost but the draw is powerful. Keep a few cheap spells so Estinien can attack as a big flyer.",
+  "synergies": [
+   "dragons",
+   "voltron",
+   "flying"
+  ],
+  "keyFFCards": [
+   "Sunscorch Regent",
+   "Crux of Fate",
+   "Eye of Nidhogg",
+   "Zenos yae Galvus",
+   "Ardbert, Warrior of Darkness",
+   "Summon: Bahamut",
+   "Restoration Magic",
+   "Dion, Bahamut's Dominant",
+   "Swiftfoot Boots",
+   "Sword of the Animist",
+   "Ishgard, the Holy See",
+   "Night's Whisper",
+   "Vindicate",
+   "Ultimate Magic: Holy",
+   "Hraesvelgr of the First Brood"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Shadrix Silverquill",
+    "why": "A Dragon that triggers every turn."
+   },
+   {
+    "card": "Purging Stormbrood",
+    "why": "Cheap Dragon with removal."
+   },
+   {
+    "card": "Scavenger Regent",
+    "why": "Another Dragon with protection."
+   },
+   {
+    "card": "Junji, the Midnight Sky",
+    "why": "Junji, the Midnight Sky is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Guardian Scalelord",
+    "why": "Guardian Scalelord is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Dragon's Hoard",
+    "why": "Ramp that triggers on Dragons."
+   }
+  ],
+  "combos": [
+   "Estinien + Dragon (both FF-pool): Dragons connect for a second-main-phase draw",
+   "Estinien + Crux of Fate (both FF-pool): wipe non-Dragons and keep your fliers"
+  ],
+  "strengths": [
+   "Evasion plus card draw",
+   "Flexible color pair",
+   "Strong Dragon support"
+  ],
+  "weaknesses": [
+   "Life loss adds up",
+   "Few Dragons in the FF pool",
+   "Fragile without protection"
+  ],
+  "tips": [
+   "Cast cheap noncreature spells before combat",
+   "Use Crux of Fate when behind",
+   "Hold Swiftfoot Boots mana"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Exdeath, Void Warlock // Neo Exdeath, Dimension's End",
+  "tagline": "A cheap Golgari self-mill threat that flips into a huge trampler.",
+  "archetype": "Self-mill reanimator",
+  "overview": "Exdeath is a three-mana lifegainer that transforms at your end step when you have six permanent cards in the graveyard, becoming a trampling threat with power equal to your permanent cards in the yard. That means a fast, scaling threat that rewards self-mill.\n\nGolgari self-mill is great in FF. Diamond Weapon, Stitcher's Supplier, Town Greeter, Summon: Titan and Vanille and Fang fill and use the graveyard, with Cloud of Darkness, Shinra Reinforcements and Syr Konrad, the Grim as payoffs. Evil Reawakened and Resentful Revelation give recursion.\n\nTypical games: fill the yard fast, flip Exdeath on turn four or five, then reanimate or ramp into Diamond Weapon. The deck is flexible enough to play the long game with Syr Konrad and Millikin.",
+  "synergies": [
+   "graveyard",
+   "ramp",
+   "big-mana"
+  ],
+  "keyFFCards": [
+   "Diamond Weapon",
+   "Stitcher's Supplier",
+   "Cloud of Darkness",
+   "Vanille, Cheerful l'Cie",
+   "Fang, Fearless l'Cie",
+   "Summon: Titan",
+   "Town Greeter",
+   "Shinra Reinforcements",
+   "Siegfried, Famed Swordsman",
+   "Evil Reawakened",
+   "Syr Konrad, the Grim",
+   "Millikin",
+   "Resentful Revelation",
+   "Gohn, Town of Ruin",
+   "Reanimate"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Skull Prophet",
+    "why": "Skull Prophet is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Splinterfright",
+    "why": "Splinterfright is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Lord of Extinction",
+    "why": "Huge graveyard payoff."
+   },
+   {
+    "card": "Nyx Weaver",
+    "why": "Nyx Weaver is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Jarad, Golgari Lich Lord",
+    "why": "Jarad, Golgari Lich Lord is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Aftermath Analyst",
+    "why": "Aftermath Analyst is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Exdeath + Diamond Weapon (both FF-pool): fill the yard and drop a big threat for little mana",
+   "Fang + Vanille (both FF-pool): meld for a major payoff when you reuse cards from your graveyard"
+  ],
+  "strengths": [
+   "Fast flip",
+   "Strong self-mill suite",
+   "Value and lifegain"
+  ],
+  "weaknesses": [
+   "Graveyard hate",
+   "Needs quick mill",
+   "Three colors for some builds"
+  ],
+  "tips": [
+   "Mill with early plays",
+   "Flip on the turn you can attack",
+   "Keep reanimation ready"
+  ],
+  "power": 5,
+  "pairs": "Back face: Neo Exdeath, Dimension's End; transforms at six permanent cards in your graveyard."
+ },
+ {
+  "name": "Fandaniel, Telophoroi Ascian",
+  "tagline": "A 4/5 for five that forces sacrifice or life loss every end step.",
+  "archetype": "Spellslinger control",
+  "overview": "Fandaniel surveils whenever you cast an instant or sorcery, and at your end step each opponent either sacrifices a nontoken creature or loses two life for each instant and sorcery in your graveyard. That is both removal and a mono-black clock.\n\nBlack spells like Circle of Power, Transpose, Cornered by Black Mages and Exsanguinate stock the graveyard, while Night's Whisper and Resentful Revelation keep cards flowing. The Darkness Crystal and Syphon Mind add pressure.\n\nIn practice you cast spells to build a graveyard, play Fandaniel, and watch opponents either sacrifice creatures or take big hits. The deck is slow to start but inevitable.",
+  "synergies": [
+   "spellslinger",
+   "control",
+   "graveyard"
+  ],
+  "keyFFCards": [
+   "Circle of Power",
+   "Transpose",
+   "Cornered by Black Mages",
+   "Night's Whisper",
+   "Resentful Revelation",
+   "Exsanguinate",
+   "The Darkness Crystal",
+   "Black Mage's Rod",
+   "Syphon Mind",
+   "Stitcher's Supplier",
+   "Snuff Out",
+   "Espers to Magicite",
+   "Morbid Opportunist",
+   "Overkill"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Diresight",
+    "why": "Diresight is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Professor Onyx",
+    "why": "Professor Onyx is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Sedgemoor Witch",
+    "why": "Sedgemoor Witch is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Sheoldred's Edict",
+    "why": "Sheoldred's Edict is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Soul Shatter",
+    "why": "Soul Shatter is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Sign in Blood",
+    "why": "Sign in Blood is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Fandaniel + Exsanguinate (both FF-pool): the end-step trigger plus a big drain",
+   "Fandaniel + Emet-Selch of the Third Seat (both FF-pool): recast spells to boost the end step"
+  ],
+  "strengths": [
+   "Repeatable edict or drain each turn",
+   "Strong black spell suite",
+   "Inevitable"
+  ],
+  "weaknesses": [
+   "Five mana",
+   "Needs spells to be effective",
+   "Dies to removal"
+  ],
+  "tips": [
+   "Cast spells before end step",
+   "Surveil to set up",
+   "Hold Snuff Out for protection"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Fang, Fearless l'Cie",
+  "tagline": "A cheap Warrior that draws whenever your graveyard is used.",
+  "archetype": "Graveyard value",
+  "overview": "Fang draws a card and loses a life once each turn whenever cards leave your graveyard. She melds with Vanille, Cheerful l'Cie into something bigger. For three mana she is a value engine for mono-black graveyard decks.\n\nThe deck plays Stitcher's Supplier, Syr Konrad, the Grim, Stitch Together and Reanimate to move cards in and out of the graveyard, with High Market and Pitiless Plunderer giving sacrifice value. Demolition Field and Midgar, City of Mako support the mana.\n\nMelded Fang is a payoff for patient graveyard decks, but plain Fang is a cantrip engine. Expect a medium-power deck that plays out a graveyard loop.",
+  "synergies": [
+   "graveyard",
+   "aristocrats",
+   "draw"
+  ],
+  "keyFFCards": [
+   "Stitcher's Supplier",
+   "Syr Konrad, the Grim",
+   "Stitch Together",
+   "High Market",
+   "Evolving Wilds",
+   "Reanimate",
+   "Solemn Simulacrum",
+   "Millikin",
+   "Demolition Field",
+   "Midgar, City of Mako",
+   "Vincent's Limit Break",
+   "Resentful Revelation",
+   "Pitiless Plunderer",
+   "Sephiroth, Fabled SOLDIER",
+   "Vanille, Cheerful l'Cie"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Tormod, the Desecrator",
+    "why": "Tormod, the Desecrator is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Reassembling Skeleton",
+    "why": "Sacrificial recursion."
+   },
+   {
+    "card": "Bloodghast",
+    "why": "Recurs again and again."
+   },
+   {
+    "card": "Skeleton Crew",
+    "why": "Skeleton Crew is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Tortured Existence",
+    "why": "Moves cards in and out of the yard."
+   },
+   {
+    "card": "Sela, Tal Shiar Paradox",
+    "why": "Sela, Tal Shiar Paradox is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Fang + Reassembling Skeleton + Ashnod's Altar (outside): recur the Skeleton for a draw each turn",
+   "Fang + Vanille (both FF-pool): meld pair"
+  ],
+  "strengths": [
+   "Cheap",
+   "Consistent draw",
+   "Low risk"
+  ],
+  "weaknesses": [
+   "Life loss",
+   "Low raw power",
+   "Weak to graveyard hate"
+  ],
+  "tips": [
+   "Move cards out of the graveyard each turn",
+   "Don't overdraw",
+   "Look for the meld"
+  ],
+  "power": 3,
+  "pairs": "Melds with Vanille, Cheerful l'Cie."
+ },
+ {
+  "name": "Firion, Wild Rose Warrior",
+  "tagline": "Cheap Equipment doubling and haste for a red Equipment toolbox.",
+  "archetype": "Equipment aggro",
+  "overview": "Firion gives equipped creatures haste and copies each nontoken Equipment you play, making the copy cheaper to equip and sacrificing it next upkeep. For three mana he makes every Equipment a short-term double.\n\nMono-red Equipment has strong FF options: Freya Crescent and Gilgamesh, Master-at-Arms for ramping and fetching, Samurai's Katana and Warrior's Sword for stats, and Raubahn, Mask of Memory and Buster Sword for value. Godo, Bandit Warlord adds extra combats.\n\nThe typical plan is to deploy Equipment, attach to a hasty creature, and hit hard. Keep an eye out for artifact removal and spot removal on your key creature.",
+  "synergies": [
+   "equipment",
+   "aggro",
+   "voltron"
+  ],
+  "keyFFCards": [
+   "Freya Crescent",
+   "Gilgamesh, Master-at-Arms",
+   "Raubahn, Bull of Ala Mhigo",
+   "Samurai's Katana",
+   "Red Mage's Rapier",
+   "Mask of Memory",
+   "Warrior's Sword",
+   "Godo, Bandit Warlord",
+   "Armory Automaton",
+   "Buster Sword",
+   "Sword of the Animist",
+   "Genji Glove",
+   "Rogue's Passage",
+   "Barret Wallace",
+   "Colossus Hammer"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Nettlecyst",
+    "why": "Nettlecyst is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Masterwork of Ingenuity",
+    "why": "Masterwork of Ingenuity is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Hexgold Halberd",
+    "why": "Hexgold Halberd is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Bladegraft Aspirant",
+    "why": "Bladegraft Aspirant is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Bloodforged Battle-Axe",
+    "why": "Bloodforged Battle-Axe is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Blacksmith's Talent",
+    "why": "Blacksmith's Talent is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Firion + Godo (both FF-pool): copy Godo's tutor target and get extra combats",
+   "Firion + Helm of the Host (outside): token copies of Equipment make combos"
+  ],
+  "strengths": [
+   "Equipment value",
+   "Haste",
+   "Strong red pool"
+  ],
+  "weaknesses": [
+   "Fragile",
+   "Weak to artifact removal",
+   "Low card advantage"
+  ],
+  "tips": [
+   "Play Equipment after Firion for copies",
+   "Equip the haste creature",
+   "Protect Firion"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Freya Crescent",
+  "tagline": "A one-mana Equipment-ramping Knight with flying on your turn.",
+  "archetype": "Equipment voltron",
+  "overview": "Freya is a one-mana creature with flying on your turn and taps for R only for Equipment spells and equip costs. That makes her the best cheap Equipment accelerator in red and a great target for any Equipment.\n\nMono-red Equipment includes Mask of Memory, Firion, Wrecking Ball Arm, Buster Sword and Gilgamesh, Master-at-Arms. Freya's mana helps cast and equip the powerful Equipment while Champion's Helm and Raubahn add power.\n\nTypical games start with Freya on turn one, followed by Equipment on turn two, and she attacks in the air as a mini-Voltron. She dies to everything, so run protection and redundancy.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Mask of Memory",
+   "Firion, Wild Rose Warrior",
+   "Wrecking Ball Arm",
+   "Sword of the Animist",
+   "Buster Sword",
+   "Raubahn, Bull of Ala Mhigo",
+   "Gilgamesh, Master-at-Arms",
+   "Champion's Helm",
+   "Conformer Shuriken",
+   "Rogue's Passage",
+   "Colossus Hammer",
+   "Yuffie, Materia Hunter",
+   "Genji Glove",
+   "Explorer's Scope"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Blacksmith's Talent",
+    "why": "Blacksmith's Talent is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Diamond Pick-Axe",
+    "why": "Diamond Pick-Axe is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Blackblade Reforged",
+    "why": "Blackblade Reforged is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Lizard Blades",
+    "why": "Lizard Blades is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Bladegraft Aspirant",
+    "why": "Bladegraft Aspirant is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Thran Power Suit",
+    "why": "Thran Power Suit is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Freya + Firion (both FF-pool): copy Equipment with the mana from Freya",
+   "Freya + Gilgamesh (both FF-pool): fast Equipment deployment"
+  ],
+  "strengths": [
+   "Cheap ramp",
+   "Evasion",
+   "Cuts equip costs"
+  ],
+  "weaknesses": [
+   "Fragile",
+   "Low impact alone",
+   "Weak to removal"
+  ],
+  "tips": [
+   "Play Freya on turn one",
+   "Equip right away",
+   "Protect her"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Fynn, the Fangbearer",
+  "tagline": "A deathtouch poison commander that wins via two-counter hits.",
+  "archetype": "Deathtouch poison",
+  "overview": "Fynn is a two-mana 1/3 with deathtouch that gives two poison counters whenever a creature you control with deathtouch deals combat damage to a player. Ten poison counters kills a player, so five hits are enough.\n\nThe FF-only pool is thin on green deathtouch, so you need to splash heavily: Gran Pulse Ochu, Tonberry, Baleful Strix and Varragoth, Bloodsky Sire help, and Rogue's Passage, Swiftfoot Boots and Lightning Greaves protect and push damage through. Tromell, Seymour's Butler offers a little proliferate.\n\nIn practice this is an aggro deck that wants a full board of deathtouch creatures and some trick like Hornet Queen to win in a few turns. FF-only it is closer to a casual novelty, but outside cards like Ambush Viper and Infectious Bite make it a strong, popular deck (over 16,000 decks on EDHREC).",
+  "synergies": [
+   "aggro",
+   "counters",
+   "removal"
+  ],
+  "keyFFCards": [
+   "Gran Pulse Ochu",
+   "Rogue's Passage",
+   "Command Tower",
+   "Harmonize",
+   "Swiftfoot Boots",
+   "Arcane Signet",
+   "Trailblazer's Boots",
+   "Lightning Greaves",
+   "Key to the City",
+   "Mind Stone",
+   "Tonberry",
+   "Baleful Strix",
+   "Tromell, Seymour's Butler",
+   "Sol Ring"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Ambush Viper",
+    "why": "Ambush Viper is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Infectious Bite",
+    "why": "Infectious Bite is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Fang of Shigeki",
+    "why": "Fang of Shigeki is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Deadly Recluse",
+    "why": "Deadly Recluse is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Hornet Queen",
+    "why": "Hornet Queen is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Moss Viper",
+    "why": "Moss Viper is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Fynn + Hornet Queen (outside): every Insect has deathtouch, so a single attack can poison",
+   "Fynn + Rogue's Passage (FF-pool): helps connect with deathtouch creatures"
+  ],
+  "strengths": [
+   "Cheap",
+   "Poison is fast",
+   "Strong in pod"
+  ],
+  "weaknesses": [
+   "Very thin FF pool",
+   "Slow to win",
+   "Weak to removal"
+  ],
+  "tips": [
+   "Spread deathtouch widely",
+   "Use Rogue's Passage",
+   "Keep an eye on blockers"
+  ],
+  "power": 2
+ },
+ {
+  "name": "G'raha Tia",
+  "tagline": "A reach Cat that draws when your creatures or artifacts die.",
+  "archetype": "Artifact aristocrats",
+  "overview": "G'raha Tia is a five-mana 3/5 with reach that draws a card once each turn whenever other creatures or artifacts you control die. It is a pure value engine for sacrifice decks.\n\nThe FF pool lets you fill a white artifact deck with Wayfarer's Bauble, Mind Stone, Commander's Sphere, Thought Vessel, Skullclamp and Instant Ramen, all of which die or get sacrificed easily. High Market, Luminous Broodmoth and Sun Titan convert deaths into value, and The Gold Saucer provides Treasure.\n\nIn practice you play G'raha on turn five, sacrifice or trade your small artifacts and creatures each turn, and draw a card per turn cycle. The deck is low-power and very synergistic with Skullclamp, but G'raha only triggers once each turn, so you need sacrifice outlets and not extra fodder.",
+  "synergies": [
+   "aristocrats",
+   "artifacts",
+   "draw"
+  ],
+  "keyFFCards": [
+   "Wayfarer's Bauble",
+   "Luminous Broodmoth",
+   "Sidequest: Catch a Fish",
+   "The Gold Saucer",
+   "Mind Stone",
+   "Dispatch",
+   "High Market",
+   "Skullclamp",
+   "Instant Ramen",
+   "Sun Titan",
+   "Commander's Sphere",
+   "Zack Fair",
+   "Ishgard, the Holy See",
+   "Thought Vessel"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Ashnod's Altar",
+    "why": "Ashnod's Altar is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Selfless Spirit",
+    "why": "Selfless Spirit is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Cathar Commando",
+    "why": "Cheap artifact removal."
+   },
+   {
+    "card": "Burnished Hart",
+    "why": "Burnished Hart is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Valkyrie's Call",
+    "why": "Valkyrie's Call is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Captain Jean-Luc Picard",
+    "why": "Strong synergy in EDHREC data."
+   }
+  ],
+  "combos": [
+   "G'raha + Skullclamp (both FF-pool): sacrifice small creatures to draw",
+   "G'raha + Ashnod's Altar (outside): repeated death triggers"
+  ],
+  "strengths": [
+   "Cheap value",
+   "Reach body",
+   "Good artifact support"
+  ],
+  "weaknesses": [
+   "Slow",
+   "Low power",
+   "Weak to exile"
+  ],
+  "tips": [
+   "Keep small artifacts",
+   "Use sacrifice outlets",
+   "Hold G'raha until you have fodder"
+  ],
+  "power": 3
+ },
+ {
+  "name": "G'raha Tia, Scion Reborn",
+  "tagline": "Trade life for Hero tokens every time you cast a noncreature spell.",
+  "archetype": "Esper noncreature tokens",
+  "overview": "G'raha Tia, Scion Reborn has lifelink and lets you pay life equal to a noncreature spell's mana value to make a Hero token with that many counters. It turns spells into bodies.\n\nEsper tokens and lifegain does well with Champions from Beyond, Y'shtola, Night's Blessed, Authority of the Consuls, Dig Through Time and Exsanguinate. Astrologian's Planisphere and Dancer's Chakrams support the equipment side, and The Wind Crystal and Akroma's Will help lifegain.\n\nIn practice you cast a spell each turn and make a growing Hero, using lifelink to offset the payment. The deck has a lot of paths and is flexible.",
+  "synergies": [
+   "tokens",
+   "counters",
+   "lifegain"
+  ],
+  "keyFFCards": [
+   "Champions from Beyond",
+   "Y'shtola, Night's Blessed",
+   "Authority of the Consuls",
+   "Astrologian's Planisphere",
+   "Dig Through Time",
+   "Dancer's Chakrams",
+   "Exsanguinate",
+   "Black Mage's Rod",
+   "Blue Mage's Cane",
+   "The Wind Crystal",
+   "Reaper's Scythe",
+   "Akroma's Will",
+   "Lethal Scheme",
+   "Machinist's Arsenal"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Envoy of the Ancestors",
+    "why": "Envoy of the Ancestors is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Caretaker's Talent",
+    "why": "Caretaker's Talent is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Intangible Virtue",
+    "why": "Intangible Virtue is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Whip of Erebos",
+    "why": "Lifelink and recursion."
+   },
+   {
+    "card": "Tocasia's Welcome",
+    "why": "Tocasia's Welcome is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Soul Warden",
+    "why": "Soul Warden is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "G'raha + Exsanguinate (both FF-pool): big noncreature spells make huge Heroes",
+   "G'raha + Authority of the Consuls (both FF-pool): lifegain engine"
+  ],
+  "strengths": [
+   "Flexible",
+   "Lifegain",
+   "Strong tokens"
+  ],
+  "weaknesses": [
+   "Three colors",
+   "Life payment",
+   "Needs spells"
+  ],
+  "tips": [
+   "Pay small amounts",
+   "Keep lifelink",
+   "Use big spells"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Gaius van Baelsar",
+  "tagline": "A four-mana edict that adapts to the board.",
+  "archetype": "Sacrifice control",
+  "overview": "Gaius is a four-mana 3/2 with a modal enter trigger: each player sacrifices a creature token, a nontoken creature or an enchantment of their choice. It is a flexible edict that scales with the board.\n\nMono-black uses Zodiark, Umbral God, Morbid Opportunist, Bastion of Remembrance and Pitiless Plunderer to benefit from the sacrifices, while Syr Konrad, the Grim and Archfiend of Depravity punish the death triggers. Deadly Dispute and High Market give you sacrifice outlets and card draw.\n\nIn practice you play Gaius when the table has an obvious best target or when you have a cheap creature to sacrifice, and replay him with recursion. His low power level makes him a fun commander rather than a competitive one, and symmetrical edicts also hurt your own board.",
+  "synergies": [
+   "aristocrats",
+   "control",
+   "graveyard"
+  ],
+  "keyFFCards": [
+   "Zodiark, Umbral God",
+   "Morbid Opportunist",
+   "Bastion of Remembrance",
+   "Syr Konrad, the Grim",
+   "Archfiend of Depravity",
+   "Sephiroth, Fabled SOLDIER",
+   "Solemn Simulacrum",
+   "Overkill",
+   "Deadly Dispute",
+   "Zenos yae Galvus",
+   "The Darkness Crystal",
+   "Pitiless Plunderer",
+   "Night's Whisper",
+   "High Market"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Plaguecrafter",
+    "why": "Plaguecrafter is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Conjurer's Closet",
+    "why": "Conjurer's Closet is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Accursed Marauder",
+    "why": "Accursed Marauder is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Undying Malice",
+    "why": "Undying Malice is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Merciless Executioner",
+    "why": "Merciless Executioner is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Reassembling Skeleton",
+    "why": "Reassembling Skeleton is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Gaius + Conjurer's Closet (outside): edict every turn",
+   "Gaius + Bastion of Remembrance (FF-pool): sacrifice value"
+  ],
+  "strengths": [
+   "Flexible",
+   "Cheap",
+   "Good edicts"
+  ],
+  "weaknesses": [
+   "Low power",
+   "Symmetrical",
+   "Needs fodder"
+  ],
+  "tips": [
+   "Keep tokens",
+   "Sacrifice your own",
+   "Use outlets"
+  ],
+  "power": 3
+ },
+ {
+  "name": "Garland, Knight of Cornelia // Chaos, the Endless",
+  "tagline": "A cheap Rakdos surveiller that returns as a flying demon from the graveyard.",
+  "archetype": "Reanimator spellslinger",
+  "overview": "Garland is a two-mana 3/2 that surveils whenever you cast a noncreature spell, and for seven mana can return from the graveyard transformed into Chaos, the Endless, a flying Demon. It is a rare commander that wants to be in the graveyard.\n\nRakdos reanimator uses Reanimate, Stitch Together and Stitcher's Supplier to fill and exploit the yard, with Anger, Laughing Mad and The Darkness Crystal as cheap spells to trigger the surveil. Ardyn, the Usurper and Archfiend of Depravity provide big targets, and Dark Ritual and Big Score accelerate the plan.\n\nIn practice you play Garland early, cast spells to surveil, and eventually pay the seven mana to bring back Chaos. Underworld Breach combos from EDHREC are outside the FF pool. This is a medium-power deck, fun but a little clunky.",
+  "synergies": [
+   "graveyard",
+   "spellslinger",
+   "flying"
+  ],
+  "keyFFCards": [
+   "Reanimate",
+   "Stitch Together",
+   "Anger",
+   "Stitcher's Supplier",
+   "Laughing Mad",
+   "Fandaniel, Telophoroi Ascian",
+   "Ardyn, the Usurper",
+   "Big Score",
+   "Black Waltz No. 3",
+   "Bolas's Citadel",
+   "Archfiend of Depravity",
+   "Resentful Revelation",
+   "The Darkness Crystal",
+   "Dark Ritual"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Dragon's Rage Channeler",
+    "why": "Dragon's Rage Channeler is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Faithless Looting",
+    "why": "Faithless Looting is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Animate Dead",
+    "why": "Animate Dead is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Dread Return",
+    "why": "Dread Return is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Entomb",
+    "why": "Entomb is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Necromancy",
+    "why": "Necromancy is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Garland + Underworld Breach (outside): spells recast for storm combo",
+   "Garland + Reanimate (FF-pool): cheap reanimation target"
+  ],
+  "strengths": [
+   "Cheap",
+   "Recursion",
+   "Flexible"
+  ],
+  "weaknesses": [
+   "Low power",
+   "Weak to graveyard hate",
+   "Needs mana"
+  ],
+  "tips": [
+   "Surveil early",
+   "Hold Chaos mana",
+   "Use cheap spells"
+  ],
+  "power": 4,
+  "pairs": "Back face: Chaos, the Endless, a flying Demon reanimated for 3BBRR."
+ },
+ {
+  "name": "Garland, Royal Kidnapper",
+  "tagline": "Make an opponent monarch and take their creature while giving yours +2/+2.",
+  "archetype": "Monarch theft",
+  "overview": "Garland is a four-mana 3/4 that makes an opponent the monarch when he enters; whenever an opponent becomes the monarch, you gain control of a creature that player controls for as long as they remain monarch. Creatures you control but do not own also get +2/+2 and cannot be sacrificed.\n\nUB theft uses Chaos Shrine's Black Crystal, Baleful Strix, Reanimate and The Darkness Crystal to stabilize, and Propaganda to protect you. Sepulchral Primordial and Gix, Yawgmoth Praetor give value, while Eye of Nidhogg adds a big flying body. Outside Ghostly Flicker and Conjurer's Closet can blink Garland for more steals.\n\nIn practice you hand the crown to the player with the best creature, steal it, and keep stealing whenever the monarch changes. Make sure you defend your own life total because opponents will fight for the crown, and if you become monarch yourself you draw extra cards too.",
+  "synergies": [
+   "control",
+   "blink",
+   "draw-punish"
+  ],
+  "keyFFCards": [
+   "Chaos Shrine's Black Crystal",
+   "Baleful Strix",
+   "Reanimate",
+   "The Darkness Crystal",
+   "Sepulchral Primordial",
+   "Solemn Simulacrum",
+   "Gix, Yawgmoth Praetor",
+   "Propaganda",
+   "Rise of the Dark Realms",
+   "Eye of Nidhogg",
+   "Sunken Ruins",
+   "Fishing Gear",
+   "Arcane Denial",
+   "Talisman of Dominance"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Come Back Wrong",
+    "why": "Steals dead creatures."
+   },
+   {
+    "card": "Hostage Taker",
+    "why": "Hostage Taker is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Ghostly Flicker",
+    "why": "Ghostly Flicker is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Thief of Sanity",
+    "why": "Thief of Sanity is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Conjurer's Closet",
+    "why": "Conjurer's Closet is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Agent of Treachery",
+    "why": "Agent of Treachery is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Garland + Ghostly Flicker (outside): blink Garland to steal more",
+   "Garland + Reanimate (FF-pool): reanimate a stolen creature"
+  ],
+  "strengths": [
+   "Strong theft",
+   "Anthem for stolen creatures",
+   "Politics"
+  ],
+  "weaknesses": [
+   "Monarch risk",
+   "Needs blink",
+   "Gives opponents cards"
+  ],
+  "tips": [
+   "Give the crown to the weakest opponent",
+   "Steal their blockers",
+   "Protect Garland"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Garnet, Princess of Alexandria",
+  "tagline": "Spend lore counters from Sagas to grow a lifelinking Princess.",
+  "archetype": "Sagas voltron",
+  "overview": "Garnet is a two-mana 2/2 with lifelink that grows when she attacks by removing lore counters from your Sagas. The FF pool has an unusual number of Saga creatures, which makes her a natural fit.\n\nGW Sagas uses Summon: Fenrir, Ixion, Yojimbo, Magus Sisters, Primal Garuda, Knights of Round and Good King Mog XII, along with Summon: Bahamut, Fat Chocobo and Titan. Clash of the Eikons, Yuna, Hope of Spira and Esper Origins round out the enchantment package, and Authority of the Consuls gives lifegain.\n\nThe trick is to hold Sagas on the chapter you like: remove counters to grow Garnet and keep the Saga from resolving its last chapter. In a game you play Sagas on curve, attack with Garnet each turn, and use her counters and lifelink to outrace the table. Protect her, because she is still a 2/2 and the Saga plan stalls if she dies.",
+  "synergies": [
+   "summons",
+   "enchantments",
+   "voltron"
+  ],
+  "keyFFCards": [
+   "Summon: Fenrir",
+   "Summon: Ixion",
+   "Summon: Yojimbo",
+   "Summon: Magus Sisters",
+   "Summon: Primal Garuda",
+   "Summon: Knights of Round",
+   "Summon: Good King Mog XII",
+   "Clash of the Eikons",
+   "Summon: Bahamut",
+   "Summon: Fat Chocobo",
+   "Yuna, Hope of Spira",
+   "Summon: Titan",
+   "Esper Origins",
+   "Crystal Fragments",
+   "Authority of the Consuls"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Tale of Tinúviel",
+    "why": "Tale of Tinúviel is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Sythis, Harvest's Hand",
+    "why": "Sythis, Harvest's Hand is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "The Princess Takes Flight",
+    "why": "The Princess Takes Flight is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Elspeth Conquers Death",
+    "why": "Elspeth Conquers Death is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "The Weatherseed Treaty",
+    "why": "The Weatherseed Treaty is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Enchantress's Presence",
+    "why": "Enchantress's Presence is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Garnet + any Saga (both FF-pool): remove counters to grow",
+   "Garnet + Summon: Knights of Round (FF-pool): stay on chapter for value"
+  ],
+  "strengths": [
+   "Huge Saga pool",
+   "Lifelink",
+   "Flexible"
+  ],
+  "weaknesses": [
+   "Fragile",
+   "Needs attacks",
+   "Counters tradeoff"
+  ],
+  "tips": [
+   "Hold counters",
+   "Attack when safe",
+   "Pick the right Saga"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Gatta and Luzzu",
+  "tagline": "A flash trick that turns damage into counters.",
+  "archetype": "Protection tricks",
+  "overview": "Gatta and Luzzu is a three-mana 1/1 with flash that targets a creature when it enters: damage that would be dealt to it this turn is prevented, and it gets that many +1/+1 counters instead. It is a combat trick on a body, and an unusual Aikido commander.\n\nMono-white uses Ambrosia Whiteheart, Mangara, the Diplomat, Palace Jailer and Angel of the Ruins for value, with Thought Vessel and Archaeomancer's Map for ramp. Farewell and Clever Concealment provide late-game reset buttons, and Ash Barrens helps the mana.\n\nIn practice you hold the flash to blank a combat or a damage-based removal spell, then grow the target with counters. It rewards patience and blink effects. Be realistic: this is a low-power commander without many ways to win beyond growing a creature, so pick a clear secondary plan.",
+  "synergies": [
+   "protection",
+   "blink",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Ambrosia Whiteheart",
+   "Mangara, the Diplomat",
+   "Palace Jailer",
+   "Thought Vessel",
+   "Ishgard, the Holy See",
+   "Angel of the Ruins",
+   "Archaeomancer's Map",
+   "Tataru Taru",
+   "Ash Barrens",
+   "Walking Ballista",
+   "Command Beacon",
+   "Farewell",
+   "Clever Concealment",
+   "Loran of the Third Path"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Selfless Squire",
+    "why": "Selfless Squire is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Ephemerate",
+    "why": "Ephemerate is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Restoration Angel",
+    "why": "Restoration Angel is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Cloudshift",
+    "why": "Cloudshift is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Pariah",
+    "why": "Pariah is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Eldrazi Displacer",
+    "why": "Eldrazi Displacer is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Gatta + Ambrosia Whiteheart (FF-pool): flash blink value",
+   "Gatta + Pariah (outside): damage shield"
+  ],
+  "strengths": [
+   "Flash",
+   "Protection",
+   "Cheap"
+  ],
+  "weaknesses": [
+   "Low power",
+   "Few threats",
+   "Needs combos"
+  ],
+  "tips": [
+   "Hold flash",
+   "Protect your best",
+   "Combine with blink"
+  ],
+  "power": 2
+ },
+ {
+  "name": "Gau, Feral Youth",
+  "tagline": "A growing Berserker that burns when your graveyard is used.",
+  "archetype": "Burn graveyard",
+  "overview": "Gau is a two-mana 2/2 that gets a +1/+1 counter every time it attacks, and at each end step, if a card left your graveyard that turn, deals damage equal to its power to each opponent. It is a red aggro and burn hybrid that gets bigger the longer it lives.\n\nMono-red uses Laughing Mad and Snort for flashback, Sabin, Master Monk and Nibelheim Aflame for pressure, and Gogo, Mysterious Mime as another aggressive body. Big Score and Anger fill and empty the graveyard, while Champion's Helm and Wrecking Ball Arm make Gau hard to block.\n\nIn practice you play Gau early, attack every turn, and use a card that exiles or returns something from the graveyard at the end of turn to ping the table. Underworld Breach combos are outside the FF pool, but the deck is quick enough to pressure all opponents with just flashback spells.",
+  "synergies": [
+   "aggro",
+   "graveyard",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Laughing Mad",
+   "Snort",
+   "Sabin, Master Monk",
+   "Nibelheim Aflame",
+   "Gogo, Mysterious Mime",
+   "Champion's Helm",
+   "Wrecking Ball Arm",
+   "Sorceress's Schemes",
+   "Big Score",
+   "Swiftfoot Boots",
+   "Key to the City",
+   "Millikin",
+   "Anger",
+   "Vivi's Persistence"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Scrabbling Claws",
+    "why": "Scrabbling Claws is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Bulk Up",
+    "why": "Bulk Up is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Squee, Goblin Nabob",
+    "why": "Squee, Goblin Nabob is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Ghost Vacuum",
+    "why": "Ghost Vacuum is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Rubble Rouser",
+    "why": "Rubble Rouser is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Electric Revelation",
+    "why": "Electric Revelation is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Gau + Underworld Breach (outside): repeated damage",
+   "Gau + Laughing Mad (FF-pool): flashback"
+  ],
+  "strengths": [
+   "Cheap",
+   "Burn",
+   "Scales"
+  ],
+  "weaknesses": [
+   "Fragile",
+   "Needs graveyard",
+   "Low card draw"
+  ],
+  "tips": [
+   "Attack each turn",
+   "Use flashback",
+   "Keep burn"
+  ],
+  "power": 4
+ },
+ {
+  "name": "General Leo Cristophe",
+  "tagline": "A five-mana reanimating Soldier that grows by board size.",
+  "archetype": "Soldier recursion",
+  "overview": "Leo is a five-mana 2/2 that returns a creature with mana value three or less from your graveyard to the battlefield and then grows by one counter for each creature you control. It is a single-card value package: reanimation and a growing body.\n\nMono-white recursion uses Ranger-Captain of Eos, Adeline, Resplendent Cathar, Loran of the Third Path and Bastion Protector as targets, while Sun Titan, Skullclamp and Millikin keep the graveyard stocked. Austere Command and Akroma's Will give the deck wipe and protection options.\n\nIn practice Leo is a midrange value deck that leans on blink and recursion: Panharmonicon and Ephemerate would double his trigger, but are outside the FF pool. The deck is low-power as a commander, and works best when you have a cheap creature in the graveyard and a board of small bodies.",
+  "synergies": [
+   "soldiers",
+   "graveyard",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Ranger-Captain of Eos",
+   "Millikin",
+   "Adeline, Resplendent Cathar",
+   "Skullclamp",
+   "Loran of the Third Path",
+   "Sun Titan",
+   "Bastion Protector",
+   "Scavenger Grounds",
+   "The Warring Triad",
+   "Wall of Omens",
+   "Akroma's Will",
+   "Austere Command",
+   "Mind Stone",
+   "Collective Effort"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Mentor of the Meek",
+    "why": "Mentor of the Meek is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Cathar Commando",
+    "why": "Cathar Commando is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Ephemerate",
+    "why": "Ephemerate is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Panharmonicon",
+    "why": "Panharmonicon is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Welcoming Vampire",
+    "why": "Welcoming Vampire is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Teleportation Circle",
+    "why": "Teleportation Circle is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Leo + Panharmonicon (outside): double ETB",
+   "Leo + Sun Titan (FF-pool): recur"
+  ],
+  "strengths": [
+   "Value",
+   "Recursion",
+   "Counters"
+  ],
+  "weaknesses": [
+   "Low power",
+   "Five mana",
+   "Weak to exile"
+  ],
+  "tips": [
+   "Recur cheap creatures",
+   "Blink",
+   "Keep wipes"
+  ],
+  "power": 2
+ },
+ {
+  "name": "Gilgamesh, Master-at-Arms",
+  "tagline": "Cheat Equipment onto the battlefield every attack with a six-mana Samurai.",
+  "archetype": "Equipment voltron",
+  "overview": "Gilgamesh is a six-mana 6/6 Samurai that looks at the top six cards of your library every time he enters or attacks and puts any Equipment among them onto the battlefield, with a free attach to a Samurai. In an Equipment-dense deck that is card advantage, ramp and a Voltron plan combined.\n\nThe deck is mono-red with as many Equipment as you can find: Genji Glove, Colossus Hammer, Samurai's Katana, Buster Sword and Aettir and Priwen are standouts, with Godo and Firion adding extra combat and copy tricks. Freya Crescent and Raubahn make your gear cheap, and Swiftfoot Boots plus Rogue's Passage push damage through.\n\nA normal game sees you ramp to six, land Gilgamesh, and attach multiple Equipment the first time he swings. His EDHREC popularity (over 3,000 decks) comes from how often he simply wins through commander damage or Helm of the Host combos. The risk is that he is expensive and dies to Swords to Plowshares, so keep protection ready.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Genji Glove",
+   "Colossus Hammer",
+   "Samurai's Katana",
+   "Godo, Bandit Warlord",
+   "Firion, Wild Rose Warrior",
+   "Aettir and Priwen",
+   "Buster Sword",
+   "Swiftfoot Boots",
+   "Raubahn, Bull of Ala Mhigo",
+   "Sword of the Animist",
+   "Champion's Helm",
+   "Freya Crescent",
+   "Ultima Weapon",
+   "Rogue's Passage"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Kaldra Compleat",
+    "why": "Kaldra Compleat is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "Hammer of Nazahn",
+    "why": "Hammer of Nazahn is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "Sword of Vengeance",
+    "why": "Sword of Vengeance is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "Helm of the Host",
+    "why": "Helm of the Host is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "Excalibur, Sword of Eden",
+    "why": "Excalibur, Sword of Eden is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "The Reaver Cleaver",
+    "why": "The Reaver Cleaver is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   }
+  ],
+  "combos": [
+   "Gilgamesh + Helm of the Host (outside): infinite",
+   "Gilgamesh + Godo (FF-pool): extra combats"
+  ],
+  "strengths": [
+   "Strong",
+   "Value",
+   "Fast"
+  ],
+  "weaknesses": [
+   "Six mana",
+   "Needs Equipment",
+   "Removal"
+  ],
+  "tips": [
+   "Count Equipment",
+   "Attack",
+   "Protect"
+  ],
+  "power": 7
+ },
+ {
+  "name": "Giott, King of the Dwarves",
+  "tagline": "A double-striking Dwarf that loots on Equipment and Dwarves.",
+  "archetype": "Equipment looting",
+  "overview": "Giott is a two-mana 1/1 with double strike that lets you discard a card to draw a card when he or another Dwarf enters, or when any Equipment you control enters. He is a cheap looter that makes every piece of gear a card filter.\n\nBoros Equipment is the natural home. Sram, Senior Edificer and Puresteel Paladin draw cards off Equipment, Colossus Hammer and Sword of the Animist give real stats, and Tataru Taru and Dwarven Castle Guard offer Dwarf bodies. Mask of Memory and Dispatch add card quality.\n\nIn a game, you deploy Giott on turn two, loot through your hand with each Equipment, and win by attaching gear to a double striker. Outside Dwarves like Magda, Brazen Outlaw and Bruenor Battlehammer are excellent, but the FF-only version is closer to a low-power Equipment deck. Keep him protected with Swiftfoot Boots since a 1/1 dies to anything.",
+  "synergies": [
+   "equipment",
+   "legends",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Sram, Senior Edificer",
+   "Colossus Hammer",
+   "Puresteel Paladin",
+   "Tataru Taru",
+   "Path of Ancestry",
+   "Mask of Memory",
+   "Sword of the Animist",
+   "Dispatch",
+   "Buster Sword",
+   "Anger",
+   "Dwarven Castle Guard",
+   "Swiftfoot Boots",
+   "Trailblazer's Boots",
+   "Unfinished Business"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Magda, Brazen Outlaw",
+    "why": "A Dwarf that triggers Giott's loot and fits the tribe."
+   },
+   {
+    "card": "Koll, the Forgemaster",
+    "why": "A Dwarf that triggers Giott's loot and fits the tribe."
+   },
+   {
+    "card": "Glóin, Dwarf Emissary",
+    "why": "A Dwarf that triggers Giott's loot and fits the tribe."
+   },
+   {
+    "card": "Bruenor Battlehammer",
+    "why": "A Dwarf that triggers Giott's loot and fits the tribe."
+   },
+   {
+    "card": "Kíli the Resourceful",
+    "why": "A Dwarf that triggers Giott's loot and fits the tribe."
+   },
+   {
+    "card": "Thorin Oakenshield",
+    "why": "A Dwarf that triggers Giott's loot and fits the tribe."
+   }
+  ],
+  "combos": [
+   "Giott + Equipment (FF-pool): loot",
+   "Giott + Aggravated Assault (outside): combos"
+  ],
+  "strengths": [
+   "Cheap",
+   "Loots",
+   "Double strike"
+  ],
+  "weaknesses": [
+   "Fragile",
+   "Low power",
+   "Few Dwarves"
+  ],
+  "tips": [
+   "Cast cheap",
+   "Loot",
+   "Protect"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Gix, Yawgmoth Praetor",
+  "tagline": "Draw cards whenever any creature you control connects.",
+  "archetype": "Aggro card draw",
+  "overview": "Gix is a three-mana 3/3 that lets every creature you control draw a card when it connects, at the cost of 1 life per card. His second ability, seven mana plus discarding X cards, is a late-game gamble that steals the top of an opponent's library and lets you play it for free.\n\nThe game plan is wide, evasive black aggro. Small unblockable or shadow bodies like Changeling Outcast and Vault Skirge turn every attack into a draw, and the FF pool adds Shadow, Mysterious Assassin, Kain, Traitorous Dragoon, Reno and Rude and Dark Confidant as bodies and engines. K'rrik, Son of Yawgmoth turns your life total into mana, while Thought Vessel and Dark Ritual push you ahead of the table.\n\nIn a typical game you deploy a cheap evasive threat, start drawing a few extra cards each turn, and either overwhelm with Exsanguinate or fire Gix's activated ability once you are flooded with lands. Watch your life total: the table's burn and Gix's own tax add up quickly, so lifegain and a Snuff Out for emergencies are valuable.",
+  "synergies": [
+   "aggro",
+   "draw",
+   "aristocrats"
+  ],
+  "keyFFCards": [
+   "Thought Vessel",
+   "K'rrik, Son of Yawgmoth",
+   "Exsanguinate",
+   "Varragoth, Bloodsky Sire",
+   "Dark Ritual",
+   "Snuff Out",
+   "Lightning Greaves",
+   "Mask of Memory",
+   "Lethal Scheme",
+   "Bolas's Citadel",
+   "Shadow, Mysterious Assassin",
+   "Kain, Traitorous Dragoon",
+   "Reno and Rude",
+   "Dark Confidant"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Changeling Outcast",
+    "why": "Cheap evasive body that connects every turn to draw cards."
+   },
+   {
+    "card": "Tormented Soul",
+    "why": "Cheap evasive body that connects every turn to draw cards."
+   },
+   {
+    "card": "Vault Skirge",
+    "why": "Cheap evasive body that connects every turn to draw cards."
+   },
+   {
+    "card": "Battlefly Swarm",
+    "why": "Cheap evasive body that connects every turn to draw cards."
+   },
+   {
+    "card": "Nether Traitor",
+    "why": "Cheap evasive body that connects every turn to draw cards."
+   },
+   {
+    "card": "Dauthi Voidwalker",
+    "why": "Cheap evasive body that connects every turn to draw cards."
+   }
+  ],
+  "combos": [
+   "Gix + evasive creatures (outside): draw",
+   "Gix + Dark Confidant (FF-pool): cards"
+  ],
+  "strengths": [
+   "Card draw",
+   "Cheap",
+   "Strong"
+  ],
+  "weaknesses": [
+   "Life",
+   "Needs creatures",
+   "Removal"
+  ],
+  "tips": [
+   "Go wide",
+   "Evasion",
+   "Life"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Gladiolus Amicitia",
+  "tagline": "A six-drop ramp body that pumps creatures with landfall.",
+  "archetype": "Landfall stompy",
+  "overview": "Gladiolus is a six-mana 6/6 that fetches a land onto the battlefield when he enters, then gives another creature +2/+2 and trample every time a land enters under your control. He is ramp, a body and a combat trick in one card.\n\nThe FF pool has plenty of landfall support. Zell Dincht, Azusa, Lost but Seeking and Tifa Lockhart want extra land drops, Sabotender, Sazh's Chocobo and Chocobo Racetrack turn lands into value, and Tireless Tracker, Evolving Wilds and Summon: Titan provide a steady stream of lands. Ride the Shoopuf and Traveling Chocobo help you reach the six mana you need.\n\nIn a typical game you ramp with green spells, land Gladiolus, then chain land drops to give your attacker +2/+2 and trample each turn. Because the pump goes on another creature, you want at least one big or evasive threat besides him. Outside cards like Lotus Cobra and Tireless Provisioner are great but the FF-only list stays viable.",
+  "synergies": [
+   "towns",
+   "ramp",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Zell Dincht",
+   "Azusa, Lost but Seeking",
+   "Tifa Lockhart",
+   "Sabotender",
+   "Sazh's Chocobo",
+   "Chocobo Racetrack",
+   "Traveling Chocobo",
+   "Ride the Shoopuf",
+   "Summon: Titan",
+   "Evolving Wilds",
+   "Tireless Tracker",
+   "Rydia, Summoner of Mist",
+   "Chocobo Kick",
+   "Call the Mountain Chocobo"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Ancient Greenwarden",
+    "why": "Ancient Greenwarden is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Tireless Provisioner",
+    "why": "Tireless Provisioner is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Lotus Cobra",
+    "why": "Lotus Cobra is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Tannuk, Memorial Ensign",
+    "why": "Tannuk, Memorial Ensign is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Dryad of the Ilysian Grove",
+    "why": "Dryad of the Ilysian Grove is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Scute Swarm",
+    "why": "Scute Swarm is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Gladiolus + Springheart Nantuko (outside): combos",
+   "Gladiolus + Azusa (FF-pool): ramp"
+  ],
+  "strengths": [
+   "Ramp",
+   "Pump",
+   "Landfall"
+  ],
+  "weaknesses": [
+   "Six mana",
+   "Clunky",
+   "Removal"
+  ],
+  "tips": [
+   "Play lands",
+   "Pump",
+   "Ramp"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Godo, Bandit Warlord",
+  "tagline": "Tutor an Equipment and take extra combats.",
+  "archetype": "Equipment combo",
+  "overview": "Godo costs six, but when he enters he fetches any Equipment from your library straight onto the battlefield, and the first time he attacks each turn he untaps and grants an additional combat phase. That is an Equipment tutor, free deployment and extra combats in one body, which is why EDHREC lists a large combo category on him.\n\nThe deck is mono-red ramp into Godo. Sol Ring, Arcane Signet, Mind Stone, Everflowing Chalice and Command Beacon get you to six quickly, and cheap hasty pressure like Ragavan, Nimble Pilferer helps early. Once Godo lands you grab Conqueror's Flail or another strong piece and swing twice, or go for the famous Helm of the Host loop that makes a nontoken copy of Godo every combat.\n\nWithout Helm the deck is still a solid Voltron plan: Gilgamesh, Master-at-Arms and Firion, Wild Rose Warrior give extra Equipment value. The real risk is that Godo is a 3/3 that dies to everything, so Lightning Bolt and counters from the table matter, and you often want to cast him with protection up.",
+  "synergies": [
+   "equipment",
+   "extra-turns",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Conqueror's Flail",
+   "Everflowing Chalice",
+   "Command Beacon",
+   "Gilgamesh, Master-at-Arms",
+   "Ragavan, Nimble Pilferer",
+   "Mind Stone",
+   "Sol Ring",
+   "Colossus Hammer",
+   "Samurai's Katana",
+   "Arcane Signet",
+   "Raubahn, Bull of Ala Mhigo",
+   "Firion, Wild Rose Warrior",
+   "Thought Vessel",
+   "Lightning Bolt"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Helm of the Host",
+    "why": "Helm of the Host is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "Magnetic Theft",
+    "why": "Magnetic Theft is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Hammer of Nazahn",
+    "why": "Hammer of Nazahn is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "Treasonous Ogre",
+    "why": "Treasonous Ogre is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Brass Squire",
+    "why": "Brass Squire is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Simian Spirit Guide",
+    "why": "Simian Spirit Guide is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Godo + Helm of the Host (outside): infinite combats",
+   "Godo + Gilgamesh (FF-pool): extra Equipment"
+  ],
+  "strengths": [
+   "Combo",
+   "Tutor",
+   "Extra combats"
+  ],
+  "weaknesses": [
+   "Six mana",
+   "Needs Equipment",
+   "Removal"
+  ],
+  "tips": [
+   "Ramp",
+   "Tutor Helm",
+   "Attack"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Gogo, Master of Mimicry",
+  "tagline": "Copy activated and triggered abilities for blue ramp and combo.",
+  "archetype": "Ability copy combo",
+  "overview": "Gogo is a three-mana 2/4 that taps and spends XX to copy an activated or triggered ability you control X times. It is a pure engine: whatever your best ability is, Gogo makes it bigger, and untap effects make it infinite.\n\nBlue builds usually fall into two lanes. The ramp lane uses cheap rocks and lands like Wayfarer's Bauble, Solemn Simulacrum, Mind Stone and Evolving Wilds, which are all in the FF pool and copy for value each turn. The combo lane pairs Gogo with untap loops such as Unstoppable Plan or Training Grounds to copy mana-making abilities again and again, and then spends the mana on a payoff.\n\nIn practice you stabilize with cheap blue interaction, set up an engine such as Urza, Lord High Artificer or a Summon: Bahamut chapter, and then pay XX to multiply it. Without outside combo pieces, the FF-only deck is a competent ramp-value build rather than a combo deck, so build around repeatable ETB and activated abilities.",
+  "synergies": [
+   "copy",
+   "ramp",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "Evolving Wilds",
+   "Wayfarer's Bauble",
+   "Solemn Simulacrum",
+   "Lightning Greaves",
+   "Summon: Bahamut",
+   "Mind Stone",
+   "Demolition Field",
+   "Swiftfoot Boots",
+   "The Water Crystal",
+   "An Offer You Can't Refuse",
+   "Urza, Lord High Artificer",
+   "Venser, Shaper Savant",
+   "Relm's Sketching",
+   "PuPu UFO"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Training Grounds",
+    "why": "Training Grounds is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Omen Hawker",
+    "why": "Omen Hawker is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "The Enigma Jewel",
+    "why": "The Enigma Jewel is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "The Millennium Calendar",
+    "why": "The Millennium Calendar is a high-synergy, high-inclusion pick on EDHREC for this commander."
+   },
+   {
+    "card": "Fabled Passage",
+    "why": "Fabled Passage is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Terramorphic Expanse",
+    "why": "Terramorphic Expanse is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Gogo + Unstoppable Plan (outside): infinite",
+   "Gogo + Evolving Wilds (FF-pool): copy"
+  ],
+  "strengths": [
+   "Combos",
+   "Ramp",
+   "Cheap"
+  ],
+  "weaknesses": [
+   "Needs X mana",
+   "Low defense",
+   "Slow"
+  ],
+  "tips": [
+   "Keep mana",
+   "Copy",
+   "Combo"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Gogo, Mysterious Mime",
+  "tagline": "Copy your best creature and swing for extra damage.",
+  "archetype": "Clone aggro",
+  "overview": "This Gogo is a four-mana 2/2 that becomes a copy of another creature you control at the beginning of combat, and both of them get +2/+0, haste and must attack. It is a red aggro clone engine: any big creature becomes two, and ETB or attack triggers on the copy go off again.\n\nThe FF pool gives you Professional Face-Breaker, which pays out Treasure, Vincent, Vengeful Atoner, Captain Lannery Storm and Ancient Copper Dragon as copy targets. Lightning Greaves and Rogue's Passage keep attackers alive and connecting, while Chaos Warp and Mind Stone round out the staples.\n\nTypical games are straightforward: play your best attack-trigger creature, play Gogo, and swing with both. Gogo keeps his own name as a copy, so copying another legend does not trigger the legend rule. The deck wants to be on the attack every turn, so keep it cheap and aim for fast kills.",
+  "synergies": [
+   "copy",
+   "aggro",
+   "treasure"
+  ],
+  "keyFFCards": [
+   "Professional Face-Breaker",
+   "Vincent, Vengeful Atoner",
+   "Captain Lannery Storm",
+   "Tome of Legends",
+   "Mind Stone",
+   "Ancient Copper Dragon",
+   "Rogue's Passage",
+   "Chaos Warp",
+   "Lightning Greaves",
+   "Arcane Signet",
+   "Demolition Field",
+   "The Fire Crystal",
+   "Thought Vessel",
+   "Lightning, Security Sergeant"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Etali, Primal Storm",
+    "why": "Etali, Primal Storm is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Breeches, Eager Pillager",
+    "why": "Breeches, Eager Pillager is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Star Athlete",
+    "why": "Star Athlete is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Dragonhawk, Fate's Tempest",
+    "why": "Dragonhawk, Fate's Tempest is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Laelia, the Blade Reforged",
+    "why": "Laelia, the Blade Reforged is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   },
+   {
+    "card": "Balor",
+    "why": "Balor is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+   }
+  ],
+  "combos": [
+   "Gogo + Etali (outside): double",
+   "Gogo + Ancient Copper Dragon (FF-pool): treasure"
+  ],
+  "strengths": [
+   "Aggro",
+   "Copy",
+   "Cheap"
+  ],
+  "weaknesses": [
+   "Fragile",
+   "Low power",
+   "Needs creatures"
+  ],
+  "tips": [
+   "Copy",
+   "Attack",
+   "Protect"
+  ],
+  "power": 4
+ }
+]

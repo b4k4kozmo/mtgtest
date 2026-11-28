@@ -48,6 +48,11 @@ async function build() {
     html.replaceAll('href="/styles.css"', 'href="styles.css"').replaceAll('src="/app.js"', 'src="app.js"'),
   );
 
+  // The Final Fantasy Commander Codex ships alongside, at /ff/.
+  const ff = path.join(root, 'ff', 'dist', 'pages');
+  try { await cp(ff, path.join(dist, 'ff'), { recursive: true }); console.log('Included the FF Commander Codex at ff/'); }
+  catch { console.log('No ff/dist/pages build found; run `npm run ff:build` to include the FF Codex.'); }
+
   // GitHub Pages otherwise refuses to serve paths it thinks are Jekyll internals.
   await writeFile(path.join(dist, '.nojekyll'), '');
 

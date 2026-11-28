@@ -1,0 +1,691 @@
+<meta charset="utf-8">
+<title>FF Commander Codex</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#08102e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday hobby reference, a fan's field guide
+   IDEA the classic RPG menu window: deep blue gradient panels with a fine white frame, a party roster, a crystal accent
+   PICTURE the live working thing: the commander roster by colour, the deck sheet with its curve and role gauges
+   COLOUR midnight ground #070c24, menu blue panels #1d3a9e to #0c1a5a, white ink, crystal cyan #7fe3ff, mana colours for pips
+   TYPE Cinzel 700 display + Source Sans 3 text
+   LAYOUT sticky menu bar of tabs; content in one column on phone, two on laptop (card art left, details right) */
+:root{color-scheme:dark;--bg:#070c24;--ink:#f4f6ff;--dim:#b7c0e8;--win1:#22409f;--win2:#0b1856;--edge:#dfe6ff;--line:#3a55b8;--cy:#7fe3ff;--good:#7dffa8;--warn:#ffd36e;--bad:#ff8a8a;--W:#f6f0d6;--U:#5fb4ff;--B:#9d8aa8;--R:#ff6b4a;--G:#4fcf7a;--C:#c9c9d4}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);background-image:radial-gradient(1200px 600px at 70% -10%,#1a2a7a55,transparent),radial-gradient(800px 500px at -10% 30%,#0e3a6a44,transparent);background-attachment:fixed;color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+a{color:var(--cy)}
+button,select,input,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.1;margin:0}
+h1{font-size:clamp(26px,5vw,40px)}
+h2{font-size:clamp(20px,3.4vw,26px);margin:0 0 10px}
+h3{font-size:17px;margin:0 0 6px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,14px,env(safe-area-inset-left,0px));padding-right:max(4vw,14px,env(safe-area-inset-right,0px));padding-block:16px 80px}
+.win{background:linear-gradient(180deg,var(--win1),var(--win2));border:2px solid var(--edge);border-radius:10px;box-shadow:inset 0 0 0 2px #0a1240,0 6px 18px #0008;padding:14px 16px}
+.win.flat{background:linear-gradient(180deg,#172f86,#0b1650)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#08102e;z-index:30}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#08102ef0;backdrop-filter:blur(6px);border-bottom:2px solid var(--line)}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px,env(safe-area-inset-right,0px)) 8px max(4vw,14px,env(safe-area-inset-left,0px))}
+.logo{flex:none;font-family:Cinzel,serif;font-weight:700;font-size:18px;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.logo b{color:var(--cy)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;padding:8px 11px;border-radius:7px;text-decoration:none;color:var(--dim);white-space:nowrap;font-weight:600;font-size:15px}
+nav a.on{background:var(--win1);color:#fff;box-shadow:inset 0 0 0 1px var(--edge)}
+nav a .n{display:inline-block;min-width:20px;padding:0 5px;margin-left:4px;border-radius:9px;background:var(--cy);color:#06102e;font-size:12px;text-align:center}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.grid2{grid-template-columns:minmax(0,320px) minmax(0,1fr)}.grid2.wide{grid-template-columns:minmax(0,1fr) minmax(0,360px)}}
+.stack{display:grid;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:8px;border:1.5px solid var(--edge);background:linear-gradient(#2c4cc0,#13247a);color:#fff;font-weight:700;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.15)}.btn:active{transform:translateY(1px)}
+.btn.cy{background:linear-gradient(#9cecff,#3fb7e0);color:#06102e;border-color:#e8fbff}
+.btn.sm{min-height:32px;padding:4px 10px;font-size:14px}
+.btn.ghost{background:transparent;border-color:var(--line)}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:20px;border:1px solid var(--line);background:#0d1b5c;color:var(--ink);font-size:14px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--cy);color:#06102e;border-color:var(--cy);font-weight:700}
+.chip.syn{border-color:#5d7bff;background:#16297a}
+.chip.role{border-style:dashed}
+input[type=search],input[type=text],select,textarea{background:#060d33;border:1.5px solid var(--line);border-radius:8px;padding:9px 11px;font-size:16px;min-height:42px;max-width:100%}
+input:focus,select:focus,textarea:focus,.btn:focus-visible,.chip:focus-visible{outline:2px solid var(--cy);outline-offset:1px}
+textarea{width:100%;min-height:160px;font-family:ui-monospace,monospace;font-size:14px}
+.muted{color:var(--dim)}.small{font-size:14px}.tiny{font-size:13px}
+.pips{display:inline-flex;gap:2px;vertical-align:middle}
+.ms{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;font:700 11px/1 system-ui;color:#111;background:var(--C);box-shadow:0 1px 0 #0006;flex:none}
+.ms.W{background:var(--W)}.ms.U{background:var(--U)}.ms.B{background:var(--B)}.ms.R{background:var(--R)}.ms.G{background:var(--G)}
+.ms.big{width:24px;height:24px;font-size:13px}
+.group{margin-top:22px}
+.group>h2{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cmdlist{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+.cmd{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:linear-gradient(180deg,#14287c,#0a1550);text-decoration:none;color:var(--ink)}
+.cmd:hover{border-color:var(--edge)}
+.cmd .art{width:64px;height:64px;border-radius:7px;background:#0a1240 center/cover;display:grid;place-items:center;overflow:hidden}
+.cmd .art img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.cmd .nm{font-weight:700;line-height:1.2}
+.cmd .tl{font-size:14px;color:var(--dim);line-height:1.3;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meter{height:6px;border-radius:3px;background:#06103a;overflow:hidden}.meter i{display:block;height:100%;background:var(--cy)}
+.cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(46%,170px),1fr))}
+.tile{position:relative;cursor:pointer;border-radius:10px;overflow:hidden;background:#0a1240;border:1px solid var(--line)}
+.tile img{display:block;width:100%;aspect-ratio:488/680;object-fit:cover}
+.tile .badge{position:absolute;top:6px;right:6px;background:#06102ed9;border:1px solid var(--edge);border-radius:6px;padding:1px 6px;font-size:12px;font-weight:700}
+.tile .own{position:absolute;top:6px;left:6px;background:var(--good);color:#032;border-radius:6px;padding:1px 6px;font-size:12px;font-weight:700}
+.tcard{aspect-ratio:488/680;padding:8px;display:flex;flex-direction:column;gap:5px;font-size:12.5px;line-height:1.3;border:5px solid var(--C);border-radius:10px;background:#0c1748}
+.tcard .h{display:flex;justify-content:space-between;gap:4px;font-weight:700;font-size:13.5px;line-height:1.15}
+.tcard .ty{font-size:12px;color:var(--dim);border-block:1px solid #ffffff22;padding:2px 0}
+.tcard .ox{flex:1;overflow:hidden;white-space:pre-line;-webkit-mask-image:linear-gradient(#000 80%,transparent)}
+.tcard .pt{align-self:flex-end;font-weight:700}
+.big .tcard{font-size:15px}.big .tcard .h{font-size:17px}
+.cid-W{border-color:var(--W)}.cid-U{border-color:var(--U)}.cid-B{border-color:var(--B)}.cid-R{border-color:var(--R)}.cid-G{border-color:var(--G)}.cid-M{border-color:#e3c35a}
+.hero{max-width:340px;width:100%;margin:0 auto}
+.hero img{width:100%;border-radius:14px;display:block;box-shadow:0 10px 30px #000a}
+.oracle{white-space:pre-line}
+.cl{color:var(--cy);cursor:pointer;border-bottom:1px dotted var(--cy)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:8px}
+.kv div{background:#081448;border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.kv b{display:block;font-size:22px;font-family:Cinzel,serif}
+.kv span{font-size:13px;color:var(--dim)}
+ul.clean{margin:0;padding-left:18px}ul.clean li{margin:3px 0}
+.list{display:grid;gap:2px}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:5px 8px;border-radius:6px;cursor:pointer}
+.li:hover{background:#1a2f8a}
+.li .x{background:none;border:0;color:var(--bad);font-size:18px;cursor:pointer;padding:0 4px;min-width:30px;min-height:30px}
+.li .add{background:none;border:0;color:var(--good);font-size:20px;cursor:pointer;padding:0 4px;min-width:30px;min-height:30px}
+.cols{columns:2 300px;column-gap:18px}.cols>section{break-inside:avoid;margin-bottom:14px}
+.curve{display:flex;align-items:flex-end;gap:6px;height:130px;padding-top:18px}
+.curve div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px}
+.curve i{display:block;width:100%;background:linear-gradient(#9cecff,#2f7fd0);border-radius:4px 4px 0 0;min-height:2px}
+.gauge{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.gauge .meter{height:10px}
+.gauge .ok i{background:var(--good)}.gauge .lo i{background:var(--warn)}
+.modal{position:fixed;inset:0;z-index:50;background:#020615d0;display:grid;place-items:start center;overflow-y:auto;padding:max(16px,env(safe-area-inset-top,0px)) 12px 40px}
+.modal .win{width:min(860px,100%);margin-top:20px}
+.close{float:right;background:none;border:0;color:#fff;font-size:28px;line-height:1;cursor:pointer;min-width:44px;min-height:44px}
+.dice{font-size:64px;line-height:1;display:inline-block}
+@media(prefers-reduced-motion:no-preference){.rolling{animation:spin .7s cubic-bezier(.3,1.6,.5,1)}}
+@keyframes spin{from{transform:rotate(-540deg) scale(.4)}to{transform:none}}
+.notice{border-left:3px solid var(--cy);padding:6px 10px;background:#0a1a5c;border-radius:0 8px 8px 0}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--cy);color:#06102e;font-weight:700;padding:10px 16px;border-radius:10px;z-index:60;box-shadow:0 6px 20px #0009}
+details>summary{cursor:pointer;font-weight:700}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #ffffff18}
+.sp{flex:1}
+@media(max-width:600px){.logo span{display:none}.hero{max-width:250px}.combos{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}.combos .chip{flex:none}.win{padding:12px}.cards{gap:8px}.gauge{grid-template-columns:6.5em minmax(0,1fr) 3em}}
+</style>
+
+<header class="bar"><div class="in">
+  <a class="logo" href="#commanders">FF <b>Codex</b><span> · Commander</span></a>
+  <nav id="nav">
+    <a href="#commanders" data-v="commanders">Commanders</a>
+    <a href="#synergies" data-v="synergies">Synergies</a>
+    <a href="#cards" data-v="cards">Cards</a>
+    <a href="#deck" data-v="deck">Deck<span class="n" id="deckN">0</span></a>
+    <a href="#roll" data-v="roll">Roll</a>
+    <a href="#collection" data-v="collection">Collection</a>
+    <a href="#guide" data-v="guide">Guide</a>
+  </nav>
+</div></header>
+<main class="wrap" id="view"><div class="win"><h2>Loading the Crystal archives…</h2><p class="muted">Reading the Final Fantasy card pool.</p></div></main>
+<div id="modal"></div>
+<script id="ffdata"></script>
+<script>
+{
+// ---------------------------------------------------------------- data
+const ORDER = 'WUBRG';
+const NAMES = {'':'Colorless',W:'White',U:'Blue',B:'Black',R:'Red',G:'Green',WU:'Azorius',UB:'Dimir',BR:'Rakdos',RG:'Gruul',WG:'Selesnya',WB:'Orzhov',UR:'Izzet',BG:'Golgari',WR:'Boros',UG:'Simic',WUB:'Esper',UBR:'Grixis',BRG:'Jund',WRG:'Naya',WUG:'Bant',WBG:'Abzan',WUR:'Jeskai',UBG:'Sultai',WBR:'Mardu',URG:'Temur',UBRG:'Glint (no White)',WBRG:'Dune (no Blue)',WURG:'Ink (no Black)',WUBG:'Witch (no Red)',WUBR:'Yore (no Green)',WUBRG:'Five-Color'};
+const norm = (ci) => [...(ci || '')].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b)).join('');
+const subset = (a, b) => [...a].every((x) => b.includes(x));
+const slug = (s) => s.split(' // ')[0].toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 -]/g, '').trim().replace(/\s+/g, '-');
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BASICS = {W:'Plains',U:'Island',B:'Swamp',R:'Mountain',G:'Forest'};
+const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+let D, C, SY, CM, byName, bySlug, synById, cmdByCard;
+let IMG = true; // remote card images available here?
+let deck = LS.get('ff.deck', { cmd: null, cards: [], themes: [] });
+let saved = LS.get('ff.saved', []);
+let owned = LS.get('ff.owned', {});
+const view = document.getElementById('view');
+
+function prepare(data) {
+  D = data; C = data.cards; SY = data.synergies; CM = data.commanders;
+  C.forEach((c, i) => { c.i = i; c.ci = norm(c.ci); c.front = c.n.split(' // ')[0]; c.isLand = /\bLand\b/.test(c.t.split(' // ')[0]); c.basic = /^Basic/.test(c.t); c.type = typeOf(c); });
+  byName = new Map(C.map((c) => [c.n.toLowerCase(), c])); C.forEach((c) => { if (!byName.has(c.front.toLowerCase())) byName.set(c.front.toLowerCase(), c); });
+  synById = new Map(SY.map((s, i) => [s.id, { ...s, i }]));
+  bySlug = new Map(); cmdByCard = new Map();
+  const edhToSyn = new Map(); SY.forEach((s) => { if (s.kind === 'theme' && !edhToSyn.has(s.edh)) edhToSyn.set(s.edh, s.id); });
+  CM.forEach((m) => { m.c = C[m.i]; m.themes = m.w?.synergies?.length ? m.w.synergies : [...new Set((m.ed?.themes || []).map(([, sl]) => edhToSyn.get(sl)).filter(Boolean))].slice(0, 3); m.slug = slug(m.c.n); m.synMap = new Map(m.syn.map(([i, s, inc]) => [i, [s, inc]])); bySlug.set(m.slug, m); cmdByCard.set(m.i, m); m.pop = m.ed?.decks || 0; m.power = m.w?.power || 0; });
+}
+function typeOf(c) {
+  const t = c.t.split(' // ')[0];
+  for (const k of ['Creature', 'Planeswalker', 'Battle', 'Instant', 'Sorcery', 'Artifact', 'Enchantment', 'Land']) if (t.includes(k)) return k;
+  return 'Other';
+}
+const isCmdCard = (c) => cmdByCard.has(c.i);
+
+// ---------------------------------------------------------------- rendering helpers
+function pips(mc) {
+  if (!mc) return '';
+  return '<span class="pips">' + (mc.match(/\{[^}]+\}|\/\//g) || []).map((t) => {
+    if (t === '//') return '<span class="muted">//</span>';
+    const s = t.slice(1, -1); const col = s.split('/').find((x) => ORDER.includes(x));
+    return `<span class="ms ${col || ''}">${col && s.length === 1 ? '' : esc(s.replace('/', ''))}</span>`;
+  }).join('') + '</span>';
+}
+const ciPips = (ci, big) => '<span class="pips">' + (ci ? [...ci] : ['C']).map((x) => `<span class="ms ${x} ${big ? 'big' : ''}"></span>`).join('') + '</span>';
+const cidClass = (ci) => ci.length > 1 ? 'cid-M' : ci ? 'cid-' + ci : '';
+function textCard(c) {
+  return `<div class="tcard ${cidClass(c.ci)}"><div class="h"><span>${esc(c.n)}</span>${pips(c.mc)}</div><div class="ty">${esc(c.t)}</div><div class="ox">${esc(c.o)}</div>${c.pt ? `<div class="pt">${esc(c.pt)}</div>` : ''}</div>`;
+}
+function cardFace(c, size = 'sm') {
+  if (IMG && (c[size] || c.img)) return `<img loading="lazy" alt="${esc(c.n)}" src="${esc(c[size] || c.img)}">`;
+  return textCard(c);
+}
+function tile(c, extra = '') {
+  const own = owned[c.n] ? `<span class="own">${owned[c.n]}×</span>` : '';
+  return `<div class="tile" data-card="${c.i}">${cardFace(c, 'img')}${own}${extra}</div>`;
+}
+const synChip = (id, ci) => { const s = synById.get(id); return s ? `<a class="chip syn ${s.kind === 'role' ? 'role' : ''}" href="#s-${s.id}${ci != null ? '-' + (ci || 'c').toLowerCase() : ''}">${esc(s.name)}</a>` : ''; };
+const sfLink = (q, label) => `<a href="https://scryfall.com/search?q=${encodeURIComponent(q)}" target="_blank" rel="noopener">${label}</a>`;
+const sfCard = (n) => sfLink(`!"${n}"`, esc(n));
+function toast(msg) { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), 1900); }
+let nameRe = null;
+function linkCards(text) { // turn FF card names mentioned in prose into tappable links
+  if (!nameRe) { const ns = [...new Set(C.filter((c) => c.front.length > 4 && !c.basic).map((c) => c.front))].sort((a, b) => b.length - a.length).map((n) => esc(n).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')); nameRe = new RegExp('(?<![\\w])(' + ns.join('|') + ')(?![\\w])(?![^<]*>)', 'g'); }
+  return esc(text).replace(nameRe, (n) => { const c = byName.get(n.replace(/&#39;/g, "'").replace(/&amp;/g, '&').toLowerCase()); return c ? `<span class="cl" data-card="${c.i}">${n}</span>` : n; }).replace(/\n\n/g, '</p><p>');
+}
+
+// ---------------------------------------------------------------- scoring + generator
+const rkScore = (rk) => Math.max(0, 32 - 6.4 * Math.log10(Math.max(1, rk)));
+function poolFor(m) {
+  return C.filter((c) => c.leg && !c.basic && c.i !== m.i && c.i !== m.pi && subset(c.ci, m.c.ci) && !/^(Plains|Island|Swamp|Mountain|Forest|Wastes)$/.test(c.n));
+}
+function scorer(m, themes, jitter = 0, rng = Math.random) {
+  const key = new Set(m.w?.key || []);
+  const tIdx = themes.map((id) => synById.get(id)?.i).filter((x) => x != null);
+  return (c) => {
+    let s = rkScore(c.rk) * 0.55;
+    const e = m.synMap.get(c.i);
+    if (e) s += e[0] * 0.7 + e[1] * 0.45;
+    else if (m.syn.length > 40 && !c.isLand) s -= 8; // never seen with this commander
+    if (key.has(c.i)) s += 38;
+    tIdx.forEach((t, k) => { if (c.tg.includes(t)) s += k === 0 ? 16 : 10; });
+    if (!c.isLand && c.cmc >= 7 && !themes.includes('big-mana')) s -= 10;
+    if (jitter) s += (rng() - 0.3) * jitter;
+    return s;
+  };
+}
+const has = (c, id) => c.tg.includes(synById.get(id).i);
+function generate(m, themes, { jitter = 0, ownedOnly = false, rng = Math.random } = {}) {
+  const ci = m.c.ci;
+  let pool = poolFor(m);
+  if (ownedOnly) pool = pool.filter((c) => owned[c.n]);
+  const sc = scorer(m, themes, jitter, rng);
+  const scored = pool.map((c) => ({ c, s: sc(c) })).sort((a, b) => b.s - a.s);
+  const colors = ci.length;
+  let landN = 36 + (m.c.cmc >= 6 ? 1 : 0) - (m.c.cmc <= 2 && colors <= 2 ? 1 : 0);
+  const pick = new Set(); const out = [];
+  const take = (c) => { if (!pick.has(c.i)) { pick.add(c.i); out.push(c); return true; } return false; };
+  // Nonbasic lands: must make at least one of our colours or be strong utility.
+  const nbCap = [6, 7, 12, 15, 17, 18][colors];
+  const lands = scored.filter(({ c }) => c.isLand && !isCmdCard(c));
+  let nb = 0, util = 0;
+  for (const { c, s } of lands) {
+    if (nb >= nbCap) break;
+    const makes = c.ci.length > 0 || /any color|any one color|commander's color identity/i.test(c.o);
+    if (!makes) { if (util >= (colors <= 1 ? 4 : 3) || s < 16) continue; util++; }
+    if (colors <= 1 && c.ci.length === 0 && /any color/i.test(c.o)) continue;
+    if (s < 6) continue;
+    take(c); nb++;
+  }
+  const spellsN = (m.partner ? 98 : 99) - landN;
+  const spells = scored.filter(({ c }) => !c.isLand);
+  const roleMin = { ramp: 10, draw: 9, removal: 8, wipe: 2, protection: 2 };
+  if (ci.length >= 3) roleMin.ramp = 11;
+  const count = (id) => out.filter((c) => !c.isLand && has(c, id)).length;
+  let top = 0; const cmcCap = (c) => c.cmc >= 7 ? out.filter((x) => !x.isLand && x.cmc >= 7).length < (themes.includes('big-mana') ? 6 : 3) : c.cmc >= 6 ? out.filter((x) => !x.isLand && x.cmc >= 6).length < 8 : true;
+  // themed core first (top third of picks), then fill roles, then everything else
+  for (const { c } of spells) { if (top >= Math.round(spellsN * 0.35)) break; if (cmcCap(c) && take(c)) top++; }
+  for (const [id, n] of Object.entries(roleMin)) for (const { c } of spells) { if (count(id) >= n || out.filter((x) => !x.isLand).length >= spellsN) break; if (has(c, id) && cmcCap(c)) take(c); }
+  for (const { c } of spells) { if (out.filter((x) => !x.isLand).length >= spellsN) break; if (cmcCap(c)) take(c); }
+  // if the pool ran short (owned-only), pad with more lands
+  const nonland = out.filter((x) => !x.isLand).length;
+  const basicsN = (m.partner ? 98 : 99) - out.length;
+  const names = basicFill(out.concat(), ci, basicsN);
+  return { cards: out.map((c) => c.n).concat(names), short: Math.max(0, spellsN - nonland) };
+}
+function basicFill(cards, ci, n) {
+  if (n <= 0) return [];
+  if (!ci) return Array(n).fill('Wastes');
+  const p = Object.fromEntries([...ci].map((x) => [x, 1]));
+  cards.forEach((c) => (c.mc.match(/\{[^}]+\}/g) || []).forEach((t) => [...t].forEach((x) => { if (x in p) p[x]++; })));
+  const tot = Object.values(p).reduce((a, b) => a + b, 0); const res = []; const alloc = {};
+  let left = n; const ks = Object.keys(p);
+  ks.forEach((k, j) => { alloc[k] = j === ks.length - 1 ? left : Math.round((n * p[k]) / tot); left -= alloc[k]; });
+  ks.forEach((k) => { for (let i = 0; i < Math.max(0, alloc[k]); i++) res.push(BASICS[k]); });
+  return res.slice(0, n);
+}
+
+// ---------------------------------------------------------------- deck state
+function saveDeck() { LS.set('ff.deck', deck); document.getElementById('deckN').textContent = deck.cards.length + (deck.cmd != null ? 1 : 0); }
+const deckCmd = () => (deck.cmd != null && bySlug.has(deck.cmd) ? combo(bySlug.get(deck.cmd), deck.partner ? bySlug.get(deck.partner) : null) : null);
+const lookup = (n) => byName.get(n.toLowerCase());
+function addCard(c) {
+  const m = deckCmd();
+  if (!m) { toast('Pick a commander first'); return; }
+  if (!subset(c.ci, m.c.ci)) { toast('Outside ' + m.c.front + "'s colors"); return; }
+  if (!c.basic && deck.cards.includes(c.n)) { toast('Already in deck (singleton)'); return; }
+  deck.cards.push(c.n); saveDeck(); toast('Added ' + c.front + ' · ' + (deck.cards.length + 1) + '/100');
+}
+function setCommander(m, cards = [], themes = []) { deck = { cmd: m.slug, partner: m.partner?.slug || null, cards, themes }; saveDeck(); }
+function partnerOptions(m) {
+  const w = m.c.o.match(/Partner with ([^(\n]+?) \(/);
+  if (w) { const p = CM.find((x) => x.c.n === w[1].trim()); return p ? [p] : []; }
+  if (!/^Partner \(/m.test(m.c.o)) return [];
+  return CM.filter((x) => x !== m && /^Partner \(/m.test(x.c.o));
+}
+function combo(m, p) {
+  if (!p) return m;
+  const syn = new Map(m.synMap); p.synMap.forEach((v, k) => { if (!syn.has(k) || syn.get(k)[0] < v[0]) syn.set(k, v); });
+  return { ...m, partner: p, pi: p.i, c: { ...m.c, n: m.c.n + ' + ' + p.c.n, front: m.c.front + ' + ' + p.c.front, ci: norm([...new Set(m.c.ci + p.c.ci)].join('')), cmc: Math.max(m.c.cmc, p.c.cmc), usd: (m.c.usd || 0) + (p.c.usd || 0), mc: m.c.mc }, synMap: syn, syn: [...m.syn, ...p.syn], w: { ...(m.w || {}), key: [...(m.w?.key || []), ...(p.w?.key || [])] }, themes: [...new Set([...m.themes, ...p.themes])].slice(0, 3) };
+}
+
+// ---------------------------------------------------------------- views
+function vCommanders(q = {}) {
+  const st = LS.get('ff.cf', { n: 'all', sort: 'pop', q: '' });
+  const counts = { all: CM.length };
+  CM.forEach((m) => { const k = m.c.ci.length; counts[k] = (counts[k] || 0) + 1; });
+  const filt = CM.filter((m) => {
+    if (st.n !== 'all' && String(m.c.ci.length) !== st.n && !(st.n === '4' && m.c.ci.length >= 4)) return false;
+    if (st.combo && m.c.ci !== st.combo) return false;
+    if (st.q) { const s = (m.c.n + ' ' + m.c.t + ' ' + (m.w?.archetype || '') + ' ' + (m.w?.tagline || '') + ' ' + m.c.o).toLowerCase(); if (!st.q.toLowerCase().split(/\s+/).every((w) => s.includes(w))) return false; }
+    return true;
+  });
+  const sorters = { pop: (a, b) => b.pop - a.pop, power: (a, b) => b.power - a.power || b.pop - a.pop, name: (a, b) => a.c.n.localeCompare(b.c.n), cmc: (a, b) => a.c.cmc - b.c.cmc };
+  filt.sort(sorters[st.sort]);
+  const groups = new Map();
+  [...filt].sort((a, b) => a.c.ci.length - b.c.ci.length || comboOrder(a.c.ci) - comboOrder(b.c.ci)).forEach((m) => { if (!groups.has(m.c.ci)) groups.set(m.c.ci, []); groups.get(m.c.ci).push(m); });
+  groups.forEach((l) => l.sort(sorters[st.sort]));
+  const combos = [...new Set(CM.map((m) => m.c.ci))].sort((a, b) => a.length - b.length || comboOrder(a) - comboOrder(b));
+  const maxPop = Math.max(...CM.map((m) => m.pop));
+  const card = (m) => `<a class="cmd" href="#c-${m.slug}"><div class="art">${IMG && m.c.img ? `<img loading="lazy" alt="" src="${esc(m.c.img.replace('/normal/', '/art_crop/'))}">` : ciPips(m.c.ci, true)}</div><div><div class="row" style="gap:6px;justify-content:space-between"><span class="nm">${esc(m.c.front)}</span>${pips(m.c.mc)}</div><div class="tl">${esc(m.w?.tagline || m.c.t)}</div><div class="row tiny muted" style="margin-top:5px;gap:10px"><span>${m.w?.archetype ? esc(m.w.archetype) : ''}</span><span class="sp"></span>${m.power ? `<span title="FF-only power">⚔ ${m.power}/10</span>` : ''}<span title="EDHREC decks">${m.pop.toLocaleString()} decks</span></div><div class="meter" style="margin-top:4px"><i style="width:${(100 * Math.sqrt(m.pop / maxPop)).toFixed(1)}%"></i></div></div></a>`;
+  view.innerHTML = `
+  <div class="row" style="justify-content:space-between;align-items:end;margin-bottom:12px"><div><h1>Commanders</h1><p class="muted" style="margin:4px 0 0">${CM.length} legal commanders printed in Final Fantasy products, grouped by color identity.</p></div>
+  <a class="btn cy" href="#roll">🎲 Roll a random deck</a></div>
+  <div class="win flat stack" style="gap:10px">
+   <div class="row"><input type="search" id="cq" placeholder="Search name, archetype, rules text…" value="${esc(st.q)}" style="flex:1 1 220px">
+   <select id="csort" aria-label="Sort"><option value="pop">Most played</option><option value="power">FF-only power</option><option value="name">Name</option><option value="cmc">Mana value</option></select></div>
+   <div class="row">${[['all', 'All'], ['0', 'Colorless'], ['1', 'Mono'], ['2', 'Two-color'], ['3', 'Three-color'], ['4', 'Four & five']].map(([k, l]) => `<button class="chip ${st.n === k && !st.combo ? 'on' : ''}" data-n="${k}">${l} <span class="tiny">${k === '4' ? (counts[4] || 0) + (counts[5] || 0) : counts[k] || 0}</span></button>`).join('')}</div>
+   <div class="row combos">${combos.map((ci) => `<button class="chip ${st.combo === ci ? 'on' : ''}" data-combo="${ci}" title="${NAMES[ci]}">${ciPips(ci)} <span class="tiny">${NAMES[ci].replace(/ \(.*/, '')}</span></button>`).join('')}</div>
+  </div>
+  ${filt.length ? '' : '<p class="muted">No commanders match.</p>'}
+  ${[...groups].map(([ci, l]) => `<section class="group"><h2>${ciPips(ci, true)} ${esc(NAMES[ci] || ci)} <span class="muted small" style="font-family:inherit">${l.length}</span></h2><div class="cmdlist">${l.map(card).join('')}</div></section>`).join('')}`;
+  document.getElementById('csort').value = st.sort;
+  const re = () => { LS.set('ff.cf', st); const y = scrollY; vCommanders(); scrollTo(0, y); };
+  document.getElementById('cq').addEventListener('input', (e) => { st.q = e.target.value; clearTimeout(vCommanders.t); vCommanders.t = setTimeout(() => { re(); const i = document.getElementById('cq'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 250); });
+  document.getElementById('csort').onchange = (e) => { st.sort = e.target.value; re(); };
+  view.querySelectorAll('[data-n]').forEach((b) => (b.onclick = () => { st.n = b.dataset.n; st.combo = null; re(); }));
+  view.querySelectorAll('[data-combo]').forEach((b) => (b.onclick = () => { st.combo = st.combo === b.dataset.combo ? null : b.dataset.combo; st.n = 'all'; re(); }));
+}
+function comboOrder(ci) { return Object.keys(NAMES).indexOf(ci); }
+
+function vCommander(m) {
+  const c = m.c, w = m.w, e = m.ed;
+  const syns = m.themes;
+  const themeLinks = (e?.themes || []).slice(0, 8).map(([n, s, k]) => `<a class="chip" href="https://edhrec.com/commanders/${m.slug}/${s}" target="_blank" rel="noopener">${esc(n)} <span class="tiny muted">${k}</span></a>`).join('');
+  const keyCards = (w?.key || []).map((i) => C[i]);
+  const edhTop = m.syn.filter(([i, s]) => s >= 8 && !(w?.key || []).includes(i)).slice(0, 18).map(([i]) => C[i]);
+  const pct = (x) => `${x}%`;
+  const types = e?.types ? Object.entries(e.types).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${esc(k)} ${v}`).join(' · ') : '';
+  view.innerHTML = `
+  <p class="small"><a href="#commanders">← All commanders</a> · <a href="#commanders" data-combo-jump="${c.ci}">${esc(NAMES[c.ci])}</a></p>
+  <div style="margin-bottom:14px"><div class="row" style="gap:10px">${ciPips(c.ci, true)}<span class="muted">${esc(NAMES[c.ci])}${w?.archetype ? ' · ' + esc(w.archetype) : ''}</span></div>
+    <h1 style="margin-top:6px">${esc(c.n)}</h1>${w?.tagline ? `<p style="font-size:19px;margin:6px 0 0">${esc(w.tagline)}</p>` : ''}</div>
+  <div class="grid2">
+   <div class="stack"><div class="hero big" data-card="${c.i}" style="cursor:pointer">${IMG && c.img ? `<img alt="${esc(c.n)}" src="${esc(c.img)}">` : textCard(c)}</div>
+    <div class="row"><button class="btn cy" id="build">⚒ Build this deck</button><button class="btn" id="rollme">🎲 Random build</button></div>
+    <div class="win flat small"><b>Rules text</b><div class="oracle muted">${esc(c.o)}</div>${c.pt ? `<div><b>${esc(c.pt)}</b></div>` : ''}<div class="tiny muted" style="margin-top:6px">${esc(c.t)} · sets ${esc(c.s.toUpperCase())}${c.usd != null ? ` · ~$${c.usd.toFixed(2)}` : ''}</div></div>
+   </div>
+   <div class="stack">
+    <div class="kv">${w?.power ? `<div><b>${w.power}/10</b><span>Power, FF cards only</span></div>` : ''}<div><b>${(e?.decks || 0).toLocaleString()}</b><span>EDHREC decks</span></div>${e?.rank ? `<div><b>#${e.rank}</b><span>EDHREC rank</span></div>` : ''}${e?.salt ? `<div><b>${e.salt}</b><span>Salt score</span></div>` : ''}<div><b>${poolFor(m).filter((x) => !x.isLand).length}</b><span>FF spells in colors</span></div></div>
+    ${partnerOptions(m).length ? `<div class="win"><h3>Partner</h3><p class="small" style="margin:0 0 8px">${esc(c.front)} can share the command zone. Pick a partner to build both together:</p><div class="row">${partnerOptions(m).map((p) => `<button class="chip" data-partner="${p.slug}">${ciPips(p.c.ci)} ${esc(p.c.front)}</button>`).join('')}</div></div>` : ''}
+    ${syns.length ? `<div class="win"><h3>Core synergies</h3><div class="row">${syns.map((s) => synChip(s, c.ci)).join('')}</div><p class="tiny muted" style="margin:8px 0 0">Each link opens every Final Fantasy card for that synergy in ${esc(NAMES[c.ci])} colors, plus a Scryfall search for outside cards.</p></div>` : ''}
+    ${w ? `<div class="win"><h3>How it plays</h3><p style="margin-top:4px">${linkCards(w.overview)}</p>${w.pairs ? `<p class="notice small">${esc(w.pairs)}</p>` : ''}</div>` : `<div class="win"><p class="muted">No writeup yet. EDHREC data and the synergy-ranked pool below still drive the builder.</p></div>`}
+   </div>
+  </div>
+  ${keyCards.length ? `<section class="group"><h2>Key Final Fantasy cards</h2><div class="cards">${keyCards.map((x) => tile(x, synBadge(m, x))).join('')}</div></section>` : ''}
+  <div class="cols" style="margin-top:22px">
+   ${w?.combos?.length ? `<section class="win"><h3>Combos & engines</h3><ul class="clean">${w.combos.map((x) => `<li>${linkCards(x)}</li>`).join('')}</ul></section>` : ''}
+   ${w?.outside?.length ? `<section class="win"><h3>Outside-the-set synergies</h3><p class="tiny muted" style="margin:0 0 6px">Not printed in FF products. For reference, not in the builder.</p><ul class="clean">${w.outside.map((o) => `<li><b>${sfCard(o.card)}</b>: ${esc(o.why)}</li>`).join('')}</ul></section>` : ''}
+   ${w?.strengths?.length ? `<section class="win"><h3>Strengths</h3><ul class="clean">${w.strengths.map((x) => `<li>${linkCards(x)}</li>`).join('')}</ul></section>` : ''}
+   ${w?.weaknesses?.length ? `<section class="win"><h3>Weaknesses</h3><ul class="clean">${w.weaknesses.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
+   ${w?.tips?.length ? `<section class="win"><h3>Play tips</h3><ul class="clean">${w.tips.map((x) => `<li>${linkCards(x)}</li>`).join('')}</ul></section>` : ''}
+   ${e ? `<section class="win"><h3>The meta (EDHREC)</h3>${themeLinks ? `<p class="small muted" style="margin:0 0 6px">Popular themes, with deck counts:</p><div class="row">${themeLinks}</div>` : ''}${types ? `<p class="small" style="margin:8px 0 0"><b>Average deck:</b> ${types}</p>` : ''}${e.combos?.length ? `<p class="small" style="margin:6px 0 0"><b>Combos seen:</b> ${e.combos.map(esc).join('; ')}</p>` : ''}<p class="small" style="margin:8px 0 0"><a href="https://edhrec.com/commanders/${m.slug}" target="_blank" rel="noopener">Open on EDHREC</a></p></section>` : ''}
+   ${m.out.length ? `<section class="win"><h3>Most-played outside cards</h3><p class="tiny muted" style="margin:0 0 6px">Highest synergy on EDHREC that aren't in FF products.</p><div class="small">${m.out.slice(0, 12).map(([n, s, inc]) => `${sfCard(n)} <span class="muted tiny">+${s}% syn, ${inc}%</span>`).join('<br>')}</div></section>` : ''}
+  </div>
+  ${edhTop.length ? `<section class="group"><h2>FF cards EDHREC players run here</h2><p class="muted small" style="margin-top:-4px">Sorted by synergy: how much more often this card appears in ${esc(c.front)} decks than in other decks of the same colors.</p><div class="cards">${edhTop.map((x) => tile(x, synBadge(m, x))).join('')}</div></section>` : ''}`;
+  document.getElementById('build').onclick = () => { const themes = syns.slice(0, 3); const g = generate(m, themes); setCommander(m, g.cards, themes); location.hash = 'deck'; toast('Built a 100-card ' + c.front + ' deck'); };
+  view.querySelectorAll('[data-partner]').forEach((b) => (b.onclick = () => { const pm = combo(m, bySlug.get(b.dataset.partner)); const g = generate(pm, pm.themes); setCommander(pm, g.cards, pm.themes); location.hash = 'deck'; toast('Built ' + pm.c.front); }));
+  document.getElementById('rollme').onclick = () => { location.hash = 'roll-' + m.slug; };
+  view.querySelector('[data-combo-jump]').onclick = () => { const st = LS.get('ff.cf', { n: 'all', sort: 'pop', q: '' }); st.combo = c.ci; st.n = 'all'; LS.set('ff.cf', st); };
+}
+function synBadge(m, c) { const e = m.synMap.get(c.i); return e && e[0] > 0 ? `<span class="badge">+${e[0]}%</span>` : ''; }
+
+function vSynergies() {
+  const pc = (s) => C.filter((c) => c.leg && !c.basic && c.tg.includes(s.i)).length;
+  const users = (s) => CM.filter((m) => m.themes.includes(s.id)).length;
+  const block = (kind, title, sub) => `<section class="group"><h2>${title}</h2><p class="muted small" style="margin-top:-4px">${sub}</p><div class="cmdlist">${[...synById.values()].filter((s) => (kind === 'tribe' ? s.tribe : s.kind === kind && !s.tribe)).map((s) => `<a class="cmd" style="grid-template-columns:minmax(0,1fr)" href="#s-${s.id}"><div><div class="row" style="justify-content:space-between"><span class="nm">${esc(s.name)}</span><span class="tiny muted">${pc(s)} cards</span></div><div class="tl" style="-webkit-line-clamp:3">${esc(s.blurb)}</div><div class="tiny muted" style="margin-top:4px">${users(s)} commanders build around it</div></div></a>`).join('')}</div></section>`;
+  view.innerHTML = `<h1>Synergies</h1><p class="muted">Every synergy in the Final Fantasy pool. Cards are tagged from their rules text, so a card can carry several tags. Open one to filter by color, see which commanders want it, and jump to outside cards on Scryfall.</p>
+  ${block('theme', 'Archetypes & mechanics', 'Things you can build a deck around.')}
+  ${block('tribe', 'Creature types', 'FF party members by type.')}
+  ${block('role', 'Deck roles', 'Jobs every Commander deck must fill. The builder aims for about 10 ramp, 10 draw, 8 to 10 removal and 2 to 4 wipes.')}`;
+}
+
+function vSynergy(id, ciArg) {
+  const s = synById.get(id); if (!s) return vSynergies();
+  const st = { ci: ciArg != null ? (ciArg === 'c' ? '' : norm(ciArg.toUpperCase())) : null, sort: 'rk', type: 'all' };
+  const draw = () => {
+    let l = C.filter((c) => c.leg && !c.basic && c.tg.includes(s.i) && (st.ci == null || subset(c.ci, st.ci)) && (st.type === 'all' || c.type === st.type));
+    l.sort(st.sort === 'cmc' ? (a, b) => a.cmc - b.cmc || a.rk - b.rk : (a, b) => a.rk - b.rk);
+    const cmdrs = CM.filter((m) => m.themes.includes(s.id) && (st.ci == null || subset(m.c.ci, st.ci) || subset(st.ci, m.c.ci))).sort((a, b) => b.pop - a.pop);
+    const ciQ = st.ci != null ? ` id<=${st.ci || 'c'}` : '';
+    view.innerHTML = `<p class="small"><a href="#synergies">← All synergies</a></p>
+    <div class="grid2 wide"><div><h1>${esc(s.name)}</h1><p style="margin:8px 0 0">${esc(s.blurb)}</p></div>
+     <div class="win flat small stack" style="gap:6px"><b>Beyond Final Fantasy</b>${s.sf ? sfLink(`(${s.sf})${ciQ} -e:fin -e:fic -e:fca f:commander`, `Search outside cards on Scryfall${st.ci != null ? ' in ' + esc(NAMES[st.ci]) : ''} →`) : ''}${s.edh ? `<a href="https://edhrec.com/themes/${s.edh}" target="_blank" rel="noopener">EDHREC "${esc(s.edh)}" theme →</a>` : ''}</div></div>
+    <div class="win flat row" style="margin-top:14px">
+      <span class="small muted">Colors:</span><button class="chip ${st.ci == null ? 'on' : ''}" data-ci="any">Any</button>${['W', 'U', 'B', 'R', 'G'].map((x) => `<button class="chip ${st.ci != null && st.ci.includes(x) ? 'on' : ''}" data-ci="${x}">${ciPips(x)}</button>`).join('')}
+      <select id="stype" aria-label="Type">${['all', 'Creature', 'Instant', 'Sorcery', 'Artifact', 'Enchantment', 'Land', 'Planeswalker'].map((t) => `<option ${st.type === t ? 'selected' : ''} value="${t}">${t === 'all' ? 'All types' : t}</option>`).join('')}</select>
+      <select id="ssort" aria-label="Sort"><option value="rk">Most played overall</option><option value="cmc" ${st.sort === 'cmc' ? 'selected' : ''}>Mana value</option></select>
+    </div>
+    ${cmdrs.length ? `<section class="group"><h3>Commanders built around it${st.ci != null ? ' (matching colors)' : ''}</h3><div class="row">${cmdrs.slice(0, 30).map((m) => `<a class="chip" href="#c-${m.slug}">${ciPips(m.c.ci)} ${esc(m.c.front)}</a>`).join('')}</div></section>` : ''}
+    <section class="group"><h3>${l.length} Final Fantasy cards</h3><div class="cards">${l.slice(0, 300).map((c) => tile(c)).join('')}</div></section>`;
+    view.querySelectorAll('[data-ci]').forEach((b) => (b.onclick = () => { const x = b.dataset.ci; if (x === 'any') st.ci = null; else { const cur = st.ci || ''; st.ci = norm(cur.includes(x) ? cur.replace(x, '') : cur + x); } draw(); }));
+    document.getElementById('stype').onchange = (e) => { st.type = e.target.value; draw(); };
+    document.getElementById('ssort').onchange = (e) => { st.sort = e.target.value; draw(); };
+  };
+  draw();
+}
+
+function vCards() {
+  const st = LS.get('ff.kf', { q: '', ci: null, type: 'all', syn: 'all', sort: 'rk', newOnly: false, own: false });
+  let shown = 60;
+  const draw = () => {
+    const words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const sy = st.syn !== 'all' ? synById.get(st.syn).i : null;
+    let l = C.filter((c) => c.leg && (st.ci == null || subset(c.ci, st.ci)) && (st.type === 'all' || c.type === st.type) && (sy == null || c.tg.includes(sy)) && (!st.newOnly || c.ff) && (!st.own || owned[c.n]) && (!words.length || words.every((w) => (c.n + ' ' + c.t + ' ' + c.o).toLowerCase().includes(w))));
+    const so = { rk: (a, b) => a.rk - b.rk, cmc: (a, b) => a.cmc - b.cmc || a.n.localeCompare(b.n), name: (a, b) => a.n.localeCompare(b.n), usd: (a, b) => (b.usd || 0) - (a.usd || 0) };
+    l.sort(so[st.sort]);
+    view.innerHTML = `<h1>Card pool</h1><p class="muted">${C.length} cards from Final Fantasy, Final Fantasy Commander and Through the Ages. Tap a card for details, synergies and the commanders that play it.</p>
+    <div class="win flat stack" style="gap:10px"><div class="row"><input type="search" id="kq" placeholder="Search name, type or rules text (e.g. treasure, equip, wizard)" value="${esc(st.q)}" style="flex:1 1 240px"></div>
+    <div class="row"><span class="small muted">Within colors:</span><button class="chip ${st.ci == null ? 'on' : ''}" data-ci="any">Any</button>${['W', 'U', 'B', 'R', 'G'].map((x) => `<button class="chip ${st.ci != null && st.ci.includes(x) ? 'on' : ''}" data-ci="${x}">${ciPips(x)}</button>`).join('')}<button class="chip ${st.ci === '' ? 'on' : ''}" data-ci="c">Colorless</button></div>
+    <div class="row"><select id="ktype">${['all', 'Creature', 'Instant', 'Sorcery', 'Artifact', 'Enchantment', 'Land', 'Planeswalker'].map((t) => `<option ${st.type === t ? 'selected' : ''} value="${t}">${t === 'all' ? 'All types' : t}</option>`).join('')}</select>
+    <select id="ksyn"><option value="all">Any synergy</option>${SY.map((s) => `<option ${st.syn === s.id ? 'selected' : ''} value="${s.id}">${esc(s.name)}</option>`).join('')}</select>
+    <select id="ksort"><option value="rk">Most played</option><option value="cmc">Mana value</option><option value="name">Name</option><option value="usd">Price</option></select>
+    <label class="chip"><input type="checkbox" id="knew" ${st.newOnly ? 'checked' : ''}> New FF cards only</label><label class="chip"><input type="checkbox" id="kown" ${st.own ? 'checked' : ''}> Owned</label></div></div>
+    <p class="small muted">${l.length} cards</p><div class="cards">${l.slice(0, shown).map((c) => tile(c)).join('')}</div>${l.length > shown ? '<p style="text-align:center"><button class="btn" id="more">Show more</button></p>' : ''}`;
+    document.getElementById('ksort').value = st.sort;
+    const re = () => { LS.set('ff.kf', st); shown = 60; draw(); };
+    document.getElementById('kq').addEventListener('input', (e) => { st.q = e.target.value; clearTimeout(draw.t); draw.t = setTimeout(() => { re(); const i = document.getElementById('kq'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 250); });
+    view.querySelectorAll('[data-ci]').forEach((b) => (b.onclick = () => { const x = b.dataset.ci; if (x === 'any') st.ci = null; else if (x === 'c') st.ci = ''; else { const cur = st.ci || ''; st.ci = norm(cur.includes(x) ? cur.replace(x, '') : cur + x); } re(); }));
+    document.getElementById('ktype').onchange = (e) => { st.type = e.target.value; re(); };
+    document.getElementById('ksyn').onchange = (e) => { st.syn = e.target.value; re(); };
+    document.getElementById('ksort').onchange = (e) => { st.sort = e.target.value; re(); };
+    document.getElementById('knew').onchange = (e) => { st.newOnly = e.target.checked; re(); };
+    document.getElementById('kown').onchange = (e) => { st.own = e.target.checked; re(); };
+    const mb = document.getElementById('more'); if (mb) mb.onclick = () => { const y = scrollY; shown += 90; draw(); scrollTo(0, y); };
+  };
+  draw();
+}
+
+// ---------------------------------------------------------------- deck view
+function deckStats(m, list) {
+  const cs = list.map(lookup).filter(Boolean);
+  const nonland = cs.filter((c) => !c.isLand);
+  const curve = Array(8).fill(0); nonland.forEach((c) => curve[Math.min(7, Math.floor(c.cmc))]++);
+  const role = (id) => nonland.filter((c) => has(c, id)).length;
+  const lands = list.length - nonland.length - list.filter((n) => !lookup(n)).length + list.filter((n) => n === 'Wastes').length;
+  const avg = nonland.length ? nonland.reduce((a, c) => a + c.cmc, 0) / nonland.length : 0;
+  const usd = cs.reduce((a, c) => a + (c.usd || 0), 0) + (m.c.usd || 0);
+  const pipsN = {}; nonland.concat([m.c]).forEach((c) => (c.mc.match(/\{[^}]+\}/g) || []).forEach((t) => [...t].forEach((x) => { if (ORDER.includes(x)) pipsN[x] = (pipsN[x] || 0) + 1; })));
+  const gc = cs.filter((c) => c.gc).length;
+  const types = {}; cs.forEach((c) => (types[c.type] = (types[c.type] || 0) + 1));
+  return { curve, role, total: list.length + (m.partner ? 2 : 1), lands: cs.filter((c) => c.isLand).length + list.filter((n) => n === 'Wastes').length, avg, usd, pipsN, gc, types, nonland: nonland.length };
+}
+function vDeck() {
+  const m = deckCmd();
+  if (!m) {
+    view.innerHTML = `<h1>Deck builder</h1><div class="win" style="margin-top:12px"><p>No deck in progress. Choose a commander and press <b>Build this deck</b>, or let the dice decide.</p><div class="row"><a class="btn cy" href="#commanders">Choose a commander</a><a class="btn" href="#roll">🎲 Roll a random deck</a></div></div>${savedList()}`;
+    bindSaved(); return;
+  }
+  const s = deckStats(m, deck.cards);
+  const order = ['Creature', 'Planeswalker', 'Battle', 'Instant', 'Sorcery', 'Artifact', 'Enchantment', 'Land', 'Other'];
+  const grouped = {}; const counts = {};
+  deck.cards.forEach((n, k) => { const c = lookup(n); const t = c ? c.type : 'Land'; (grouped[t] = grouped[t] || []).push([n, k, c]); });
+  const maxC = Math.max(1, ...s.curve);
+  const targets = [['ramp', 'Ramp', 10], ['draw', 'Card draw', 10], ['removal', 'Removal', 8], ['wipe', 'Board wipes', 2], ['protection', 'Protection', 2], ['counterspell', 'Counterspells', 0]];
+  const themeBars = (deck.themes || []).map((id) => [id, synById.get(id)?.name, 0]);
+  const gauge = ([id, label, t]) => { const v = s.role(id); const ok = !t || v >= t; return `<div class="gauge"><a href="#s-${id}-${(m.c.ci || 'c').toLowerCase()}">${esc(label)}</a><div class="meter ${ok ? 'ok' : 'lo'}"><i style="width:${Math.min(100, (100 * v) / Math.max(t || 1, v, 12))}%"></i></div><span>${v}${t ? '/' + t : ''}</span></div>`; };
+  const sugg = poolFor(m).filter((c) => !deck.cards.includes(c.n)).map((c) => ({ c, s: scorer(m, deck.themes || [])(c) })).sort((a, b) => b.s - a.s).slice(0, 40);
+  const warn = [];
+  if (s.total !== 100) warn.push(`Deck has ${s.total} cards (needs exactly 100 including the commander).`);
+  if (s.lands < 34) warn.push(`Only ${s.lands} lands. Most decks want 35 to 38.`);
+  const notOwned = deck.cards.filter((n) => lookup(n) && !lookup(n).basic && !owned[n]);
+  view.innerHTML = `
+  <div class="row" style="justify-content:space-between;align-items:end"><div><p class="small muted" style="margin:0">Deck · ${esc(NAMES[m.c.ci])}</p><h1><a href="#c-${m.slug}" style="color:inherit;text-decoration:none">${esc(m.c.n)}</a></h1></div>
+  <div class="row"><button class="btn cy" id="regen">⟳ Rebuild</button><button class="btn" id="save">Save</button><button class="btn" id="export">Export</button><button class="btn ghost" id="clear">Clear</button></div></div>
+  ${(deck.themes || []).length ? `<div class="row" style="margin:8px 0"><span class="small muted">Built around:</span>${deck.themes.map((t) => synChip(t, m.c.ci)).join('')}<button class="chip" id="themes">Change themes</button></div>` : `<div class="row" style="margin:8px 0"><button class="chip" id="themes">Choose themes</button></div>`}
+  ${warn.length ? `<div class="notice small" style="margin-bottom:10px">${warn.map(esc).join('<br>')}</div>` : ''}
+  <div class="grid2 wide">
+   <div class="win" style="padding:10px 8px">
+    <div class="row" style="padding:0 8px 6px"><b>${s.total}/100</b><span class="muted small">${s.lands} lands · avg MV ${s.avg.toFixed(2)} · ~$${s.usd.toFixed(0)}${s.gc ? ` · ${s.gc} game changer${s.gc > 1 ? 's' : ''}` : ''}${Object.keys(owned).length ? ` · ${notOwned.length} not owned` : ''}</span></div>
+    <div class="li" data-card="${m.i}" style="background:#1a2f8a"><span><b>${esc(C[m.i].n)}</b> <span class="tiny muted">commander</span></span>${pips(C[m.i].mc)}<span></span></div>${m.partner ? `<div class="li" data-card="${m.partner.i}" style="background:#1a2f8a"><span><b>${esc(m.partner.c.n)}</b> <span class="tiny muted">partner</span></span>${pips(m.partner.c.mc)}<span></span></div>` : ''}
+    ${order.filter((t) => grouped[t]).map((t) => `<h3 style="margin:12px 8px 4px">${t === 'Other' ? 'Other' : t === 'Sorcery' ? 'Sorceries' : t + 's'} <span class="muted small">${grouped[t].length}</span></h3><div class="list">${groupRows(grouped[t])}</div>`).join('')}
+   </div>
+   <div class="stack" style="align-content:start">
+    <div class="win"><h3>Mana curve</h3><div class="curve">${s.curve.map((v, i) => `<div><span>${v || ''}</span><i style="height:${(100 * v) / maxC}%"></i><span class="muted">${i === 7 ? '7+' : i}</span></div>`).join('')}</div></div>
+    <div class="win"><h3>Roles</h3>${targets.map(gauge).join('')}${themeBars.length ? '<h3 style="margin-top:10px">Themes</h3>' + themeBars.map(gauge).join('') : ''}</div>
+    <div class="win"><h3>Color sources</h3><div class="row small">${Object.entries(s.pipsN).map(([k, v]) => `<span>${ciPips(k)} ${v} pips</span>`).join('') || '<span class="muted">Colorless</span>'}</div>
+     <p class="tiny muted" style="margin:6px 0 0">Types: ${Object.entries(s.types).map(([k, v]) => `${k} ${v}`).join(' · ')}</p></div>
+    <div class="win"><h3>Add cards</h3><input type="search" id="addq" placeholder="Search the pool in these colors" style="width:100%"><div class="list" id="addl" style="margin-top:8px;max-height:460px;overflow:auto"></div></div>
+   </div>
+  </div>${savedList()}`;
+  const addl = document.getElementById('addl');
+  const drawAdd = (q) => {
+    const w = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const l = w.length ? poolFor(m).filter((c) => !deck.cards.includes(c.n) && w.every((x) => (c.n + ' ' + c.t + ' ' + c.o).toLowerCase().includes(x))).slice(0, 40).map((c) => ({ c })) : sugg;
+    addl.innerHTML = (w.length ? '' : '<p class="tiny muted" style="margin:0 8px 4px">Best suggestions for this commander:</p>') + l.map(({ c }) => `<div class="li" data-card="${c.i}"><span>${esc(c.n)}${owned[c.n] ? ' <span class="tiny" style="color:var(--good)">owned</span>' : ''}</span>${pips(c.mc)}<button class="add" data-add="${c.i}" aria-label="Add">+</button></div>`).join('');
+  };
+  drawAdd('');
+  document.getElementById('addq').oninput = (e) => drawAdd(e.target.value);
+  view.addEventListener('click', deckClicks);
+  document.getElementById('regen').onclick = () => { const g = generate(m, deck.themes || [], { jitter: 0 }); deck.cards = g.cards; saveDeck(); vDeck(); toast('Rebuilt from the FF pool'); };
+  document.getElementById('clear').onclick = (e) => { if (e.target.dataset.sure) { deck = { cmd: null, cards: [], themes: [] }; saveDeck(); vDeck(); } else { e.target.dataset.sure = 1; e.target.textContent = 'Tap again to clear'; } };
+  document.getElementById('save').onclick = () => { const name = m.c.front + ' · ' + new Date().toLocaleDateString(); saved.unshift({ name, ...deck }); saved = saved.slice(0, 30); LS.set('ff.saved', saved); toast('Saved on this device'); vDeck(); };
+  document.getElementById('export').onclick = () => exportModal(m);
+  document.getElementById('themes').onclick = () => themeModal(m);
+  bindSaved();
+}
+function groupRows(rows) {
+  const seen = new Map();
+  rows.forEach(([n, k, c]) => { if (seen.has(n)) seen.get(n).q++; else seen.set(n, { n, k, c, q: 1 }); });
+  return [...seen.values()].sort((a, b) => (a.c?.cmc || 0) - (b.c?.cmc || 0) || a.n.localeCompare(b.n)).map(({ n, k, c, q }) => `<div class="li" ${c ? `data-card="${c.i}"` : ''}><span>${q > 1 ? q + '× ' : ''}${esc(n)}${c && Object.keys(owned).length && !c.basic && !owned[n] ? ' <span class="tiny" style="color:var(--warn)">need</span>' : ''}</span>${c ? pips(c.mc) : '<span></span>'}<button class="x" data-rm="${esc(n)}" aria-label="Remove">×</button></div>`).join('');
+}
+function deckClicks(e) {
+  const rm = e.target.closest('[data-rm]'); const ad = e.target.closest('[data-add]');
+  if (rm) { e.stopPropagation(); const k = deck.cards.indexOf(rm.dataset.rm); if (k >= 0) deck.cards.splice(k, 1); saveDeck(); const y = scrollY; view.removeEventListener('click', deckClicks); vDeck(); scrollTo(0, y); }
+  else if (ad) { e.stopPropagation(); addCard(C[+ad.dataset.add]); const y = scrollY; view.removeEventListener('click', deckClicks); vDeck(); scrollTo(0, y); }
+}
+function savedList() {
+  if (!saved.length) return '';
+  return `<section class="group"><h2>Saved decks</h2><p class="tiny muted" style="margin-top:-6px">Stored in this browser only. Use Export to keep a copy.</p><div class="list">${saved.map((d, k) => { const m = bySlug.get(d.cmd); return `<div class="li" style="grid-template-columns:minmax(0,1fr) auto auto"><span>${m ? ciPips(m.c.ci) : ''} ${esc(d.name)} <span class="tiny muted">${d.cards.length + 1} cards</span></span><button class="btn sm" data-load="${k}">Open</button><button class="x" data-del="${k}" aria-label="Delete">×</button></div>`; }).join('')}</div></section>`;
+}
+function bindSaved() {
+  view.querySelectorAll('[data-load]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); const d = saved[+b.dataset.load]; deck = { cmd: d.cmd, partner: d.partner || null, cards: [...d.cards], themes: d.themes || [] }; saveDeck(); location.hash = 'deck'; vDeck(); }));
+  view.querySelectorAll('[data-del]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); saved.splice(+b.dataset.del, 1); LS.set('ff.saved', saved); vDeck(); }));
+}
+function deckText(m) {
+  const cnt = new Map(); deck.cards.forEach((n) => cnt.set(n, (cnt.get(n) || 0) + 1));
+  return `1 ${(m.partner ? bySlug.get(deck.cmd).c.n : m.c.n)} *CMDR*\n` + (m.partner ? `1 ${m.partner.c.n} *CMDR*\n` : '') + [...cnt].map(([n, q]) => `${q} ${n}`).join('\n');
+}
+function exportModal(m) {
+  const txt = deckText(m);
+  openModal(`<h2>Export deck</h2><p class="small muted">Plain list, one card per line. Pastes into Moxfield, Archidekt, ManaBox, TCGplayer and the price finder.</p><textarea id="ex" readonly>${esc(txt)}</textarea><div class="row" style="margin-top:8px"><button class="btn cy" id="copy">Copy to clipboard</button><span class="small muted">Or select all and copy.</span></div>
+  <h3 style="margin-top:16px">Import a list</h3><p class="small muted">Paste a list here to replace this deck's cards. Lines like "1 Sol Ring". Cards outside FF products are kept and marked.</p><textarea id="im" placeholder="1 Sol Ring&#10;1 Arcane Signet"></textarea><button class="btn" id="doim" style="margin-top:8px">Import</button>`);
+  document.getElementById('copy').onclick = async () => { try { await navigator.clipboard.writeText(txt); toast('Copied'); } catch { const t = document.getElementById('ex'); t.select(); toast('Selected: press copy'); } };
+  document.getElementById('doim').onclick = () => {
+    const out = [];
+    document.getElementById('im').value.split('\n').forEach((line) => { const mm = line.trim().match(/^(\d+)x?\s+(.+?)(\s+\*CMDR\*|\s+\([A-Z0-9]+\).*)?$/i); if (!mm) return; const n = mm[2].trim(); const c = lookup(n); if (mm[3] && /CMDR/.test(mm[3])) return; for (let i = 0; i < +mm[1]; i++) out.push(c ? c.n : n); });
+    if (out.length) { deck.cards = out.filter((n) => n.toLowerCase() !== m.c.n.toLowerCase()); saveDeck(); closeModal(); vDeck(); toast('Imported ' + out.length + ' cards'); }
+  };
+}
+function themeModal(m) {
+  const opts = SY.filter((s) => s.kind === 'theme');
+  const cur = new Set(deck.themes || []);
+  const rec = new Set(m.themes);
+  const pool = poolFor(m);
+  openModal(`<h2>Themes for ${esc(m.c.front)}</h2><p class="small muted">Pick up to 3. The first counts most. Recommended themes are marked ★.</p><div class="row">${opts.map((s) => { const n = pool.filter((c) => c.tg.includes(s.i)).length; return `<button class="chip ${cur.has(s.id) ? 'on' : ''}" data-th="${s.id}">${rec.has(s.id) ? '★ ' : ''}${esc(s.name)} <span class="tiny">${n}</span></button>`; }).join('')}</div><div class="row" style="margin-top:12px"><button class="btn cy" id="thgo">Rebuild with these</button><button class="btn ghost" id="thkeep">Just save themes</button></div>`);
+  const order = [...(deck.themes || [])];
+  document.querySelectorAll('[data-th]').forEach((b) => (b.onclick = () => { const id = b.dataset.th; const k = order.indexOf(id); if (k >= 0) order.splice(k, 1); else if (order.length < 3) order.push(id); document.querySelectorAll('[data-th]').forEach((x) => x.classList.toggle('on', order.includes(x.dataset.th))); }));
+  document.getElementById('thgo').onclick = () => { deck.themes = order; deck.cards = generate(m, order).cards; saveDeck(); closeModal(); vDeck(); };
+  document.getElementById('thkeep').onclick = () => { deck.themes = order; saveDeck(); closeModal(); vDeck(); };
+}
+
+// ---------------------------------------------------------------- roll
+let lastRoll = null;
+function roll(fixed) {
+  const pool = fixed ? [fixed] : CM.filter((m) => m.c.n !== 'Ragnarok, Divine Deliverance' && poolFor(m).length > 60);
+  const m = pool[Math.floor(Math.random() * pool.length)];
+  const mine = [...m.themes].filter((id) => synById.get(id)?.kind === 'theme');
+  const shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
+  const fromCmd = shuffle(mine).slice(0, 2);
+  const p = poolFor(m);
+  const colorThemes = SY.filter((s) => s.kind === 'theme' && !fromCmd.includes(s.id) && p.filter((c) => c.tg.includes(s.i)).length >= 18);
+  const extra = colorThemes.length ? [colorThemes[Math.floor(Math.random() * colorThemes.length)].id] : [];
+  const themes = fromCmd.concat(extra);
+  const g = generate(m, themes, { jitter: 26, ownedOnly: document.getElementById('rown')?.checked });
+  lastRoll = { m, themes, cards: g.cards, short: g.short };
+  return lastRoll;
+}
+function vRoll(fixedSlug) {
+  const fixed = fixedSlug ? bySlug.get(fixedSlug) : null;
+  view.innerHTML = `<h1>Roll a deck</h1><p class="muted">The dice pick a commander${fixed ? ' (locked to ' + esc(fixed.c.front) + ')' : ''}, two of its core synergies and one wildcard synergy its colors support, then build a full 100 from the FF pool with some randomness. Same rules as the builder: about 36 lands, 10 ramp, 10 draw, 8+ removal.</p>
+  <div class="win" style="text-align:center"><div class="dice" id="die">🎲</div><div class="row" style="justify-content:center;margin-top:10px"><button class="btn cy" id="go">Roll</button>${fixed ? `<a class="btn ghost" href="#roll">Unlock commander</a>` : ''}${Object.keys(owned).length ? '<label class="chip"><input type="checkbox" id="rown"> Only cards I own</label>' : ''}</div></div><div id="rres"></div>`;
+  const show = (r) => {
+    const s = deckStats(r.m, r.cards);
+    const pick = r.cards.map(lookup).filter((c) => c && !c.isLand).sort((a, b) => (scorer(r.m, r.themes)(b)) - (scorer(r.m, r.themes)(a))).slice(0, 12);
+    document.getElementById('rres').innerHTML = `<div class="grid2" style="margin-top:16px"><div class="hero big">${IMG && r.m.c.img ? `<img alt="${esc(r.m.c.n)}" src="${esc(r.m.c.img)}">` : textCard(r.m.c)}</div>
+    <div class="stack"><div><div class="row">${ciPips(r.m.c.ci, true)}<span class="muted">${esc(NAMES[r.m.c.ci])}</span></div><h2 style="font-size:30px;margin-top:6px"><a href="#c-${r.m.slug}" style="color:inherit">${esc(r.m.c.n)}</a></h2>${r.m.w?.tagline ? `<p style="margin:0">${esc(r.m.w.tagline)}</p>` : ''}</div>
+    <div class="win"><h3>The dice chose</h3><div class="row">${r.themes.map((t, k) => synChip(t, r.m.c.ci) + (k === 1 && r.themes.length > 2 ? '<span class="muted small">+ wildcard</span>' : '')).join('')}</div></div>
+    <div class="kv"><div><b>${s.lands}</b><span>Lands</span></div><div><b>${s.avg.toFixed(2)}</b><span>Avg mana value</span></div><div><b>${s.role('ramp')}</b><span>Ramp</span></div><div><b>${s.role('draw')}</b><span>Draw</span></div><div><b>${s.role('removal')}</b><span>Removal</span></div><div><b>~$${s.usd.toFixed(0)}</b><span>Est. price</span></div></div>
+    ${r.short ? `<p class="notice small">Your collection was ${r.short} spells short, so extra basics fill the gap.</p>` : ''}
+    <div class="row"><button class="btn cy" id="keep">Open in deck builder</button><button class="btn" id="again">Roll again</button></div></div></div>
+    <section class="group"><h3>Headliners</h3><div class="cards">${pick.map((c) => tile(c)).join('')}</div></section>`;
+    document.getElementById('keep').onclick = () => { setCommander(r.m, r.cards, r.themes); location.hash = 'deck'; };
+    document.getElementById('again').onclick = go;
+  };
+  const go = () => { const d = document.getElementById('die'); d.classList.remove('rolling'); void d.offsetWidth; d.classList.add('rolling'); const r = roll(fixed); setTimeout(() => show(r), 350); };
+  document.getElementById('go').onclick = go;
+  go();
+}
+
+// ---------------------------------------------------------------- collection
+function vCollection() {
+  const n = Object.keys(owned).length, q = Object.values(owned).reduce((a, b) => a + b, 0);
+  const pc = C.filter((c) => c.leg && !c.basic);
+  const ready = CM.map((m) => { const p = poolFor(m).filter((c) => !c.isLand); const o = p.filter((c) => owned[c.n]).length; return { m, o, p: p.length, key: (m.w?.key || []).filter((i) => owned[C[i].n]).length, kt: (m.w?.key || []).length }; }).filter((x) => x.o).sort((a, b) => b.key / Math.max(1, b.kt) - a.key / Math.max(1, a.kt) || b.o - a.o).slice(0, 24);
+  view.innerHTML = `<h1>My collection</h1><p class="muted">Mark the Final Fantasy cards you own. The deck builder then flags what you still need, and the dice can build from only your cards. Stored in this browser.</p>
+  <div class="kv" style="margin:12px 0"><div><b>${n}</b><span>Unique cards owned</span></div><div><b>${q}</b><span>Total copies</span></div><div><b>${Math.round((100 * pc.filter((c) => owned[c.n]).length) / pc.length)}%</b><span>Of the FF pool</span></div></div>
+  <div class="grid2 wide"><div class="win"><h3>Add cards by list</h3><p class="small muted" style="margin-top:0">Paste lines like "2 Sol Ring" or just names. Exports from ManaBox, Moxfield and TCGplayer work.</p><textarea id="cin" placeholder="1 Vivi Ornitier&#10;2 Sol Ring&#10;Buster Sword"></textarea><div class="row" style="margin-top:8px"><button class="btn cy" id="cadd">Add to collection</button><button class="btn" id="cexp">Export collection</button><button class="btn ghost" id="cclr">Clear all</button></div><p class="small muted" id="cmsg"></p>
+  <p class="small">Or tap any card anywhere in the app and use <b>I own this</b>.</p></div>
+  <div class="win"><h3>Commanders you're closest to</h3>${ready.length ? `<div class="list">${ready.map((x) => `<a class="li" href="#c-${x.m.slug}" style="text-decoration:none;color:inherit"><span>${ciPips(x.m.c.ci)} ${esc(x.m.c.front)}</span><span class="tiny muted">${x.key}/${x.kt} key</span><span class="tiny muted">${x.o} owned</span></a>`).join('')}</div>` : '<p class="small muted">Add some cards to see which commanders you can build.</p>'}</div></div>
+  ${n ? `<section class="group"><h2>Owned cards</h2><div class="cards">${C.filter((c) => owned[c.n]).map((c) => tile(c)).join('')}</div></section>` : ''}`;
+  document.getElementById('cadd').onclick = () => {
+    let ok = 0; const miss = [];
+    document.getElementById('cin').value.split('\n').forEach((line) => { const t = line.trim(); if (!t) return; const mm = t.match(/^(\d+)x?\s+(.+)$/i); const qty = mm ? +mm[1] : 1; const nm = (mm ? mm[2] : t).replace(/\s+\([A-Z0-9]+\).*$/, '').replace(/\s+\*.*$/, '').trim(); const c = lookup(nm); if (c) { owned[c.n] = (owned[c.n] || 0) + qty; ok++; } else miss.push(nm); });
+    LS.set('ff.owned', owned); vCollection(); document.getElementById('cmsg').textContent = `Added ${ok} lines.` + (miss.length ? ` Not in FF products (${miss.length}): ${miss.slice(0, 8).join(', ')}${miss.length > 8 ? '…' : ''}` : '');
+  };
+  document.getElementById('cexp').onclick = () => openModal(`<h2>Collection</h2><textarea readonly>${esc(Object.entries(owned).map(([k, v]) => `${v} ${k}`).join('\n'))}</textarea>`);
+  document.getElementById('cclr').onclick = (e) => { if (e.target.dataset.sure) { owned = {}; LS.set('ff.owned', owned); vCollection(); } else { e.target.dataset.sure = 1; e.target.textContent = 'Tap again to clear'; } };
+}
+
+// ---------------------------------------------------------------- guide
+function vGuide() {
+  const M = D.meta || {};
+  const bt = M.buildTemplate || {};
+  const top = [...CM].sort((a, b) => b.pop - a.pop).slice(0, 12);
+  const strong = [...CM].filter((m) => m.power).sort((a, b) => b.power - a.power || b.pop - a.pop).slice(0, 12);
+  const byCombo = {}; CM.forEach((m) => (byCombo[m.c.ci] = (byCombo[m.c.ci] || 0) + 1));
+  view.innerHTML = `<h1>Field guide</h1><p class="muted">How the Final Fantasy sets play in Commander, and how this app builds decks. Card data from Scryfall, play data from EDHREC (snapshot ${esc(D.built)}).</p>
+  <div class="cols" style="margin-top:14px">
+   <section class="win"><h3>Building a deck: the template</h3><p class="small" style="margin-top:0">100 cards, singleton, everything within your commander's color identity. The builder follows the common community template:</p>
+    <div class="kv"><div><b>${bt.lands || 36}–38</b><span>Lands</span></div><div><b>${bt.ramp || 10}</b><span>Ramp</span></div><div><b>${bt.draw || 10}</b><span>Card draw</span></div><div><b>${bt.removal || 10}</b><span>Removal</span></div><div><b>${bt.wipes || 3}</b><span>Board wipes</span></div></div>
+    <ul class="clean small" style="margin-top:8px">${(bt.notes || []).map((x) => `<li>${esc(x)}</li>`).join('')}<li>The builder takes about 35% of its spells straight from the commander's themes, fills the role minimums, then adds the best remaining cards. It caps 6+ drops at 8 and 7+ drops at 3 unless Big Mana is a theme.</li><li>Card scores combine EDHREC synergy with that commander, the researched key-card list, the chosen synergies, and the card's overall popularity.</li></ul></section>
+   <section class="win"><h3>Set mechanics</h3>${(M.mechanics || []).map((x) => `<p class="small" style="margin:0 0 8px"><b>${esc(x.name)}.</b> ${esc(x.summary)}</p>`).join('') || '<p class="small muted">Mechanics notes not loaded.</p>'}</section>
+   ${M.precons?.length ? `<section class="win"><h3>The four Commander precons</h3>${M.precons.map((p) => { const m = CM.find((x) => x.c.n.startsWith(p.commander.split(',')[0]) && x.c.n.includes((p.commander.split(', ')[1] || '').split(' ')[0])); return `<p class="small" style="margin:0 0 8px"><b>${esc(p.name)}</b> · ${m ? `<a href="#c-${m.slug}">${esc(p.commander)}</a>` : esc(p.commander)} · ${esc(p.colors)}<br>${esc(p.theme)}</p>`; }).join('')}</section>` : ''}
+   ${M.metaNotes?.length ? `<section class="win"><h3>Meta notes</h3><ul class="clean small">${M.metaNotes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
+   <section class="win"><h3>Most played FF commanders</h3><div class="list">${top.map((m) => `<a class="li" href="#c-${m.slug}" style="text-decoration:none;color:inherit;grid-template-columns:minmax(0,1fr) auto"><span>${ciPips(m.c.ci)} ${esc(m.c.front)}</span><span class="tiny muted">${m.pop.toLocaleString()}</span></a>`).join('')}</div></section>
+   ${strong.length ? `<section class="win"><h3>Strongest with FF cards only</h3><div class="list">${strong.map((m) => `<a class="li" href="#c-${m.slug}" style="text-decoration:none;color:inherit;grid-template-columns:minmax(0,1fr) auto"><span>${ciPips(m.c.ci)} ${esc(m.c.front)}</span><span class="tiny muted">${m.power}/10</span></a>`).join('')}</div></section>` : ''}
+   <section class="win"><h3>Commanders per color identity</h3><div class="row small">${Object.entries(byCombo).sort((a, b) => a[0].length - b[0].length || comboOrder(a[0]) - comboOrder(b[0])).map(([k, v]) => `<span class="chip">${ciPips(k)} ${v}</span>`).join('')}</div></section>
+   <section class="win"><h3>About the data</h3><p class="small" style="margin:0">Card pool: every card printed in Final Fantasy (FIN), Final Fantasy Commander (FIC), Through the Ages (FCA) and their promos, ${C.length} cards. Reprints in FF products count, because they exist with FF art and you can own them. "New FF cards only" in the card pool hides reprints. Card images load from Scryfall when online; otherwise cards are drawn as text.</p></section>
+  </div>`;
+}
+
+// ---------------------------------------------------------------- card modal
+function openModal(html) { const el = document.getElementById('modal'); el.innerHTML = `<div class="modal" id="mbg"><div class="win"><button class="close" id="mx" aria-label="Close">×</button>${html}</div></div>`; document.getElementById('mx').onclick = closeModal; document.getElementById('mbg').onclick = (e) => { if (e.target.id === 'mbg') closeModal(); }; document.body.style.overflow = 'hidden'; }
+function closeModal() { document.getElementById('modal').innerHTML = ''; document.body.style.overflow = ''; }
+function cardModal(c) {
+  const m = deckCmd();
+  const fans = CM.filter((x) => x.synMap.has(c.i) && x.synMap.get(c.i)[0] > 0).sort((a, b) => b.synMap.get(c.i)[0] - a.synMap.get(c.i)[0]).slice(0, 10);
+  const keyOf = CM.filter((x) => x.w?.key?.includes(c.i));
+  const asCmd = cmdByCard.get(c.i);
+  openModal(`<div class="grid2"><div class="big">${IMG && c.img ? `<img style="width:100%;border-radius:12px" alt="${esc(c.n)}" src="${esc(c.img)}">` : textCard(c)}</div>
+  <div class="stack" style="gap:10px"><div><h2 style="margin:0 40px 4px 0">${esc(c.n)}</h2><div class="row">${pips(c.mc)}<span class="muted small">${esc(c.t)}</span></div></div>
+  <div class="oracle small">${esc(c.o)}</div>${c.pt ? `<b>${esc(c.pt)}</b>` : ''}
+  <div class="tiny muted">${esc(c.s.toUpperCase())} · ${{ c: 'Common', u: 'Uncommon', r: 'Rare', m: 'Mythic', s: 'Special', b: 'Bonus' }[c.r] || ''}${c.ff ? ' · new in Final Fantasy' : ' · reprint with FF printing'}${c.usd != null ? ` · ~$${c.usd.toFixed(2)}` : ''}${c.rk < 99999 ? ` · EDHREC #${c.rk}` : ''}${c.gc ? ' · Game Changer' : ''}</div>
+  ${c.tg.length ? `<div class="row">${c.tg.map((t) => synChip(SY[t].id)).join('')}</div>` : ''}
+  <div class="row"><button class="btn sm ${owned[c.n] ? 'cy' : ''}" id="own">${owned[c.n] ? `Owned ×${owned[c.n]}` : 'I own this'}</button>${owned[c.n] ? '<button class="btn sm ghost" id="unown">−1</button>' : ''}${m && subset(c.ci, m.c.ci) && !c.isLand | true ? (m && subset(c.ci, m.c.ci) ? `<button class="btn sm" id="add">Add to ${esc(m.c.front)}</button>` : '') : ''}${asCmd ? `<a class="btn sm" href="#c-${asCmd.slug}">Commander page</a>` : ''}<a class="btn sm ghost" href="https://scryfall.com/search?q=${encodeURIComponent('!"' + c.n + '"')}" target="_blank" rel="noopener">Scryfall</a></div>
+  ${keyOf.length ? `<div><h3>Key card for</h3><div class="row">${keyOf.map((x) => `<a class="chip" href="#c-${x.slug}">${ciPips(x.c.ci)} ${esc(x.c.front)}</a>`).join('')}</div></div>` : ''}
+  ${fans.length ? `<div><h3>Commanders that over-play it</h3><div class="row">${fans.map((x) => `<a class="chip" href="#c-${x.slug}">${esc(x.c.front)} <span class="tiny">+${x.synMap.get(c.i)[0]}%</span></a>`).join('')}</div></div>` : ''}
+  </div></div>`);
+  document.getElementById('own').onclick = () => { owned[c.n] = (owned[c.n] || 0) + 1; LS.set('ff.owned', owned); cardModal(c); };
+  const un = document.getElementById('unown'); if (un) un.onclick = () => { owned[c.n]--; if (owned[c.n] <= 0) delete owned[c.n]; LS.set('ff.owned', owned); cardModal(c); };
+  const ad = document.getElementById('add'); if (ad) ad.onclick = () => { addCard(c); if (location.hash === '#deck') { closeModal(); vDeck(); } };
+  document.querySelectorAll('#modal a[href^="#"]').forEach((a) => a.addEventListener('click', closeModal));
+}
+
+// ---------------------------------------------------------------- router
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1)) || 'commanders';
+  const base = h.split('-')[0];
+  document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.v === (base === 'c' ? 'commanders' : base === 's' ? 'synergies' : base)));
+  closeModal();
+  if (h.startsWith('c-') && bySlug.has(h.slice(2))) vCommander(bySlug.get(h.slice(2)));
+  else if (h.startsWith('s-')) { const rest = h.slice(2); const id = SY.map((s) => s.id).sort((a, b) => b.length - a.length).find((id) => rest === id || rest.startsWith(id + '-')); vSynergy(id, rest.length > (id || '').length ? rest.slice(id.length + 1) : null); }
+  else if (h === 'synergies') vSynergies();
+  else if (h === 'cards') vCards();
+  else if (h === 'deck') vDeck();
+  else if (h.startsWith('roll')) vRoll(h.startsWith('roll-') ? h.slice(5) : null);
+  else if (h === 'collection') vCollection();
+  else if (h === 'guide') vGuide();
+  else vCommanders();
+  if (!route.keep) scrollTo(0, 0);
+}
+document.addEventListener('click', (e) => { const t = e.target.closest('[data-card]'); if (t && !e.target.closest('button,a')) cardModal(C[+t.dataset.card]); });
+addEventListener('hashchange', route);
+addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+async function boot() {
+  try {
+    const data = window.FFDATA || (await (await fetch('data.json')).json());
+    prepare(data);
+  } catch (err) { view.innerHTML = `<div class="win"><h2>Couldn't load the card data</h2><p class="muted">${esc(err.message)}</p></div>`; return; }
+  // Remote images are blocked in some sandboxes; probe once and fall back to text cards.
+  await new Promise((res) => { const im = new Image(); const t = setTimeout(() => { IMG = false; res(); }, 3500); im.onload = () => { clearTimeout(t); res(); }; im.onerror = () => { clearTimeout(t); IMG = false; res(); }; im.src = C.find((c) => c.sm).sm; });
+  saveDeck(); route();
+  if (location.protocol.startsWith('http') && 'serviceWorker' in navigator && document.querySelector('link[rel=manifest]')) navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+boot();
+}
+</script>

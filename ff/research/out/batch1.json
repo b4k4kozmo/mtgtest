@@ -1,0 +1,2637 @@
+[
+ {
+  "name": "Absolute Virtue",
+  "tagline": "Eight mana, uncounterable, and nobody can touch you. Then hit them.",
+  "archetype": "Voltron pillow fort",
+  "overview": "Absolute Virtue is the Final Fantasy XI superboss turned Commander: an 8/8 flyer for {6}{W}{U} that can't be countered and gives you, the player, protection from each of your opponents. Protection on the player means your opponents' spells and abilities can't target you, their sources can't deal damage to you, and nothing they control can enchant you. The creature itself has no protection, so it can still be removed, but you cannot be burned out, drained by targeted effects or killed in combat.\n\nThe realistic game plan is Azorius control into a late-game bomb. You ramp with rocks, hold up Counterspell, Dovin's Veto and Cryptic Command, deploy Propaganda or Authority of the Consuls to slow the table, and slam your commander at 8 mana. Bastion Protector and Darksteel Plate make it very hard to kill through damage-based removal and sweepers, and Lightning Greaves or Swiftfoot Boots give haste or hexproof for a surprise first hit.\n\nIt kills in three swings, so pair it with Equipment like Colossus Hammer or Buster Sword to cut the clock to two. The danger is that it is a slow card: most of your game is spent surviving until it lands, and edicts, bounce and exile-based removal are your enemies. Reviewers are lukewarm on it as a commander, so build it as a defensive control deck that happens to have a unique win condition.",
+  "synergies": [
+   "control",
+   "voltron",
+   "protection"
+  ],
+  "keyFFCards": [
+   "Absolute Virtue",
+   "Bastion Protector",
+   "Propaganda",
+   "Authority of the Consuls",
+   "Swiftfoot Boots",
+   "Lightning Greaves",
+   "Darksteel Plate",
+   "Dovin's Veto",
+   "Counterspell",
+   "Cryptic Command",
+   "Rhystic Study",
+   "Farewell",
+   "Sol Ring",
+   "Command Beacon",
+   "Colossus Hammer",
+   "Buster Sword",
+   "Dispatch"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Vexilus Praetor",
+    "why": "Commander-buffing creature that pairs naturally with a one-card clock"
+   },
+   {
+    "card": "Mithril Coat",
+    "why": "Cheap equipment that keeps your commander alive against damage"
+   },
+   {
+    "card": "Avacyn, Angel of Hope",
+    "why": "Indestructible team makes the whole deck resilient"
+   },
+   {
+    "card": "Ghostly Prison",
+    "why": "Another Propaganda effect for the pillow-fort plan"
+   },
+   {
+    "card": "Mother of Runes",
+    "why": "Cheap protection for the commander"
+   },
+   {
+    "card": "Grand Abolisher",
+    "why": "Lets you slam and protect on your own turn"
+   }
+  ],
+  "combos": [],
+  "strengths": [
+   "Player protection makes you immune to targeted burn, drain and combat damage",
+   "Cannot be countered, so it resolves through counterspell decks",
+   "Excellent Azorius counters, pillow-fort pieces and sweepers in the FF pool"
+  ],
+  "weaknesses": [
+   "Eight mana is a lot; very slow without ramp",
+   "The creature itself can still be exiled, bounced or edicted",
+   "No early pressure and the commander tax adds up quickly"
+  ],
+  "tips": [
+   "Mulligan hands with rocks and counters over hands that need the commander",
+   "Bait removal first, since the creature has no protection of its own",
+   "Equip a big piece like Colossus Hammer once safe to shorten the clock to two swings"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Adelbert Steiner",
+  "tagline": "A two-mana knight who grows with every sword you own.",
+  "archetype": "Equipment voltron",
+  "overview": "Adelbert Steiner is a lifelinking 2/1 for {1}{W} that gets +1/+1 for each Equipment you control. Mono-white Equipment is one of the most reliable voltron shells in Commander, and Steiner is a cheap enough body that you can hold him back until you have a pile of gear, or simply play him on turn two and let the equipment pump itself.\n\nThe deck is a pile of Equipment with a thin creature core. Puresteel Paladin and Sram, Senior Edificer draw cards as you drop gear, Beatrix, Loyal General attaches everything at combat, and Danitha Capashen, Paragon cheapens Equipment. FF's job-select Equipment (Dragoon's Lance, Paladin's Arms, White Mage's Staff and friends) each bring a free Hero token body, which are great at carrying Equipment and keeping Steiner's pump count high.\n\nThe finisher is a huge lifelinking Steiner swinging with Colossus Hammer, Buster Sword and Ultima Weapon. Lifelink keeps you out of burn range and protects your aggressive gameplan. Weak spots are Equipment hate and a single-target commander: carry protection like Swiftfoot Boots and Lightning Greaves.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "lifegain"
+  ],
+  "keyFFCards": [
+   "Adelbert Steiner",
+   "Puresteel Paladin",
+   "Sram, Senior Edificer",
+   "Beatrix, Loyal General",
+   "Danitha Capashen, Paragon",
+   "Cid, Freeflier Pilot",
+   "Colossus Hammer",
+   "Buster Sword",
+   "Ultima Weapon",
+   "Excalibur II",
+   "Champion's Helm",
+   "Hero's Blade",
+   "Dragoon's Lance",
+   "Paladin's Arms",
+   "White Mage's Staff",
+   "Weapons Vendor",
+   "Swiftfoot Boots",
+   "Skullclamp"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Bloodforged Battle-Axe",
+    "why": "Cheap equipment that re-attaches itself and boosts power"
+   },
+   {
+    "card": "Adaptive Omnitool",
+    "why": "Cheap Equipment that loves being counted for Steiner"
+   },
+   {
+    "card": "Thran Power Suit",
+    "why": "Cheap Equipment for Steiner's count"
+   },
+   {
+    "card": "Nettlecyst",
+    "why": "Makes germs and counts as Equipment"
+   },
+   {
+    "card": "Stoneforge Mystic",
+    "why": "Tutors and cheats in your best Equipment"
+   },
+   {
+    "card": "Sigarda's Aid",
+    "why": "Flash Equipment attachments"
+   }
+  ],
+  "combos": [
+   "Puresteel Paladin + cheap Equipment: draw a card for every piece you drop (all FF-pool)",
+   "Sram + Aura/Equipment/Vehicle spells: a draw engine on its own (all FF-pool)"
+  ],
+  "strengths": [
+   "Cheap, lifelinking, scales extremely fast",
+   "Draw engines (Puresteel Paladin, Sram) keep the hand full",
+   "Job-select Equipment provide free bodies"
+  ],
+  "weaknesses": [
+   "Equipment count can be answered by artifact removal",
+   "Steiner dies easily to targeted removal and sweepers",
+   "Not many ways to protect him in mono-white"
+  ],
+  "tips": [
+   "Play Steiner after a few Equipment so the pump matters",
+   "Use Swiftfoot Boots or Lightning Greaves to protect",
+   "Keep one Equipment spare to recover after a removal spell"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Adeline, Resplendent Cathar",
+  "tagline": "Every attack makes more Humans. Every Human makes Adeline bigger.",
+  "archetype": "Go-wide tokens",
+  "overview": "Adeline, Resplendent Cathar is one of the strongest white commanders printed in years. She is a vigilant */4 whose power equals your creature count, and every time you attack she makes a 1/1 Human token for each opponent, tapped and attacking. In a four-player game that is three bodies a swing, and each body immediately makes Adeline bigger.\n\nThe deck plays a wide token strategy with anthems and tricks. In the FF pool you get Skullclamp for card draw out of the Human tokens, Akroma's Will to protect the team and swing for lethal, Vanquish the Horde as a one-sided sweeper, and Champions from Beyond and The Crystal's Chosen for extra bodies. Rogue's Passage and Swiftfoot Boots help get through the last points of damage.\n\nTypically you jam Adeline on turn three and she snowballs: attack with her and the token pile, then follow up with an anthem for a surprise kill. The deck can win by turn six to eight, but it is vulnerable to a sweeper, so keep Clever Concealment and Akroma's Will ready.",
+  "synergies": [
+   "tokens",
+   "aggro",
+   "humans"
+  ],
+  "keyFFCards": [
+   "Adeline, Resplendent Cathar",
+   "Skullclamp",
+   "Akroma's Will",
+   "Bastion Protector",
+   "Rogue's Passage",
+   "Loran of the Third Path",
+   "Clever Concealment",
+   "Vanquish the Horde",
+   "Ranger-Captain of Eos",
+   "Lightning Greaves",
+   "Mangara, the Diplomat",
+   "Champions from Beyond",
+   "Aerith Rescue Mission",
+   "Chocobo Knights",
+   "The Crystal's Chosen",
+   "Moogles' Valor",
+   "Swiftfoot Boots"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Goldnight Commander",
+    "why": "Adds +1/+0 to your team each time a creature enters, perfect for the token swarm"
+   },
+   {
+    "card": "Coppercoat Vanguard",
+    "why": "Protects the Humans in the team"
+   },
+   {
+    "card": "Champion of the Parish",
+    "why": "A Human lord that grows with every token"
+   },
+   {
+    "card": "Thalia's Lieutenant",
+    "why": "Human lord that makes a team counter pump"
+   },
+   {
+    "card": "Cathars' Crusade",
+    "why": "Turns every creature entering into a team-wide pump"
+   },
+   {
+    "card": "Beregond of the Guard",
+    "why": "Pump Humans with a stack of counters"
+   }
+  ],
+  "combos": [
+   "Skullclamp + Adeline's 1/1 Human tokens: equip a token, it dies and you draw two (all FF-pool)",
+   "Adeline + Cathars' Crusade + Ashnod's Altar: a well-known infinite (outside FF)"
+  ],
+  "strengths": [
+   "Snowballs extremely fast with just one attack",
+   "Plays well against slower decks and sweeper-light tables",
+   "Cheap commander that is easy to recast"
+  ],
+  "weaknesses": [
+   "Weak to board wipes and to Propaganda-type effects",
+   "Token strategy has little card draw outside Skullclamp",
+   "Needs to attack, so removal on blockers matters"
+  ],
+  "tips": [
+   "Hold Akroma's Will as a pseudo-protection and finisher",
+   "Attack before casting precombat creatures to avoid overextending into a sweeper",
+   "Equip Skullclamp to tokens at the end of combat to refuel the hand"
+  ],
+  "power": 7
+ },
+ {
+  "name": "Aerith Gainsborough",
+  "tagline": "Heal, grow, and leave a legacy of counters behind.",
+  "archetype": "Lifegain legends counters",
+  "overview": "Aerith Gainsborough is a 2/2 lifelinker for {2}{W} who grows each time you gain life and, when she dies, spreads all of her counters across every legendary creature you control. That makes her both a lifegain payoff and a sacrifice-resistant buff engine, which is why she sits in nearly 3,800 decks on EDHREC alongside white lifegain and legends builds.\n\nIn the FF pool the lifegain suite is deep. Minwu, Rosa, Mangara and The Destined White Mage give you lifelink bodies and counters, while Excalibur II and Authority of the Consuls turn gain into stats and incremental advantage. The Wind Crystal cheapens your white spells and boosts the life you gain, which makes Aerith huge in a couple of turns. Restoration Magic gives you flexible protection and Venat, Heart of Hydaelyn draws cards when you cast legends.\n\nYou win by making a lifelinking monster (or a team of legendaries after she dies) and swinging for lethal. The deck has a few soft spots: she is only a 2/2 and dies to burn, and lifegain decks can look awkward without a clock. Lean on counters and legendary synergy to close.",
+  "synergies": [
+   "lifegain",
+   "counters",
+   "legends"
+  ],
+  "keyFFCards": [
+   "Aerith Gainsborough",
+   "Minwu, White Mage",
+   "Rosa, Resolute White Mage",
+   "Mangara, the Diplomat",
+   "The Wind Crystal",
+   "Authority of the Consuls",
+   "Excalibur II",
+   "Venat, Heart of Hydaelyn",
+   "Restoration Magic",
+   "Adventurer's Inn",
+   "Zack Fair",
+   "The Destined White Mage",
+   "Relic of Legends",
+   "Ultimate Magic: Holy",
+   "White Mage's Staff",
+   "Phoenix Down",
+   "Sun Titan"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Daxos, Blessed by the Sun",
+    "why": "Lifegain payoff and a body with enormous toughness"
+   },
+   {
+    "card": "Linden, the Steadfast Queen",
+    "why": "Another lifegain commander to double the legendary count"
+   },
+   {
+    "card": "Soul Warden",
+    "why": "Gains life on each creature entering"
+   },
+   {
+    "card": "Cleric Class",
+    "why": "A lifegain engine"
+   },
+   {
+    "card": "Soul's Attendant",
+    "why": "Cheap lifegain enabler"
+   },
+   {
+    "card": "Heliod, Sun-Crowned + Walking Ballista",
+    "why": "A well-known lifegain infinite combo"
+   }
+  ],
+  "combos": [
+   "Heliod, Sun-Crowned + Walking Ballista: infinite damage (Walking Ballista is in the FF pool, Heliod is not)",
+   "Aerith + Minwu + any lifelink creature: both grow on every lifegain event (all FF-pool)"
+  ],
+  "strengths": [
+   "Lifegain triggers give quick and permanent growth",
+   "The death trigger gives resilience to removal",
+   "Strong legend synergy with the FF legends pool"
+  ],
+  "weaknesses": [
+   "Fragile early without protection",
+   "A pure lifegain deck can lack a fast clock",
+   "Counters-based, so exile-based removal and bounce hurt"
+  ],
+  "tips": [
+   "Keep Restoration Magic up for the protection mode",
+   "Play legends first so her death trigger has targets",
+   "Use lifelink from Behemoth Sledge to turn a single big attacker into a clock"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Aerith, Last Ancient",
+  "tagline": "Lifegain at the end of turn brings your best creature back.",
+  "archetype": "Selesnya lifegain reanimator",
+  "overview": "Aerith, Last Ancient is a 3/5 lifelinker for {2}{G}{W} with a lifegain-powered recursion engine: at your end step, if you gained life this turn, return a creature card from your graveyard to your hand, or straight to the battlefield if you gained 7 or more. Because she has lifelink herself, simply attacking with her turns the engine on.\n\nThe deck is Selesnya lifegain with a self-mill twist. Self-mill makes sure there are targets: Town Greeter and Summon: Titan fill the graveyard cheaply, and Lifestream's Blessing draws off your biggest creature. Lifegain comes from Minwu, Rosa, Mangara, Balamb T-Rexaur and Adventurer's Inn, and the 7-life threshold is reachable with Behemoth Sledge or a pumped creature hit by your own Swords to Plowshares. Sun Titan and Unfinished Business are further recursion, and Aerith Gainsborough makes a natural second legend.\n\nA typical game is slow and grindy. Get Aerith out, gain life each turn, rebuy your best creature each end step, and eventually reanimate a game-ending creature at 7 life. Weak to exile effects, graveyard hate and fast aggro.",
+  "synergies": [
+   "lifegain",
+   "graveyard",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Aerith, Last Ancient",
+   "Aerith Gainsborough",
+   "Minwu, White Mage",
+   "Rosa, Resolute White Mage",
+   "The Wind Crystal",
+   "Adventurer's Inn",
+   "Restoration Magic",
+   "Authority of the Consuls",
+   "Lifestream's Blessing",
+   "Ultimate Magic: Holy",
+   "Sun Titan",
+   "Behemoth Sledge",
+   "Balamb T-Rexaur",
+   "Summon: Titan",
+   "Unfinished Business",
+   "Town Greeter",
+   "Swords to Plowshares",
+   "Jumbo Cactuar"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Soul Warden",
+    "why": "Cheap lifegain enabler"
+   },
+   {
+    "card": "Lathiel, the Bounteous Dawn",
+    "why": "Gives lifelink and makes counters for the whole team"
+   },
+   {
+    "card": "Cleric Class",
+    "why": "Lifegain engine"
+   },
+   {
+    "card": "Essence Warden",
+    "why": "More cheap lifegain"
+   },
+   {
+    "card": "Soul's Attendant",
+    "why": "Cheap lifegain enabler"
+   },
+   {
+    "card": "Exemplar of Light",
+    "why": "Counter engine fed by lifegain"
+   }
+  ],
+  "combos": [
+   "Swords to Plowshares on your own pumped Jumbo Cactuar (both FF-pool): gain an enormous amount of life for an end-step reanimation",
+   "Aerith + Excalibur II (FF-pool): every end-step lifegain also grows your equipped creature"
+  ],
+  "strengths": [
+   "Consistent, repeatable card advantage",
+   "Large lifelinking body",
+   "Plenty of ways to cross the 7-life threshold"
+  ],
+  "weaknesses": [
+   "Needs life gain every turn to keep the engine on",
+   "Graveyard hate and exile-based removal hurt",
+   "Less proactive pressure than other decks"
+  ],
+  "tips": [
+   "Attack with Aerith to guarantee the lifegain trigger",
+   "Save the 7-life burst for a huge target, not the first creature available",
+   "Mill with Town Greeter and Summon: Titan before relying on recursion"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Alisaie Leveilleur",
+  "tagline": "A discounting duelist: the second spell each turn is cheaper.",
+  "archetype": "Azorius spellslinger partner",
+  "overview": "Alisaie Leveilleur is a 3/2 first strike for {2}{W} with Dualcast: the second spell you cast each turn costs {2} less. She partners with Alphinaud Leveilleur, who draws a card on the second spell each turn, creating a combined engine where you cast two spells per turn, the second one cheaper, and draw a card as a bonus.\n\nPlayed solo she is a mono-white discount engine; paired she becomes Azorius. The white half of the deck is cheap interaction and value: Swords to Plowshares, Path to Exile, Cloud's Limit Break and Akroma's Will, plus Wall of Omens, Tataru Taru and Delivery Moogle to chain a second spell cheaply. Rocks like Mind Stone, Thought Vessel and Sol Ring make the extra mana count, and blue adds Brainstorm, Counterspell and Dig Through Time with Alphinaud.\n\nThe goal is value rather than a combo: grind with removal and counters, draw a lot of cards, and finish with fliers or a sweeper-backed board. Alisaie is fragile, and the deck lacks a built-in win condition, so pick one or two reliable finishers like Hope Estheim or The Lunar Whale.",
+  "synergies": [
+   "spellslinger",
+   "draw",
+   "control"
+  ],
+  "keyFFCards": [
+   "Alisaie Leveilleur",
+   "Alphinaud Leveilleur",
+   "Swords to Plowshares",
+   "Path to Exile",
+   "Wall of Omens",
+   "Tataru Taru",
+   "Secret Rendezvous",
+   "Mind Stone",
+   "Thought Vessel",
+   "Sol Ring",
+   "Ishgard, the Holy See",
+   "Loran of the Third Path",
+   "Cloud's Limit Break",
+   "Akroma's Will",
+   "Cut a Deal",
+   "Delivery Moogle"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Type-03 Borg Vessel",
+    "why": "Cheap card-advantage artifact for chaining two spells"
+   },
+   {
+    "card": "Oberth-Class Starship",
+    "why": "Ramp and value piece for a two-spell turn"
+   },
+   {
+    "card": "Test of Conviction",
+    "why": "Cheap spell for a two-per-turn cadence"
+   },
+   {
+    "card": "Thalia, the Survivor",
+    "why": "A cheap supportive creature"
+   },
+   {
+    "card": "Deep Space 9",
+    "why": "Utility land from the Star Trek set"
+   },
+   {
+    "card": "Return to the Light Realms",
+    "why": "Spell-chain support"
+   }
+  ],
+  "combos": [
+   "Alisaie + Alphinaud both on the battlefield: second spell is 2 cheaper and draws a card (both FF-pool)"
+  ],
+  "strengths": [
+   "Cheap and efficient value engine",
+   "Strong with FF's cantrip and counterspell pool",
+   "Both commanders fit the same two-color shell"
+  ],
+  "weaknesses": [
+   "Low toughness and easy to remove",
+   "No built-in win condition",
+   "Very little EDHREC data to rely on"
+  ],
+  "tips": [
+   "Search for the partner with the Partner-with trigger",
+   "Sequence a cheap spell first so the second one gets the discount",
+   "Keep counterspells for your own second-spell turn"
+  ],
+  "power": 3,
+  "pairs": "Partner with Alphinaud Leveilleur (each tutors the other when it enters). Together they form Azorius (W/U); blue spells like Brainstorm, Counterspell and Dig Through Time only fit as a pair."
+ },
+ {
+  "name": "Alphinaud Leveilleur",
+  "tagline": "The Scions' tactician: draw a card on your second spell each turn.",
+  "archetype": "Blue card-draw partner",
+  "overview": "Alphinaud Leveilleur is a 2/4 vigilance for {3}{U} with Eukrasia: whenever you cast your second spell each turn, draw a card. He partners with Alisaie Leveilleur, whose Dualcast discounts the second spell, so the pair makes second spells both cheaper and card-neutral or better.\n\nPlayed solo he's a mono-blue value commander, and with Alisaie he becomes Azorius. The deck wants cheap spells and instant-speed interaction: Brainstorm, Dreams of Laguna, Eject, Magic Damper, Counterspell, Arcane Denial and Dig Through Time are all in the FF pool. Cheap artifact ramp like Commander's Sphere, Mind Stone and Thought Vessel helps you chain two spells a turn, and Snapcaster Mage or Torrential Gearhulk make a second spell nearly free.\n\nIt wins slowly, with a mix of value engines and evasive creatures backed by a stack of counters. Alphinaud is a durable body that can sit back and refill the hand while you play draw-go. His low clock and the scarcity of tested lists mean he works best in a controlling blue shell with a couple of bombs.",
+  "synergies": [
+   "spellslinger",
+   "draw",
+   "counterspell"
+  ],
+  "keyFFCards": [
+   "Alphinaud Leveilleur",
+   "Alisaie Leveilleur",
+   "Brainstorm",
+   "Dreams of Laguna",
+   "Counterspell",
+   "Arcane Denial",
+   "Dig Through Time",
+   "Pull from Tomorrow",
+   "Eject",
+   "Magic Damper",
+   "Commander's Sphere",
+   "Mind Stone",
+   "Thought Vessel",
+   "Rhystic Study",
+   "Torrential Gearhulk",
+   "Snapcaster Mage",
+   "Cryptic Command"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Erudite Wizard",
+    "why": "Cheap spell-triggered draw"
+   },
+   {
+    "card": "Oaken Siren",
+    "why": "Cheap rock-like mana creature"
+   },
+   {
+    "card": "Icewrought Sentry",
+    "why": "Cheap flier"
+   },
+   {
+    "card": "Syr Elenora, the Discerning",
+    "why": "Draw payoff"
+   },
+   {
+    "card": "Star Whale",
+    "why": "Flier to close games"
+   },
+   {
+    "card": "Knights of Dol Amroth",
+    "why": "Cheap spell-friendly threat"
+   }
+  ],
+  "combos": [
+   "Alphinaud + Alisaie: second-spell discount and draw (both FF-pool)"
+  ],
+  "strengths": [
+   "Solid body that blocks well",
+   "Cheap card-draw engine",
+   "Huge blue counterspell pool in FF"
+  ],
+  "weaknesses": [
+   "Slow clock",
+   "Poor protection",
+   "Low play data"
+  ],
+  "tips": [
+   "Cast a cheap spell first, then the one you want to draw off",
+   "Keep Magic Damper up to protect your commander",
+   "Aim for a clean second spell on opponents' turns with flash spells"
+  ],
+  "power": 3,
+  "pairs": "Partner with Alisaie Leveilleur. Together they are Azorius (W/U); the white removal suite only fits as a pair."
+ },
+ {
+  "name": "Amarant Coral",
+  "tagline": "A relentless Gruul bruiser that hits everybody for the same damage.",
+  "archetype": "Gruul voltron",
+  "overview": "Amarant Coral is a 5/4 trampler for {2}{R}{G} that must attack every turn and spreads its combat damage to every other opponent. That makes him a one-attack kill machine in multiplayer: a 12-power Amarant that connects with one opponent deals 12 to everyone.\n\nThe deck is a Gruul voltron deck with equipment, haste and extra combat support. In the FF pool the best pieces are Genji Glove (double strike plus an extra combat), Buster Sword, Lightning Greaves, Swiftfoot Boots and Trailblazer's Boots for evasion. Tifa's Limit Break and Rydia's Return are pump spells with huge impact, while Rogue's Passage gives a guaranteed unblocked hit. Ramp such as Birds of Paradise, Cultivate and Three Visits gets you there fast.\n\nA normal game is simple: turn four Amarant, give it protection and evasion, and swing. Because he must attack, equip him and keep removal ready for blockers. The obvious weaknesses are removal and bad attacks into a bigger board, so use Boots for hexproof and Rogue's Passage when the table has big blockers.",
+  "synergies": [
+   "voltron",
+   "aggro",
+   "equipment"
+  ],
+  "keyFFCards": [
+   "Amarant Coral",
+   "Genji Glove",
+   "Buster Sword",
+   "Swiftfoot Boots",
+   "Lightning Greaves",
+   "Trailblazer's Boots",
+   "Rogue's Passage",
+   "Tifa's Limit Break",
+   "Rydia's Return",
+   "Blitzball Shot",
+   "Colossus Hammer",
+   "Birds of Paradise",
+   "Cultivate",
+   "Three Visits",
+   "Vincent, Vengeful Atoner",
+   "Gogo, Mysterious Mime",
+   "Chaos Warp"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Kediss, Emberclaw Familiar",
+    "why": "Enables attack-based combos for a commander-damage plan"
+   },
+   {
+    "card": "Bulk Up",
+    "why": "Doubles power for a one-shot kill"
+   },
+   {
+    "card": "Unleash Fury",
+    "why": "Doubles power and gains haste"
+   },
+   {
+    "card": "Xenagos, God of Revels",
+    "why": "Hasty big attacker and doubling"
+   },
+   {
+    "card": "Snake Umbra",
+    "why": "Protects the commander and draws cards"
+   },
+   {
+    "card": "Lizard Blades",
+    "why": "Double-strike equipment"
+   }
+  ],
+  "combos": [
+   "Genji Glove + Amarant: double strike and an extra combat; No Mercy spreads the damage (all FF-pool)",
+   "Aggravated Assault + extra-combat equipment: outside-FF extra-combat engine"
+  ],
+  "strengths": [
+   "One hit can kill the whole table",
+   "Great equipment and pump in the FF pool",
+   "Fast and cheap relative to other commanders"
+  ],
+  "weaknesses": [
+   "Must attack each combat, so you can get blown out",
+   "Dies to removal and chump blockers",
+   "Very all-in with little card advantage"
+  ],
+  "tips": [
+   "Hold up protection before declaring attacks",
+   "Use Trailblazer's Boots or Rogue's Passage for evasion",
+   "Counter-attack-focused: keep pump spells for lethal"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Ambrosia Whiteheart",
+  "tagline": "A flash Bird that bounces your own stuff for value.",
+  "archetype": "Landfall blink bounce",
+  "overview": "Ambrosia Whiteheart is a 2/2 flash flier for {1}{W}. When it enters, you may return another permanent you control to hand, and it gets +1/+0 for each land that enters. She is a smaller, tricky commander built around bounce and landfall tricks rather than raw power.\n\nThe deck plays a mono-white value shell with Towns and landfall. In the FF pool, Solemn Simulacrum, Evolving Wilds and Sun Titan let you reuse lands and permanents, while PuPu UFO puts lands from hand onto the battlefield for repeatable landfall. Ishgard, the Holy See, Wall of Omens, Tataru Taru and Archaeomancer's Map smooth out the deck's value. The commander itself can bounce Solemn Simulacrum, a utility land or a fresh creature to reuse the ETB.\n\nIt is not a high power deck; it wants to play value creatures and win with fliers, token swarms or Sun Titan recursion. Because she has flash, you can cast her at the end of an opponent's turn or in response to removal to save a key permanent.",
+  "synergies": [
+   "blink",
+   "towns",
+   "humans"
+  ],
+  "keyFFCards": [
+   "Ambrosia Whiteheart",
+   "PuPu UFO",
+   "Solemn Simulacrum",
+   "Evolving Wilds",
+   "Archaeomancer's Map",
+   "Wall of Omens",
+   "Wayfarer's Bauble",
+   "Sun Titan",
+   "Tataru Taru",
+   "Ishgard, the Holy See",
+   "Loran of the Third Path",
+   "Adventurer's Inn",
+   "Delivery Moogle",
+   "Ranger-Captain of Eos",
+   "Gaelicat",
+   "Sword of the Animist"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Rescuer Chwinga",
+    "why": "A bounce-friendly creature"
+   },
+   {
+    "card": "Claim Jumper",
+    "why": "Land-matters card for ramp"
+   },
+   {
+    "card": "Felidar Retreat",
+    "why": "Landfall payoff for tokens"
+   },
+   {
+    "card": "Sunpearl Kirin",
+    "why": "Flash bounce partner"
+   },
+   {
+    "card": "Kor Cartographer",
+    "why": "Land ramp"
+   },
+   {
+    "card": "Whitemane Lion",
+    "why": "Flash bounce that saves your commander"
+   }
+  ],
+  "combos": [
+   "Ambrosia + Solemn Simulacrum or Delivery Moogle: bounce for ETB value (all FF-pool)",
+   "Defiler of Faith + Pearl Medallion + Whitemane Lion: infinite mana (outside FF)"
+  ],
+  "strengths": [
+   "Flash makes her a flexible combat trick",
+   "Easy to recast",
+   "Strong landfall and ETB synergy"
+  ],
+  "weaknesses": [
+   "Low power level",
+   "Only a 2/2 body",
+   "Needs a support cast to generate real advantage"
+  ],
+  "tips": [
+   "Cast at the end of an opponent's turn",
+   "Bounce a land to replay for landfall",
+   "Bounce a creature in response to removal"
+  ],
+  "power": 3
+ },
+ {
+  "name": "Ardbert, Warrior of Darkness",
+  "tagline": "Every white or black spell grows your legends.",
+  "archetype": "Orzhov legends counters",
+  "overview": "Ardbert, Warrior of Darkness is a 2/2 for {1}{W}{B} that puts a +1/+1 counter on every legendary creature you control whenever you cast a white or black spell, granting vigilance for white and menace for black. In an Orzhov deck with many legendary creatures that is a huge amount of growth for a cheap card.\n\nThe EDHREC community builds Ardbert as a legends beatdown deck rather than aristocrats, per the Jesguy deck tech. In the FF pool you get a large selection of legends: Judge Magister Gabranth, Rufus Shinra, Squall, SeeD Mercenary, Zack Fair, Tymna the Weaver and Cecil, plus Venat, Heart of Hydaelyn which draws on legends and Relic of Legends for mana. Removal like Mortify and Damning Verdict clears the way while Aerith Gainsborough gains life and spreads counters.\n\nA typical game: deploy cheap legends, cast cheap Orzhov spells, grow everything with each cast, and swing. The deck goes both wide and tall, which makes it tricky for opponents to handle. It is weakest to sweepers, so keep protection around.",
+  "synergies": [
+   "legends",
+   "counters",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Ardbert, Warrior of Darkness",
+   "Venat, Heart of Hydaelyn",
+   "Rufus Shinra",
+   "Judge Magister Gabranth",
+   "Aerith Gainsborough",
+   "Relic of Legends",
+   "Zack Fair",
+   "Squall, SeeD Mercenary",
+   "Tymna the Weaver",
+   "Damning Verdict",
+   "Mortify",
+   "Cecil, Dark Knight",
+   "Syr Konrad, the Grim",
+   "Hero's Blade",
+   "Vindicate",
+   "Talisman of Hierarchy"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Felisa, Fang of Silverquill",
+    "why": "A legends and counters payoff"
+   },
+   {
+    "card": "Arvad the Cursed",
+    "why": "Another legends lord for the deck"
+   },
+   {
+    "card": "Shay Cormac",
+    "why": "Efficient legend"
+   },
+   {
+    "card": "Urza's Ruinous Blast",
+    "why": "Legend-friendly sweeper"
+   },
+   {
+    "card": "Breena, the Demagogue",
+    "why": "Counters and pressure"
+   },
+   {
+    "card": "Ratadrabik of Urborg",
+    "why": "Legend duplication"
+   }
+  ],
+  "combos": [
+   "No true combo. Value is spread through several legends gaining counters (all FF-pool pieces)"
+  ],
+  "strengths": [
+   "Cheap and explosive",
+   "Many legends in the FF pool",
+   "Counters accumulate over time"
+  ],
+  "weaknesses": [
+   "Vulnerable to wipes",
+   "Needs a high legend count",
+   "Low raw card draw"
+  ],
+  "tips": [
+   "Cast cheap white or black spells first to grow your team before combat",
+   "Hold up removal for blockers",
+   "Play legends before nonlegends to benefit"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Ardyn, the Usurper",
+  "tagline": "Eight mana for a Demon-making machine that steals the graveyard.",
+  "archetype": "Mono-black Demons reanimator",
+  "overview": "Ardyn, the Usurper is an eight-mana 4/4 that gives Demons menace, lifelink and haste, and at the start of combat exiles a creature card from any graveyard to create a 5/5 black Demon copy of it. The EDHREC deck tech by the community builds him as a mono-black Demon typal deck.\n\nThe FF pool gives you several Demons and graveyard fuel: Archfiend of Depravity, Varragoth, Bloodsky Sire, Demon Wall, Iron Giant and the legendary Garland. K'rrik, Son of Yawgmoth and The Darkness Crystal help with mana, while Herald's Horn reduces Demon costs. Stitcher's Supplier mills to fill the graveyard, and Solemn Simulacrum and Dark Ritual help hit the eight-mana cost sooner.\n\nIn practice the plan is to ramp to Ardyn, then take the best creature from any graveyard each turn, giving it menace, lifelink and haste, or just reanimate with Reanimate and Rise of the Dark Realms. At eight mana, he is slow, but each combat creates a free 5/5. He is vulnerable to graveyard hate and removal, so keep a few protective spells.",
+  "synergies": [
+   "graveyard",
+   "big-mana",
+   "lifegain"
+  ],
+  "keyFFCards": [
+   "Ardyn, the Usurper",
+   "Archfiend of Depravity",
+   "Varragoth, Bloodsky Sire",
+   "The Darkness Crystal",
+   "K'rrik, Son of Yawgmoth",
+   "Herald's Horn",
+   "Solemn Simulacrum",
+   "Overkill",
+   "Stitcher's Supplier",
+   "Demon Wall",
+   "Rise of the Dark Realms",
+   "Reanimate",
+   "Dark Ritual",
+   "Iron Giant",
+   "Evil Reawakened",
+   "Syr Konrad, the Grim",
+   "Zodiark, Umbral God"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Liliana's Contract",
+    "why": "Demon payoff"
+   },
+   {
+    "card": "Rune-Scarred Demon",
+    "why": "Tutor on a flying Demon"
+   },
+   {
+    "card": "Unholy Annex // Ritual Chamber",
+    "why": "Demon creation"
+   },
+   {
+    "card": "Reaper from the Abyss",
+    "why": "Evasive Demon"
+   },
+   {
+    "card": "Demonic Counsel",
+    "why": "Demon tutor"
+   },
+   {
+    "card": "Harvester of Souls",
+    "why": "Demon draw and recursion"
+   }
+  ],
+  "combos": [
+   "Dark Ritual into Ardyn on a sped-up turn (Dark Ritual is FF-pool)",
+   "Reanimate + a big opponent creature: flexible reanimation (FF-pool)"
+  ],
+  "strengths": [
+   "Repeatable 5/5 Demon generation",
+   "Plenty of reanimation in the FF pool",
+   "Menace, lifelink and haste make Demons dangerous"
+  ],
+  "weaknesses": [
+   "Eight mana is slow",
+   "Graveyard exile can turn off the engine",
+   "Few Demons in FF pool"
+  ],
+  "tips": [
+   "Ramp aggressively with rocks and Dark Ritual",
+   "Take creature cards from opponents' graveyards, not just your own",
+   "Hold removal for blockers"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Ashe, Princess of Dalmasca",
+  "tagline": "An artifact hunter whose attacks refill your hand.",
+  "archetype": "White artifacts equipment",
+  "overview": "Ashe, Princess of Dalmasca is a 3/2 for {2}{W} that, when attacking, looks at the top five cards and may take an artifact. In a deck with a heavy artifact count that is a reliable source of card advantage and tutoring. Because you do not need to deal damage, she can even attack into a blocker to get the trigger.\n\nThe deck is a mono-white artifacts and equipment deck. In the FF pool, Puresteel Paladin and Sram, Senior Edificer reward you for casting equipment, Danitha Capashen, Paragon cheapens Auras and Equipment, and Machinist's Arsenal makes the Equipment massive. Genji Glove and Sword of the Animist add attack bonuses. White Auracite and Bronze Guardian make strong artifact targets.\n\nA game plan is to land Ashe, attack each turn with protection, and fill the board with artifacts. She can find your best Equipment or Vehicle each turn, which means your later turns are explosive. The deck is vulnerable to artifact removal, and Ashe herself is only 3/2.",
+  "synergies": [
+   "artifacts",
+   "equipment",
+   "voltron"
+  ],
+  "keyFFCards": [
+   "Ashe, Princess of Dalmasca",
+   "Puresteel Paladin",
+   "Sram, Senior Edificer",
+   "Danitha Capashen, Paragon",
+   "Adelbert Steiner",
+   "Machinist's Arsenal",
+   "Genji Glove",
+   "Sword of the Animist",
+   "White Auracite",
+   "Bronze Guardian",
+   "Dispatch",
+   "Cid, Freeflier Pilot",
+   "Colossus Hammer",
+   "Buster Sword",
+   "Skullclamp",
+   "Weapons Vendor",
+   "Magitek Armor"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Foundry Inspector",
+    "why": "Cost reducer for artifacts"
+   },
+   {
+    "card": "Ancient Den",
+    "why": "Artifact land"
+   },
+   {
+    "card": "Voyager Quickwelder",
+    "why": "Artifact tutor"
+   },
+   {
+    "card": "Sculpting Steel",
+    "why": "Copies artifacts"
+   },
+   {
+    "card": "Darksteel Citadel",
+    "why": "Artifact land"
+   },
+   {
+    "card": "Mystic Forge",
+    "why": "Allows casting artifacts from the top"
+   }
+  ],
+  "combos": [
+   "Sensei's Divining Top + Foundry Inspector + Mystic Forge: a known artifact loop (outside FF)",
+   "Puresteel Paladin + cheap Equipment: draws a card each (FF-pool)"
+  ],
+  "strengths": [
+   "Card advantage from every attack",
+   "Solid Equipment support in FF",
+   "Many artifact synergies"
+  ],
+  "weaknesses": [
+   "Low toughness",
+   "Vulnerable to artifact removal",
+   "Only mono-white removal"
+  ],
+  "tips": [
+   "Attack with protection active",
+   "Pick the artifact that fills the biggest gap",
+   "Play cheap artifacts first to keep tempo"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Atraxa, Grand Unifier",
+  "tagline": "Seven mana of value: one of each card type, straight to your hand.",
+  "archetype": "Four-color good stuff",
+  "overview": "Atraxa, Grand Unifier is a 7/7 flying, vigilance, deathtouch, lifelink Phyrexian Angel for {3}{G}{W}{U}{B}. Her enters trigger reveals the top ten cards and lets you take one card of each card type, which can mean up to eight cards in one trigger. It is one of the best value commanders in four colors.\n\nThe deck plays like a four-color good stuff list. Ramp pieces like Thought Vessel, Talisman of Dominance, Nature's Lore and Three Visits are in the FF pool, while Baleful Strix, Solemn Simulacrum and An Offer You Can't Refuse provide value and interaction. Reanimate and Dark Ritual give fast starts. Loran of the Third Path and The Wind Crystal add support, but the pool lacks some of the strongest blink pieces.\n\nTypical games are straightforward: ramp into Atraxa on turn five or six, grab the best cards from the top ten, and let a 7/7 lifelinker take over. If she is removed you can blink or recast her with Command Beacon. She is hard to cast with four colors and easy to hit with removal, so fixing is your first priority.",
+  "synergies": [
+   "blink",
+   "ramp",
+   "control"
+  ],
+  "keyFFCards": [
+   "Atraxa, Grand Unifier",
+   "Baleful Strix",
+   "Thought Vessel",
+   "Solemn Simulacrum",
+   "Talisman of Dominance",
+   "Dark Ritual",
+   "An Offer You Can't Refuse",
+   "Loran of the Third Path",
+   "Nature's Lore",
+   "Three Visits",
+   "Reanimate",
+   "Command Beacon",
+   "Sol Ring",
+   "Arcane Signet",
+   "Counterspell",
+   "Swords to Plowshares",
+   "Farewell"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Ephemerate",
+    "why": "Cheap blink that triggers Atraxa again"
+   },
+   {
+    "card": "Displacer Kitten",
+    "why": "Enables huge blink loops"
+   },
+   {
+    "card": "Elesh Norn, Mother of Machines",
+    "why": "Doubles ETB triggers"
+   },
+   {
+    "card": "Soulherder",
+    "why": "Reusable blink engine"
+   },
+   {
+    "card": "Eternal Witness",
+    "why": "Value blink target"
+   },
+   {
+    "card": "Panharmonicon",
+    "why": "Doubles ETB triggers"
+   }
+  ],
+  "combos": [
+   "Teferi, Time Raveler + Displacer Kitten + Sol Ring: outside-FF combo (only Sol Ring is FF-pool)",
+   "Demonic Consultation + Thassa's Oracle: outside-FF combo; neither is in the FF pool"
+  ],
+  "strengths": [
+   "Huge value when she enters",
+   "7/7 body with four relevant keywords",
+   "Excellent card selection"
+  ],
+  "weaknesses": [
+   "Four colors make mana tricky",
+   "Dies easily to removal",
+   "FF pool is missing the best blink pieces"
+  ],
+  "tips": [
+   "Prioritize fixing and ramp in the opening hand",
+   "Hold a sweeper if you are behind",
+   "Use Command Beacon as a pseudo-protection"
+  ],
+  "power": 7
+ },
+ {
+  "name": "Auron, Venerated Guardian",
+  "tagline": "Each swing exiles a blocker permanently and grows Auron.",
+  "archetype": "Equipment voltron control",
+  "overview": "Auron, Venerated Guardian is a 2/5 vigilance for {3}{W} that adds a +1/+1 counter when it attacks, then exiles a defending creature with power less than his own until Auron leaves the battlefield. Over several turns he removes all the blockers while growing into a large threat.\n\nThe deck is a mono-white voltron with equipment, since Auron wants the biggest power possible. In the FF pool, Genji Glove (extra combat and double strike), Buster Sword and Sword of the Animist all give him more power, Puresteel Paladin keeps equipment flowing, and Danitha Capashen, Paragon discounts them. Swiftfoot Boots and Bastion Protector keep him alive, while Rogue's Passage helps force through damage when needed.\n\nA normal game is slow and steady: land Auron on turn four, attack each turn exiling blockers, and win with commander damage or a big swing. Because exiling the blockers is conditional on Auron staying alive, protection is crucial. Beware of removal; if he leaves the battlefield, exiled creatures return.",
+  "synergies": [
+   "voltron",
+   "equipment",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Auron, Venerated Guardian",
+   "Genji Glove",
+   "Bastion Protector",
+   "Puresteel Paladin",
+   "Swiftfoot Boots",
+   "Sword of the Animist",
+   "Chocobo Knights",
+   "Buster Sword",
+   "Danitha Capashen, Paragon",
+   "Restoration Magic",
+   "Rogue's Passage",
+   "Colossus Hammer",
+   "Sram, Senior Edificer",
+   "Lightning Greaves",
+   "Ultima Weapon",
+   "Hero's Blade",
+   "Darksteel Plate"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Selfless Samurai",
+    "why": "Samurai synergy for protection"
+   },
+   {
+    "card": "Single Combat",
+    "why": "Strong removal for opponents"
+   },
+   {
+    "card": "All That Glitters",
+    "why": "Big pump for a voltron commander"
+   },
+   {
+    "card": "Open the Armory",
+    "why": "Tutors Equipment or Auras"
+   },
+   {
+    "card": "Steelshaper's Gift",
+    "why": "Tutors Equipment"
+   },
+   {
+    "card": "Mithril Coat",
+    "why": "Protects the commander"
+   }
+  ],
+  "combos": [
+   "Genji Glove + Auron: an additional combat means two exile triggers (FF-pool)"
+  ],
+  "strengths": [
+   "Every attack removes blockers and grows him",
+   "Sturdy 2/5 body",
+   "Great equipment suite"
+  ],
+  "weaknesses": [
+   "Dies to removal and returns the exiled creatures",
+   "Only white removal",
+   "Slow to start"
+  ],
+  "tips": [
+   "Hold protection before attacking",
+   "Prioritize exile targets that block him or threaten you",
+   "Use Genji Glove for double triggers"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Avalanche of Sector 7",
+  "tagline": "A red rebel that punishes opponents' artifacts.",
+  "archetype": "Artifact hate group slug",
+  "overview": "Avalanche of Sector 7 is a 3-mana menace creature whose power equals the number of artifacts your opponents control, and it pings anyone who activates an artifact ability. It is a niche commander that shines against artifact-heavy tables.\n\nA good deck plays Red artifact hate and theft. In the FF pool, Hellkite Tyrant steals every artifact of a player it hits and wins the game with 20 artifacts, Vandalblast removes or sweeps opposing artifacts, and Coveted Jewel hands you a mana bomb. Professional Face-Breaker, Big Score and Solemn Simulacrum add Treasure and artifact count. Rogue's Passage and Chaos Warp complete the removal toolkit.\n\nThe deck is a red goodstuff list with a lot of interaction, aiming to take advantage of the opponents' artifact-reliant decks, particularly cEDH rocks and Treasure tokens. Against non-artifact decks, Avalanche is just a 3/3 menace for three, so you need a backup plan with burn and combat tricks.",
+  "synergies": [
+   "artifacts",
+   "treasure",
+   "control"
+  ],
+  "keyFFCards": [
+   "Avalanche of Sector 7",
+   "Hellkite Tyrant",
+   "Professional Face-Breaker",
+   "Coveted Jewel",
+   "Rogue's Passage",
+   "Big Score",
+   "The Fire Crystal",
+   "Nibelheim Aflame",
+   "Vandalblast",
+   "Solemn Simulacrum",
+   "Chaos Warp",
+   "Inspiring Statuary",
+   "Combustible Gearhulk",
+   "Ancient Copper Dragon",
+   "Sol Ring",
+   "Lightning Bolt"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Pain Distributor",
+    "why": "Artifact tied to the pinging theme"
+   },
+   {
+    "card": "Generous Plunderer",
+    "why": "Treasure fueling"
+   },
+   {
+    "card": "Marching Duodrone",
+    "why": "Artifact-theft synergies"
+   },
+   {
+    "card": "Sardian Avenger",
+    "why": "Rebel-friendly threat"
+   },
+   {
+    "card": "Vengeful Tracker",
+    "why": "Damage-based card"
+   },
+   {
+    "card": "Mycosynth Lattice",
+    "why": "Combo piece with artifact theft"
+   }
+  ],
+  "combos": [
+   "Hellkite Tyrant + 20 artifacts: win at upkeep (Hellkite Tyrant is FF-pool; you need to steal them)",
+   "Mycosynth Lattice + Vandalblast: a known combination (Vandalblast is FF-pool, Lattice is not)"
+  ],
+  "strengths": [
+   "Great in artifact-heavy metas",
+   "Plenty of red interaction in the pool",
+   "Hellkite Tyrant gives a secret win condition"
+  ],
+  "weaknesses": [
+   "Weak against non-artifact decks",
+   "Only a 3-mana body",
+   "Slow commander damage"
+  ],
+  "tips": [
+   "Check the opponents' boards before committing",
+   "Use Vandalblast to kill rocks and pump power",
+   "Steal artifacts with Hellkite Tyrant"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Azusa, Lost but Seeking",
+  "tagline": "Play three lands a turn and ramp into everything.",
+  "archetype": "Lands ramp landfall",
+  "overview": "Azusa, Lost but Seeking is a 1/2 for {2}{G} that lets you play two additional lands on each of your turns. She is a ramp piece and an engine for landfall and lands-matter decks. With Azusa you can fire off three land drops a turn, and the community has even pushed her into cEDH combo shells.\n\nIn the FF pool, you get excellent land synergy: Tireless Tracker, Tifa Lockhart (landfall power doubling), Chocobo Racetrack, Sazh's Chocobo and Primeval Titan all pay out. Ramp spells such as Cultivate, Rampant Growth, Three Visits and Nature's Lore turn most hands into land-drop bonanzas. Harmonize refuels the hand, and Nyxbloom Ancient and Gigantoad give you big finishers.\n\nThe plan is to land Azusa on turn three, chain land drops, and use the pile of landfall triggers to win with tokens or trampling threats. The deck is vulnerable to removal on Azusa and to sweepers, but she is cheap to recast and lands are plentiful.",
+  "synergies": [
+   "towns",
+   "ramp",
+   "big-mana"
+  ],
+  "keyFFCards": [
+   "Azusa, Lost but Seeking",
+   "Tireless Tracker",
+   "Tifa Lockhart",
+   "Chocobo Racetrack",
+   "Sazh's Chocobo",
+   "Primeval Titan",
+   "Cultivate",
+   "Three Visits",
+   "Nature's Lore",
+   "Harmonize",
+   "Evolving Wilds",
+   "Traveling Chocobo",
+   "Rampant Growth",
+   "Nyxbloom Ancient",
+   "Reach the Horizon",
+   "Prishe's Wanderings",
+   "Gigantoad"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Ramunap Excavator",
+    "why": "Replay lands from the graveyard"
+   },
+   {
+    "card": "Courser of Kruphix",
+    "why": "Land card advantage"
+   },
+   {
+    "card": "Scute Swarm",
+    "why": "Land-based token engine"
+   },
+   {
+    "card": "Oracle of Mul Daya",
+    "why": "Extra lands"
+   },
+   {
+    "card": "Avenger of Zendikar",
+    "why": "Huge landfall payoff"
+   },
+   {
+    "card": "Springheart Nantuko + Lotus Cobra",
+    "why": "An enormous landfall combination"
+   }
+  ],
+  "combos": [
+   "Azusa + Chocobo Racetrack: a token per land drop, multiplied by the extra drops (all FF-pool)",
+   "Springheart Nantuko + Lotus Cobra: well-known landfall combination (outside FF)"
+  ],
+  "strengths": [
+   "Huge ramp",
+   "Excellent landfall support in FF",
+   "Cheap commander"
+  ],
+  "weaknesses": [
+   "Fragile body",
+   "Needs lands in hand",
+   "Mass land destruction hurts"
+  ],
+  "tips": [
+   "Keep lands in hand until you have multiple drops",
+   "Play Azusa before the landfall payoffs",
+   "Sequence ramp spells to maximize drops"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Balthier and Fran",
+  "tagline": "A sky pirate team that gives vehicles extra combats.",
+  "archetype": "Vehicles extra combat",
+  "overview": "Balthier and Fran is a 4/3 reach for {1}{R}{G} that gives your Vehicles +1/+1, reach and vigilance, and lets you pay {1}{R}{G} for an additional combat when a Vehicle they crewed attacks in the first combat. It is the Gruul answer to a vehicles commander and sits in about 2,900 EDHREC decks, most of them paired with extra-combat cards.\n\nThe best FF-pool Vehicles for Gruul are The Regalia, Smuggler's Copter and Adventurer's Airship, only three colorless ones, so builds lean on Equipment and haste support such as Genji Glove, Lightning Greaves and Prompto Argentum. Gladiolus Amicitia and Birds of Paradise ramp, and Chaos Warp and Commune with Beavers give interaction and selection. Outside the pool, Aggravated Assault is the common extra-combat payoff.\n\nA typical game: land Balthier and Fran early, get a Vehicle out and crew it, and attack twice a turn with vigilance so your defense stays intact. The deck is limited by the small number of FF Vehicles, so treat it as an aggressive Gruul deck with a Vehicle subtheme.",
+  "synergies": [
+   "vehicles",
+   "aggro",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "Balthier and Fran",
+   "The Regalia",
+   "Smuggler's Copter",
+   "Adventurer's Airship",
+   "Commune with Beavers",
+   "Chaos Warp",
+   "Prompto Argentum",
+   "Arcane Signet",
+   "Spire of Industry",
+   "Rootbound Crag",
+   "Fire-Lit Thicket",
+   "Birds of Paradise",
+   "Genji Glove",
+   "Gladiolus Amicitia",
+   "Tifa's Limit Break",
+   "Lightning Greaves",
+   "Swiftfoot Boots"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Lumbering Worldwagon",
+    "why": "Vehicle ramp"
+   },
+   {
+    "card": "Thunderous Velocipede",
+    "why": "Large Vehicle"
+   },
+   {
+    "card": "Oviya, Automech Artisan",
+    "why": "Vehicle synergy"
+   },
+   {
+    "card": "Rocketeer Boostbuggy",
+    "why": "Cheap Vehicle"
+   },
+   {
+    "card": "Weatherlight",
+    "why": "Legendary Vehicle"
+   },
+   {
+    "card": "Aggravated Assault",
+    "why": "Extra combat engine"
+   }
+  ],
+  "combos": [
+   "Aggravated Assault + a Vehicle crewed by Balthier and Fran: repeated combats (Aggravated Assault is outside FF)"
+  ],
+  "strengths": [
+   "Vehicles become hard to remove",
+   "Extra combat for explosive turns",
+   "Good Gruul mana in FF"
+  ],
+  "weaknesses": [
+   "Only three colorless Vehicles in the FF pool",
+   "Removal on the commander hurts the engine",
+   "Extra combats cost extra mana"
+  ],
+  "tips": [
+   "Crew with Balthier and Fran only when you will pay for the extra combat",
+   "Play Vehicles early to win the race",
+   "Use vigilance to hold back blockers"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Banon, the Returners' Leader",
+  "tagline": "A rebel who loots on attack and recasts creatures from the graveyard.",
+  "archetype": "Boros discard recursion",
+  "overview": "Banon, the Returners' Leader is a 1/3 for {R}{W} that lets you cast one creature spell each turn from among cards put into your graveyard from somewhere other than the battlefield that turn, and lets you loot by paying {1} and discarding a card when you attack.\n\nThe engine is discard-based: discard a creature to the loot or to a spell like Big Score or Laughing Mad, then immediately cast it. In the FF pool, Anger, Sabin, Cyan, Mog and General Leo Cristophe pay off discard and graveyard play, while Gau, Feral Youth and Sun Titan reward graveyard recursion. Big Score and Sunscorched Divide provide fuel and fixing.\n\nThis deck is a Boros midrange list that turns excess cards into creatures. Over several turns Banon builds a hand-to-board advantage and then swings with a growing team. It is a medium-low power commander, but it has plenty of fun interactions with discard-based cards.",
+  "synergies": [
+   "graveyard",
+   "draw",
+   "legends"
+  ],
+  "keyFFCards": [
+   "Banon, the Returners' Leader",
+   "Gau, Feral Youth",
+   "Joshua, Phoenix's Dominant",
+   "Anger",
+   "Sun Titan",
+   "Cyan, Vengeful Samurai",
+   "Millikin",
+   "Big Score",
+   "Sunscorched Divide",
+   "Mog, Moogle Warrior",
+   "General Leo Cristophe",
+   "Sabin, Master Monk",
+   "Laughing Mad",
+   "Unfinished Business",
+   "Snort",
+   "Summon: G.F. Ifrit"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Monument to Endurance",
+    "why": "Discard payoff"
+   },
+   {
+    "card": "Faithless Looting",
+    "why": "Cheap discard"
+   },
+   {
+    "card": "Hardened Academic",
+    "why": "Discard synergy"
+   },
+   {
+    "card": "Inti, Seneschal of the Sun",
+    "why": "Discard and counters"
+   },
+   {
+    "card": "Magmakin Artillerist",
+    "why": "Strong Boros creature"
+   },
+   {
+    "card": "Underworld Breach + Wheel of Fortune",
+    "why": "Known combo"
+   }
+  ],
+  "combos": [
+   "Banon + Big Score: discard a creature, then cast it from the graveyard (all FF-pool)"
+  ],
+  "strengths": [
+   "Value engine from your hand",
+   "Good with discard-based FF cards",
+   "Cheap commander"
+  ],
+  "weaknesses": [
+   "Needs the right cards to discard",
+   "Low raw power",
+   "Little protection"
+  ],
+  "tips": [
+   "Discard your most expensive creatures first",
+   "Use the attack loot every turn",
+   "Keep Big Score for a big creature"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Barret Wallace",
+  "tagline": "A Rebel who fires directly at opponents based on equipped creatures.",
+  "archetype": "Equipment burn",
+  "overview": "Barret Wallace is a 4/4 reach for {3}{R} that deals damage to the defending player equal to the number of equipped creatures you control every time he attacks. In a deck full of cheap equipment and tokens, that adds up to a surprising amount of reach.\n\nThe deck is mono-red equipment with token makers. In the FF pool, the Job Select Equipment (Red Mage's Rapier, Warrior's Sword, Monk's Fist, Samurai's Katana) give you an equipped Hero token each, which counts as an equipped creature. Firion, Wild Rose Warrior copies equipment, Gilgamesh digs for Equipment and Item Shopkeep gives menace to equipped creatures. Judgment Bolt scales with Equipment count.\n\nA game with Barret is about presenting several equipped bodies and then attacking to deal heavy damage. Because Barret himself deals damage even if blocked, he is a consistent threat. He is weak against sweepers, though, so keep a few ways to recover.",
+  "synergies": [
+   "equipment",
+   "tokens",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Barret Wallace",
+   "Red Mage's Rapier",
+   "Freya Crescent",
+   "Warrior's Sword",
+   "Monk's Fist",
+   "Samurai's Katana",
+   "Gilgamesh, Master-at-Arms",
+   "Firion, Wild Rose Warrior",
+   "Raubahn, Bull of Ala Mhigo",
+   "Item Shopkeep",
+   "Judgment Bolt",
+   "Lightning Greaves",
+   "Skullclamp",
+   "Armory Automaton",
+   "Lion Heart",
+   "Hero's Blade"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Barbed Batterfist",
+    "why": "Equipment for the shell"
+   },
+   {
+    "card": "Hexgold Halberd",
+    "why": "Equipment for the shell"
+   },
+   {
+    "card": "Bladegraft Aspirant",
+    "why": "Equipment synergy"
+   },
+   {
+    "card": "Headsplitter",
+    "why": "Equipment with reach"
+   },
+   {
+    "card": "Flayer Husk",
+    "why": "Cheap Equipment"
+   },
+   {
+    "card": "Helm of the Host + Godo, Bandit Warlord",
+    "why": "Known equipment combo"
+   }
+  ],
+  "combos": [
+   "Godo, Bandit Warlord + Helm of the Host: a known combo (Godo is FF-pool; Helm is not)"
+  ],
+  "strengths": [
+   "Consistent reach damage",
+   "Plenty of cheap Equipment in FF",
+   "Hard to block"
+  ],
+  "weaknesses": [
+   "Dies to wipes",
+   "Needs equipment count",
+   "Single-target Equipment risk"
+  ],
+  "tips": [
+   "Make equipped tokens before attacking",
+   "Play cheap Equipment for Hero tokens",
+   "Keep Lightning Greaves for protection"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Barret, Avalanche Leader",
+  "tagline": "Equipment makes Rebels and then equips them for free.",
+  "archetype": "Gruul equipment tokens",
+  "overview": "Barret, Avalanche Leader is a 4/4 reach for {2}{R}{G} that creates a 2/2 Rebel token whenever an Equipment enters under your control and attaches a free Equipment to a Rebel at the beginning of combat. It is a perfect engine for equipment decks, because each piece of gear gives you a body and a free attachment.\n\nIn the FF pool, you have Job Select Equipment, Colossus Hammer, Buster Sword, Sword of the Animist and Wrecking Ball Arm. Firion, Wild Rose Warrior copies equipment (and each copy enters, making a Rebel), Red XIII, Proud Warrior returns Equipment and Barret Wallace is a second Rebel. Professor Hojo and Gilgamesh add card flow.\n\nThe game plan is to deploy cheap Equipment, create a stream of Rebels, and attach the strongest gear to a different Rebel each turn. This quickly turns into a wide, well-equipped board. Weaknesses include sweepers and artifact removal, and a lack of protection in Gruul.",
+  "synergies": [
+   "equipment",
+   "tokens",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Barret, Avalanche Leader",
+   "Firion, Wild Rose Warrior",
+   "Colossus Hammer",
+   "Red XIII, Proud Warrior",
+   "Wrecking Ball Arm",
+   "Gilgamesh, Master-at-Arms",
+   "Barret Wallace",
+   "Professor Hojo",
+   "Sword of the Animist",
+   "Conformer Shuriken",
+   "Buster Sword",
+   "Armory Automaton",
+   "Lightning Greaves",
+   "Monk's Fist",
+   "Warrior's Sword",
+   "Samurai's Katana",
+   "Skullclamp"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Bloodforged Battle-Axe",
+    "why": "Cheap Equipment that makes a Rebel"
+   },
+   {
+    "card": "Chishiro, the Shattered Blade",
+    "why": "Strong equipment synergy"
+   },
+   {
+    "card": "Adaptive Omnitool",
+    "why": "Equipment for the shell"
+   },
+   {
+    "card": "Goldwardens' Gambit",
+    "why": "Token-making support"
+   },
+   {
+    "card": "Masterwork of Ingenuity",
+    "why": "Equipment copy"
+   },
+   {
+    "card": "Blacksmith's Talent",
+    "why": "Equipment synergy"
+   }
+  ],
+  "combos": [
+   "Barret + Firion + any Equipment: two Rebels per Equipment drop (all FF-pool)",
+   "Helm of the Host + Godo: known equipment combo (outside FF)"
+  ],
+  "strengths": [
+   "Token and attachment engine",
+   "Great Equipment support",
+   "Reach and decent stats"
+  ],
+  "weaknesses": [
+   "Weak to sweepers",
+   "Dies to removal",
+   "Needs equipment drops"
+  ],
+  "tips": [
+   "Cast Equipment precombat",
+   "Attach the biggest gear to the best Rebel",
+   "Use Firion to double Rebel tokens"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Bartz and Boko",
+  "tagline": "A Chocobo-and-hero team that eats creatures with its Birds.",
+  "archetype": "Bird tribal ramp",
+  "overview": "Bartz and Boko is a 4/3 for {3}{G}{G} with affinity for Birds, and when it enters each other Bird you control deals damage equal to its power to a target creature an opponent controls. It is a one-sided fight spell on legs.\n\nThe EDHREC community builds this as a Bird tribal deck with landfall. The FF pool has plenty of Birds: Sazh's Chocobo, Summon: Fat Chocobo, Sidequest: Raise a Chocobo, Gysahl Greens, Chocobo Racetrack, Traveling Chocobo and Birds of Paradise. Sazh Katzroy fetches Birds and counters while Chocobo Kick and Chocobo Camp provide value. Because each Bird token grows with landfall, the board becomes huge quickly.\n\nThe usual game plan is to ramp with Birds, play Bartz and Boko as cheaply as possible to kill an opposing creature, and win with a board of trampling landfall Birds. Weaknesses are sweepers, Torpor Orb-like effects and reliance on a specific creature type.",
+  "synergies": [
+   "moogles",
+   "counters",
+   "ramp"
+  ],
+  "keyFFCards": [
+   "Bartz and Boko",
+   "Sazh's Chocobo",
+   "Summon: Fat Chocobo",
+   "Sidequest: Raise a Chocobo",
+   "Chocobo Racetrack",
+   "Traveling Chocobo",
+   "Sazh Katzroy",
+   "Gysahl Greens",
+   "Chocobo Kick",
+   "Chocobo Camp",
+   "Birds of Paradise",
+   "Cultivate",
+   "Nature's Lore",
+   "Path of Discovery",
+   "Tireless Tracker"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Owlbear Cub",
+    "why": "Cheap creature that provides power"
+   },
+   {
+    "card": "Owlbear",
+    "why": "A larger body"
+   },
+   {
+    "card": "Gilded Goose",
+    "why": "Mana Bird that reduces cost"
+   },
+   {
+    "card": "Bloodline Pretender",
+    "why": "Changelings count as Birds"
+   },
+   {
+    "card": "Realmwalker",
+    "why": "Changeling that finds creatures"
+   },
+   {
+    "card": "Metallic Mimic",
+    "why": "Chooses Bird as a type"
+   }
+  ],
+  "combos": [
+   "Springheart Nantuko + Tireless Provisioner: landfall combo (outside FF)"
+  ],
+  "strengths": [
+   "Cheap and removal-heavy",
+   "Excellent Bird support in FF",
+   "Fast mana from Birds"
+  ],
+  "weaknesses": [
+   "Fragile Birds die to wipes",
+   "Few support cards outside the Bird theme",
+   "Needs to be cast with affinity"
+  ],
+  "tips": [
+   "Play Birds first to reduce Bartz's cost",
+   "Save Bartz and Boko for a good removal target",
+   "Use landfall to boost Bird power before the ETB"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Beatrix, Loyal General",
+  "tagline": "A six-mana general who equips for free every combat.",
+  "archetype": "Equipment voltron",
+  "overview": "Beatrix, Loyal General is a 4/4 vigilance for {4}{W}{W} that attaches any number of your Equipment to a target creature at the beginning of combat on your turn. That means you only need to pay for Equipment, never for equip costs, which makes expensive gear like Colossus Hammer very realistic.\n\nThe deck is a classic mono-white equipment deck. In the FF pool, Colossus Hammer, Ultima Weapon, Buster Sword and Genji Glove give power and utility, Dispatch taps a blocker (and exiles it with metalcraft), while Puresteel Paladin and Sram provide card draw. Danitha Capashen, Paragon and Adelbert Steiner add power and Cid, Freeflier Pilot lowers costs.\n\nA game plays out as: set up cheap Equipment and creatures, drop Beatrix at six mana, and then attach all your gear to your best threat for a lethal swing. The commander is expensive and you will often play without her, so build the deck to function with or without.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "Beatrix, Loyal General",
+   "Colossus Hammer",
+   "Puresteel Paladin",
+   "Adelbert Steiner",
+   "Sram, Senior Edificer",
+   "Danitha Capashen, Paragon",
+   "Genji Glove",
+   "Ultima Weapon",
+   "Dispatch",
+   "Buster Sword",
+   "Cid, Freeflier Pilot",
+   "Hero's Blade",
+   "Armory Automaton",
+   "Wrecking Ball Arm",
+   "Skullclamp",
+   "Lightning Greaves",
+   "Swiftfoot Boots"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Blackblade Reforged",
+    "why": "Huge pump"
+   },
+   {
+    "card": "Open the Armory",
+    "why": "Tutors Equipment"
+   },
+   {
+    "card": "Stoneforge Mystic",
+    "why": "Fetches Equipment"
+   },
+   {
+    "card": "Steelshaper's Gift",
+    "why": "Tutors Equipment"
+   },
+   {
+    "card": "Basilisk Collar",
+    "why": "Cheap deathtouch Equipment"
+   },
+   {
+    "card": "Sword of Feast and Famine",
+    "why": "Powerful Equipment"
+   }
+  ],
+  "combos": [
+   "Beatrix + Colossus Hammer: attach the Hammer for free each combat (all FF-pool)"
+  ],
+  "strengths": [
+   "Free equipment attachments",
+   "Great Equipment package",
+   "Vigilance makes her a good blocker"
+  ],
+  "weaknesses": [
+   "Six mana is expensive",
+   "Dies to removal",
+   "Artifact removal hurts"
+  ],
+  "tips": [
+   "Cast Equipment before Beatrix",
+   "Attach everything to a hexproof creature",
+   "Use Dispatch to remove blockers"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Black Waltz No. 3",
+  "tagline": "A deathtouch flier that burns the table every time you cast a spell.",
+  "archetype": "Rakdos spellslinger burn",
+  "overview": "Black Waltz No. 3 is a 2/2 flying deathtouch for {2}{B}{R} that deals 2 damage to each opponent whenever you cast a noncreature spell. In a four-player game that is 6 damage per spell, so a short chain of cheap spells can close the game in a single turn.\n\nThe EDHREC deck techs build it as a spellslinger burn deck. In the FF pool, the Black Mage Wizards add extra pings: Mysidian Elder, Cornered by Black Mages, Circle of Power, Vivi's Persistence and Black Mage's Rod all produce spell-triggered damage. Lightning Bolt, Night's Whisper and Transpose are excellent cheap spells, while Kuja, Queen Brahne and Lindblum, Industrial Regency add more value.\n\nA typical game: play cheap rocks and spells, land Black Waltz No. 3, then chain spells to deal huge damage. Since he has flying and deathtouch he also blocks well. The deck is a bit fragile to removal, but each noncreature spell helps replace losses, and Wizard tokens give redundancy.",
+  "synergies": [
+   "spellslinger",
+   "wizards",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Black Waltz No. 3",
+   "Black Mage's Rod",
+   "Cornered by Black Mages",
+   "Kuja, Genome Sorcerer",
+   "Circle of Power",
+   "Lindblum, Industrial Regency",
+   "Transpose",
+   "Lightning Bolt",
+   "Queen Brahne",
+   "Mysidian Elder",
+   "Night's Whisper",
+   "Vivi's Persistence",
+   "Light Up the Stage",
+   "Thunder Magic",
+   "Fire Magic",
+   "Sol Ring",
+   "Talisman of Indulgence"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Guttersnipe",
+    "why": "Extra damage per spell"
+   },
+   {
+    "card": "Coruscation Mage",
+    "why": "Pings per noncreature spell"
+   },
+   {
+    "card": "Firebrand Archer",
+    "why": "Pings per noncreature spell"
+   },
+   {
+    "card": "Harmonic Prodigy",
+    "why": "Triggers twice"
+   },
+   {
+    "card": "Kessig Flamebreather",
+    "why": "Damage on casting"
+   },
+   {
+    "card": "Storm-Kiln Artist",
+    "why": "Treasure and pings"
+   }
+  ],
+  "combos": [
+   "Black Waltz + Wizard tokens (Mysidian Elder, Circle of Power, Cornered by Black Mages): all stack with each spell (FF-pool)"
+  ],
+  "strengths": [
+   "Explosive burn from cheap spells",
+   "Wizard token support in FF",
+   "Flying and deathtouch body"
+  ],
+  "weaknesses": [
+   "Dies to removal",
+   "Needs many noncreature spells",
+   "Weak against lifegain"
+  ],
+  "tips": [
+   "Cast a Wizard token maker before your key spells",
+   "Keep cheap spells for lethal",
+   "Use the commander as a deathtouch blocker"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Bruse Tarl, Boorish Herder",
+  "tagline": "A partner who grants double strike and lifelink to your best creature.",
+  "archetype": "Boros partner voltron",
+  "overview": "Bruse Tarl, Boorish Herder is a 3/3 for {2}{R}{W} with Partner. Whenever he enters or attacks, target creature you control gains double strike and lifelink until end of turn. Paired with another partner commander, he is a flexible way to turn a single big threat into a lifelinking double-strike attacker.\n\nThe deck is built around Equipment and a big single threat. In the FF pool, Danitha Capashen, Paragon, Sram and Puresteel Paladin give equipment value, while Colossus Hammer, Buster Sword, Freya Crescent and Raubahn, Bull of Ala Mhigo give pressure. Bastion Protector protects commanders, and Crystal Fragments adds extra Equipment value.\n\nGames revolve around turning one creature into a monster each turn. Double strike and lifelink double the value of every point of Equipment bonus, so heavy gear is a great fit. The commander is small and EDHREC has very little data, so treat the shell as flexible and choose your partner for card draw or protection.",
+  "synergies": [
+   "voltron",
+   "equipment",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Bruse Tarl, Boorish Herder",
+   "Danitha Capashen, Paragon",
+   "Genji Glove",
+   "Sram, Senior Edificer",
+   "Firion, Wild Rose Warrior",
+   "Puresteel Paladin",
+   "Bastion Protector",
+   "Crystal Fragments",
+   "Freya Crescent",
+   "Raubahn, Bull of Ala Mhigo",
+   "Commander's Sphere",
+   "Colossus Hammer",
+   "Buster Sword",
+   "Lightning Greaves",
+   "Swiftfoot Boots",
+   "Vincent, Vengeful Atoner"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Charge the Sanctum",
+    "why": "Fits Boros tricks"
+   },
+   {
+    "card": "Surgical Precision",
+    "why": "Support"
+   },
+   {
+    "card": "Room of Refuge",
+    "why": "Boros utility"
+   },
+   {
+    "card": "Medic's Kitesail",
+    "why": "Equipment support"
+   },
+   {
+    "card": "Artifist Acumen",
+    "why": "Draw support"
+   },
+   {
+    "card": "Gandalf, Spark Starter",
+    "why": "Boros synergy"
+   }
+  ],
+  "combos": [
+   "Bruse Tarl + Colossus Hammer (both FF-pool): double strike and lifelink on a +10/+10 creature"
+  ],
+  "strengths": [
+   "Flexible partner",
+   "Double strike with Equipment is scary",
+   "Lifelink helps survive"
+  ],
+  "weaknesses": [
+   "Little data",
+   "Small body",
+   "Partner choice matters"
+  ],
+  "tips": [
+   "Choose a second partner that gives card draw",
+   "Equip the creature that gets double strike",
+   "Attack with Bruse to retrigger"
+  ],
+  "power": 3,
+  "pairs": "Partner (can be paired with any other partner commander)."
+ },
+ {
+  "name": "Bugenhagen, Wise Elder",
+  "tagline": "A mana dork that draws cards when your creatures are huge.",
+  "archetype": "Green ramp stompy",
+  "overview": "Bugenhagen, Wise Elder is a 1/3 reach for {1}{G} that taps for mana of any color and draws a card at upkeep if you control a creature with power 7 or greater. He is a ramp and card-draw engine rolled into a cheap body.\n\nThe deck is mono-green big stuff. In the FF pool, Jumbo Cactuar, Coliseum Behemoth, Primeval Titan and Gran Pulse Ochu are your big bodies, while Reach the Horizon, Bonders' Enclave and Zanarkand, Ancient Metropolis fix mana. Lifestream's Blessing draws cards based on your biggest creature and Bane of Progress is a flexible answer to artifacts and enchantments.\n\nThe plan is to ramp quickly, drop a large creature, and keep a steady card flow. Bugenhagen himself is a cheap mana creature and thus a great turn-two play. Green lacks sweeper protection, but big creatures and reach keep you safe from many threats.",
+  "synergies": [
+   "ramp",
+   "big-mana",
+   "draw"
+  ],
+  "keyFFCards": [
+   "Bugenhagen, Wise Elder",
+   "Reach the Horizon",
+   "Coliseum Behemoth",
+   "Bonders' Enclave",
+   "Bane of Progress",
+   "Scavenger Grounds",
+   "Lifestream's Blessing",
+   "Zanarkand, Ancient Metropolis",
+   "Ash Barrens",
+   "Eden, Seat of the Sanctum",
+   "Demolition Field",
+   "Jumbo Cactuar",
+   "Primeval Titan",
+   "Cultivate",
+   "Nyxbloom Ancient",
+   "Gran Pulse Ochu",
+   "Birds of Paradise"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Migration Path",
+    "why": "Ramp spell"
+   },
+   {
+    "card": "Map the Frontier",
+    "why": "Ramp spell"
+   },
+   {
+    "card": "Vastwood Surge",
+    "why": "Large pump"
+   },
+   {
+    "card": "Explosive Vegetation",
+    "why": "Ramp"
+   },
+   {
+    "card": "Encroaching Dragonstorm",
+    "why": "Ramp"
+   },
+   {
+    "card": "Kogla, the Titan Ape + Karametra's Acolyte",
+    "why": "Known combination"
+   }
+  ],
+  "combos": [],
+  "strengths": [
+   "Early mana and card advantage",
+   "Large green creatures",
+   "Cheap commander"
+  ],
+  "weaknesses": [
+   "Low card quality outside green",
+   "Fragile body",
+   "No combos"
+  ],
+  "tips": [
+   "Play Bugenhagen on turn two",
+   "Play 7+ power creatures to draw each turn",
+   "Hold ramp for late game"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Cait Sith, Fortune Teller",
+  "tagline": "Slot machine commander: exile the top card, play it, and pump a creature.",
+  "archetype": "Red impulse chaos",
+  "overview": "Cait Sith, Fortune Teller is a 3/3 artifact creature for {3}{R} that, at the beginning of combat, scries 1 and exiles the top card, which you may play this turn, then gives a creature +X/+0 where X is that card's mana value. He is a gambling engine that turns every turn into impulse draw.\n\nThe deck is a red good-stuff list with a stack of high mana value cards and chaos effects. In the FF pool, Combustible Gearhulk, Umaro, Raging Yeti, Triple Triad and The Gold Saucer create random value, while Vincent, Vengeful Atoner and Professional Face-Breaker grow with pressure. The Fire Crystal reduces costs and gives haste, and Ultimate Magic: Meteor sweeps the board.\n\nTypical games revolve around hitting big cards for an enormous pump or free card advantage. The deck has no real consistency, but is entertaining and can deal a lot of damage. A high curve makes Cait Sith's pump more explosive.",
+  "synergies": [
+   "spellslinger",
+   "treasure",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Cait Sith, Fortune Teller",
+   "Triple Triad",
+   "Combustible Gearhulk",
+   "Umaro, Raging Yeti",
+   "The Fire Crystal",
+   "Vincent, Vengeful Atoner",
+   "Rogue's Passage",
+   "The Gold Saucer",
+   "Professional Face-Breaker",
+   "Ultimate Magic: Meteor",
+   "Strago and Relm",
+   "Big Score",
+   "Hill Gigas",
+   "Furious Rise",
+   "Sol Ring",
+   "Ancient Copper Dragon"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Charred Foyer // Warped Space",
+    "why": "Impulse synergy"
+   },
+   {
+    "card": "Laelia, the Blade Reforged",
+    "why": "Exile-based growth"
+   },
+   {
+    "card": "Etali, Primal Storm",
+    "why": "Chaos"
+   },
+   {
+    "card": "Wild-Magic Sorcerer",
+    "why": "Cast from exile"
+   },
+   {
+    "card": "Party Thrasher",
+    "why": "Impulse draw"
+   },
+   {
+    "card": "Passionate Archaeologist",
+    "why": "Impulse and Treasure"
+   }
+  ],
+  "combos": [
+   "Blightsteel Colossus + Chandra's Ignition: the known high-mana pump combination (outside FF)"
+  ],
+  "strengths": [
+   "Constant card advantage",
+   "Strong pump potential",
+   "Great chaos pool"
+  ],
+  "weaknesses": [
+   "High variance",
+   "Dies easily",
+   "Little protection"
+  ],
+  "tips": [
+   "Check your hand before the trigger",
+   "Keep mana open to play the exiled card",
+   "Aim to pump an evasive creature"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Captain Lannery Storm",
+  "tagline": "A pirate who loots Treasures and strikes with haste.",
+  "archetype": "Treasure aggro",
+  "overview": "Captain Lannery Storm is a 2/2 haste for {2}{R} that creates a Treasure when she attacks and gets +1/+0 whenever you sacrifice a Treasure. She is an aggressive start with a built-in mana engine, and a favorite pick for mono-red Treasure decks.\n\nThe deck is a mono-red Treasure aggro list. In the FF pool, Big Score, Professional Face-Breaker, Ragavan, Nimble Pilferer, Vaan, Street Thief and Prompto Argentum are great Treasure sources, while Hellkite Tyrant and Ancient Copper Dragon provide massive payoffs. Inspiring Statuary and Red Mage's Rapier add support, and Rogue's Passage gets the last points of damage through.\n\nThe plan is to curve out into Lannery, make a Treasure every turn, and use the extra mana to cast big spells and keep swinging. She dies easily, but you get value as soon as she attacks. The deck can win quickly through direct damage, a couple of Dragons, or by stealing the table's artifacts with Hellkite Tyrant. It lacks card draw outside impulse effects, so protect your hand size.",
+  "synergies": [
+   "treasure",
+   "aggro",
+   "tokens"
+  ],
+  "keyFFCards": [
+   "Captain Lannery Storm",
+   "Big Score",
+   "Professional Face-Breaker",
+   "Ragavan, Nimble Pilferer",
+   "Rogue's Passage",
+   "Hellkite Tyrant",
+   "Ancient Copper Dragon",
+   "Vaan, Street Thief",
+   "Inspiring Statuary",
+   "Prompto Argentum",
+   "Red Mage's Rapier",
+   "Magic Pot",
+   "The Fire Crystal",
+   "Sol Ring",
+   "Blitzball",
+   "Lightning Bolt"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Diamond Pick-Axe",
+    "why": "Treasure support"
+   },
+   {
+    "card": "Breeches, Eager Pillager",
+    "why": "Pirate synergy"
+   },
+   {
+    "card": "Swashbuckler Extraordinaire",
+    "why": "Treasure sacrifice"
+   },
+   {
+    "card": "Xorn",
+    "why": "Treasure doubling"
+   },
+   {
+    "card": "Sticky Fingers",
+    "why": "Treasure engine"
+   },
+   {
+    "card": "The Reaver Cleaver + Aggravated Assault",
+    "why": "Known combo"
+   }
+  ],
+  "combos": [
+   "Aggravated Assault + The Reaver Cleaver: infinite combat/Treasure (outside FF)"
+  ],
+  "strengths": [
+   "Aggressive and cheap",
+   "Massive Treasure mana",
+   "Great red payoffs"
+  ],
+  "weaknesses": [
+   "Small body",
+   "No card draw",
+   "Weak to removal"
+  ],
+  "tips": [
+   "Attack every turn to make Treasure",
+   "Sacrifice Treasure at the right time for pump",
+   "Use Rogue's Passage when blockers are an issue"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Cecil, Dark Knight // Cecil, Redeemed Paladin",
+  "tagline": "Self-damage into a redemption arc: a double-faced Orzhov knight.",
+  "archetype": "Orzhov self-damage lifegain",
+  "overview": "Cecil, Dark Knight is a 2/3 deathtouch one-drop for {B}. Whenever he deals damage, you lose that much life, and if your life total is half your starting life or less, he untaps and transforms into Cecil, Redeemed Paladin, a lifelinking creature that gives indestructible to other attackers.\n\nIn practice, you need to fall to 20 life (in a 40-life game) to transform. The deck plays self-damage and lifegain together. In the FF pool, Dark Confidant, K'rrik, Son of Yawgmoth and Kain, Traitorous Dragoon cost life quickly, while Rosa, Resolute White Mage, Aerith Gainsborough and The Wind Crystal turn lifegain into counters. Dark Knight's Greatsword and Bastion Protector add support, and Squall, SeeD Mercenary recurs cheap permanents.\n\nGames focus on dropping Cecil on turn one, attacking and trading, and transforming to a lifelink paladin when your life is low enough. The deck is risky because of the life loss, and the two-faced setup is unforgiving.",
+  "synergies": [
+   "lifegain",
+   "aggro",
+   "soldiers"
+  ],
+  "keyFFCards": [
+   "Cecil, Dark Knight",
+   "Dark Confidant",
+   "Kain, Traitorous Dragoon",
+   "K'rrik, Son of Yawgmoth",
+   "Rosa, Resolute White Mage",
+   "Dion, Bahamut's Dominant",
+   "Aerith Gainsborough",
+   "The Wind Crystal",
+   "Squall, SeeD Mercenary",
+   "Dark Knight's Greatsword",
+   "Bastion Protector",
+   "Night's Whisper",
+   "Circle of Power",
+   "Sephiroth's Intervention",
+   "Vindicate",
+   "Talisman of Hierarchy"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Pact Weapon",
+    "why": "Equipment with life loss"
+   },
+   {
+    "card": "Feed the Swarm",
+    "why": "Removal that costs life"
+   },
+   {
+    "card": "Children of Korlis",
+    "why": "Lifegain"
+   },
+   {
+    "card": "Darkstar Augur",
+    "why": "Life payment"
+   },
+   {
+    "card": "General's Enforcer",
+    "why": "Orzhov body"
+   },
+   {
+    "card": "Unspeakable Symbol",
+    "why": "Life payment for counters"
+   }
+  ],
+  "combos": [
+   "Cecil + Dark Confidant: reveal damage drives you to half life (both FF-pool)",
+   "Vito, Thorn of the Dusk Rose + Bloodthirsty Conqueror: drain combo (outside FF)"
+  ],
+  "strengths": [
+   "Cheap and resilient",
+   "Two-faced power spike",
+   "Drain and lifelink"
+  ],
+  "weaknesses": [
+   "Life loss can backfire",
+   "Dies easily before transform",
+   "Needs support to transform"
+  ],
+  "tips": [
+   "Use Dark Confidant to reach the half-life threshold",
+   "Keep removal to protect Cecil",
+   "Recast quickly after removal"
+  ],
+  "power": 5,
+  "pairs": "Back face: Cecil, Redeemed Paladin (lifelink, other attackers become indestructible)."
+ },
+ {
+  "name": "Celes, Rune Knight",
+  "tagline": "Mardu reanimator with a persist engine that wins out of nowhere.",
+  "archetype": "Mardu reanimator combo",
+  "overview": "Celes, Rune Knight is a 4/4 for {1}{R}{W}{B} that rummages when it enters and puts a +1/+1 counter on each creature you control whenever creatures enter from the graveyard. It is the most-played Mardu commander and a staple of reanimator and combo decks.\n\nThe known power of Celes comes from persist creatures: with +1/+1 counters, Murderous Redcap or Putrid Goblin return each time they die, and with a sacrifice outlet you get infinite damage, mana or drain. These pieces are outside the FF pool. In FF-only builds, Celes plays as a reanimator list: Reanimate, Priest of Fell Rites, Anger, Dark Ritual, Stitch Together, Diabolic Intent and Stitcher's Supplier fill your graveyard and return the best creature. Terra, Herald of Hope gives repeatable recursion and Sun Titan is a strong body.\n\nA typical game is about a fast start: discard big creatures, reanimate them, grow the team with counters, and win by damage. Celes herself is just a 4/4 and the deck is vulnerable to graveyard hate, but even without the persist combos, it has plenty of power and consistency.",
+  "synergies": [
+   "graveyard",
+   "counters",
+   "aristocrats"
+  ],
+  "keyFFCards": [
+   "Celes, Rune Knight",
+   "Reanimate",
+   "Priest of Fell Rites",
+   "Terra, Herald of Hope",
+   "Stitch Together",
+   "Anger",
+   "Dark Ritual",
+   "Stitcher's Supplier",
+   "Talisman of Indulgence",
+   "Sun Titan",
+   "Diabolic Intent",
+   "Evil Reawakened",
+   "Unfinished Business",
+   "Rise of the Dark Realms",
+   "Syr Konrad, the Grim",
+   "Ruinous Ultimatum",
+   "Nomad Outpost"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Murderous Redcap",
+    "why": "Persist infinite with Celes"
+   },
+   {
+    "card": "Putrid Goblin",
+    "why": "Persist infinite with Celes"
+   },
+   {
+    "card": "Ephemerate",
+    "why": "Reanimation synergy"
+   },
+   {
+    "card": "Animate Dead",
+    "why": "Cheap reanimation"
+   },
+   {
+    "card": "Sevinne's Reclamation",
+    "why": "Recursion"
+   },
+   {
+    "card": "Lesser Masticore",
+    "why": "Persist with damage"
+   }
+  ],
+  "combos": [
+   "Murderous Redcap + Celes + a sacrifice outlet: infinite damage (outside FF)",
+   "Celes + Goblin Bombardment + persist creature: infinite (outside FF)",
+   "Priest of Fell Rites + Celes: FF-only value loop of reanimating each turn"
+  ],
+  "strengths": [
+   "Fast reanimation with strong mana",
+   "Counters on each entering creature",
+   "Highly flexible deck shell"
+  ],
+  "weaknesses": [
+   "Three-color mana",
+   "Graveyard hate hurts",
+   "FF-only lacks persist combos"
+  ],
+  "tips": [
+   "Cast Celes to loot and set up the graveyard",
+   "Pair with a sacrifice outlet",
+   "Keep a protective spell for the reanimation turn"
+  ],
+  "power": 7
+ },
+ {
+  "name": "Choco, Seeker of Paradise",
+  "tagline": "Birds attack, lands appear, and your library gets dug.",
+  "archetype": "Bant Birds landfall",
+  "overview": "Choco, Seeker of Paradise is a 3/5 Bird for {1}{G}{W}{U} that digs through your library whenever Birds attack, putting a card in hand and lands onto the battlefield, and gets +1/+0 for each landfall. She is the most popular Final Fantasy Bird commander, with over 21,000 decks.\n\nThe community builds her as Bird tribal with landfall. Mana creatures like Birds of Paradise are standard, and the FF pool gives you Sazh's Chocobo, Chocobo Racetrack, Traveling Chocobo, Summon: Fat Chocobo, Sidequest: Raise a Chocobo and Bartz and Boko. Sazh Katzroy fetches Birds and basics, and Ambrosia Whiteheart provides flash value. Attack first, then play lands after declaring attackers for maximum landfall.\n\nThe deck is a mid-range ramp deck that makes a swarm of Birds, digs for lands each turn and finishes with fliers. Her recast cost makes removal a concern, and sweepers or Torpor Orb are real threats. Keep protection and Command Beacon available.",
+  "synergies": [
+   "moogles",
+   "flying",
+   "towns"
+  ],
+  "keyFFCards": [
+   "Choco, Seeker of Paradise",
+   "Sazh's Chocobo",
+   "Chocobo Racetrack",
+   "Bartz and Boko",
+   "Sidequest: Raise a Chocobo",
+   "Traveling Chocobo",
+   "Ambrosia Whiteheart",
+   "Summon: Fat Chocobo",
+   "Sazh Katzroy",
+   "Chocobo Kick",
+   "Chocobo Camp",
+   "Birds of Paradise",
+   "Gysahl Greens",
+   "Ishai, Ojutai Dragonspeaker",
+   "Yuna, Grand Summoner",
+   "Summon: Choco/Mog",
+   "Seaside Citadel"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Kastral, the Windcrested",
+    "why": "Bird tribal payoff"
+   },
+   {
+    "card": "Emeria Angel",
+    "why": "Makes Birds on landfall"
+   },
+   {
+    "card": "Murmuration",
+    "why": "Bird synergy"
+   },
+   {
+    "card": "Mockingbird",
+    "why": "Copy Birds"
+   },
+   {
+    "card": "Empyrean Eagle",
+    "why": "Anthem for Birds"
+   },
+   {
+    "card": "Springheart Nantuko + Tireless Provisioner",
+    "why": "Known landfall combo"
+   }
+  ],
+  "combos": [
+   "Springheart Nantuko + Lotus Cobra / Tireless Provisioner: landfall engine (outside FF)"
+  ],
+  "strengths": [
+   "Great attack-trigger engine",
+   "Wide Bird support",
+   "Fast ramp"
+  ],
+  "weaknesses": [
+   "Three colors",
+   "Weak to sweepers",
+   "Expensive to recast"
+  ],
+  "tips": [
+   "Play lands after declaring attackers",
+   "Keep Command Beacon for recursion",
+   "Build Bird count before attacking"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Cid, Freeflier Pilot",
+  "tagline": "A cheap pilot who makes your gear cheaper and recurs it.",
+  "archetype": "Equipment and vehicles",
+  "overview": "Cid, Freeflier Pilot is a 2/2 for {1}{W} that gains flying on your turn, makes your Equipment and Vehicle spells cost {1} less, and for {2} and a tap returns an Equipment or Vehicle card from your graveyard to your hand. He is a cheap enabler for gear decks and a reliable engine that keeps your best artifacts coming back.\n\nThe deck is a mono-white pile of gear. In the FF pool, Sram, Senior Edificer and Puresteel Paladin draw cards off your artifacts, while The Regalia, Smuggler's Copter and Adventurer's Airship are strong colorless Vehicles. From Father to Son tutors a Vehicle, Bronze Guardian and Ashe, Princess of Dalmasca add synergy, and Magitek Armor adds a Hero body. Heavy hitters like Colossus Hammer, Genji Glove and Ultima Weapon finish the job.\n\nThe usual plan is to play Cid early, discount your gear, and keep recurring it when it is destroyed or sacrificed. Each Equipment or Vehicle is cheaper, which accelerates your clock. Cid is a great source of consistency but is not a major threat himself, so you need a strong power piece to close games.",
+  "synergies": [
+   "equipment",
+   "vehicles",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "Cid, Freeflier Pilot",
+   "Sram, Senior Edificer",
+   "The Regalia",
+   "Dispatch",
+   "Smuggler's Copter",
+   "From Father to Son",
+   "Adventurer's Airship",
+   "Ashe, Princess of Dalmasca",
+   "Bronze Guardian",
+   "Magitek Armor",
+   "Puresteel Paladin",
+   "Colossus Hammer",
+   "Genji Glove",
+   "Buster Sword",
+   "Skullclamp",
+   "Ultima Weapon",
+   "Hero's Blade"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Parhelion II",
+    "why": "Big Vehicle"
+   },
+   {
+    "card": "Interface Ace",
+    "why": "Vehicle synergy"
+   },
+   {
+    "card": "Mech Hangar",
+    "why": "Vehicle land"
+   },
+   {
+    "card": "Weatherlight",
+    "why": "Vehicle"
+   },
+   {
+    "card": "Valor's Flagship",
+    "why": "Vehicle"
+   },
+   {
+    "card": "Salvation Engine",
+    "why": "Vehicle"
+   }
+  ],
+  "combos": [
+   "Sram + Cid: cheap Equipment and Vehicles draw cards (FF-pool)"
+  ],
+  "strengths": [
+   "Cheap and fast",
+   "Equipment and Vehicle discount",
+   "Recursion"
+  ],
+  "weaknesses": [
+   "Small body",
+   "Low raw power",
+   "Dies to removal"
+  ],
+  "tips": [
+   "Play Cid first",
+   "Use recursion to repeat ETBs",
+   "Attack in the air during your turn"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Cid, Timeless Artificer",
+  "tagline": "A Heroic Artificer whose copies are all allowed in the deck.",
+  "archetype": "Artificers and Heroes",
+  "overview": "Cid, Timeless Artificer is a 4/4 for {2}{W}{U} that gives artifact creatures and Heroes +1/+1 for each Artificer you control and each Artificer card in your graveyard. A deck can have any number of cards named Cid, Timeless Artificer, and it has cycling. This is a build-around commander for Artificers and Heroes.\n\nIn the FF pool, Heroes are plentiful: job-select Equipment (Machinist's Arsenal, Dragoon's Lance, Paladin's Arms, Thief's Knife, Astrologian's Planisphere, Sage's Nouliths, Blue Mage's Cane and White Mage's Staff) each create a Hero, and Champions from Beyond, Dragoon's Wyvern and Magitek Armor create more. Artificers include Urza, Lord High Artificer, Edgar, King of Figaro, Loran of the Third Path and Weapons Vendor.\n\nA typical plan is to fill the board with Heroes and Artificers, pump them with Cid, and win with a wide team. Cycling extra Cids fuels the graveyard count. The deck is vulnerable to sweepers but recovers well thanks to Cid's cycling.",
+  "synergies": [
+   "artifacts",
+   "tokens",
+   "equipment"
+  ],
+  "keyFFCards": [
+   "Cid, Timeless Artificer",
+   "Machinist's Arsenal",
+   "Dispatch",
+   "Champions from Beyond",
+   "Urza, Lord High Artificer",
+   "Path of Ancestry",
+   "Dragoon's Lance",
+   "Thief's Knife",
+   "Paladin's Arms",
+   "Ishgard, the Holy See",
+   "Edgar, King of Figaro",
+   "Weapons Vendor",
+   "Astrologian's Planisphere",
+   "Sage's Nouliths",
+   "Dragoon's Wyvern",
+   "Magitek Armor",
+   "Rook Turret",
+   "White Mage's Staff"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Sai, Master Thopterist",
+    "why": "Artifact token engine"
+   },
+   {
+    "card": "Etherium Sculptor",
+    "why": "Cost reducer"
+   },
+   {
+    "card": "Thopter Spy Network",
+    "why": "Artifact tokens"
+   },
+   {
+    "card": "Mirror Box",
+    "why": "Legendary protection"
+   },
+   {
+    "card": "Maskwood Nexus",
+    "why": "Changeling support"
+   },
+   {
+    "card": "Voyager Quickwelder",
+    "why": "Artifact synergy"
+   }
+  ],
+  "combos": [
+   "Cid + job-select Equipment: each Equipment makes a Hero that Cid pumps (all FF-pool)",
+   "Urza, Lord High Artificer + Sai + Drafna: artifact combo (outside FF)"
+  ],
+  "strengths": [
+   "Many Heroes in the FF pool",
+   "Duplicate commanders ensures consistency",
+   "Cycling reduces flood"
+  ],
+  "weaknesses": [
+   "Needs many Artificers",
+   "Vulnerable to wipes",
+   "Two-color commander"
+  ],
+  "tips": [
+   "Run multiple Cids to improve the pump",
+   "Use cycling to fuel the graveyard",
+   "Sequence Hero makers before attacks"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Clive, Ifrit's Dominant // Ifrit, Warden of Inferno",
+  "tagline": "Discard your hand, refill on devotion, and flip into a Saga demon.",
+  "archetype": "Mono-red devotion",
+  "overview": "Clive, Ifrit's Dominant is a 6-mana 5/5 for {4}{R}{R} that lets you discard your hand and draw cards equal to your devotion to red. Later, you can pay {4}{R}{R} to flip him into Ifrit, Warden of Inferno, a Saga that fights a creature and adds {R}{R}{R}{R} over two chapters before returning.\n\nThe deck is mono-red devotion with a wheel flavor. In the FF pool, Purphoros, God of the Forge, Anger, Professional Face-Breaker, Thought Vessel and Nibelheim Aflame fit well, while The Fire Crystal reduces costs and gives haste. Summon: G.F. Ifrit is both a red devotion piece and a rummager. Triple Triad, Big Score and Vandalblast fill out the list.\n\nThe game plan is to build devotion, play Clive for a refill, and flip him for extra value. EDHREC lists decks as spread between devotion and reanimator themes. Clive is slow but refuels the hand, making him a strong top-end for a mono-red deck.",
+  "synergies": [
+   "big-mana",
+   "graveyard",
+   "draw-punish"
+  ],
+  "keyFFCards": [
+   "Clive, Ifrit's Dominant",
+   "The Fire Crystal",
+   "Anger",
+   "Nibelheim Aflame",
+   "Triple Triad",
+   "Summon: G.F. Ifrit",
+   "Thought Vessel",
+   "Professional Face-Breaker",
+   "Chaos Warp",
+   "Vandalblast",
+   "Big Score",
+   "Purphoros, God of the Forge",
+   "Hill Gigas",
+   "Ultimate Magic: Meteor",
+   "Snort",
+   "Sol Ring",
+   "Mega Flare"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Fanatic of Mogis",
+    "why": "Devotion damage"
+   },
+   {
+    "card": "Glint-Horn Buccaneer",
+    "why": "Discard and draw synergy"
+   },
+   {
+    "card": "Magmakin Artillerist",
+    "why": "Devotion synergy"
+   },
+   {
+    "card": "Count on Luck",
+    "why": "Cheap spell"
+   },
+   {
+    "card": "Cavalier of Flame",
+    "why": "Devotion and damage"
+   },
+   {
+    "card": "Orthion, Hero of Lavabrink + Fanatic of Mogis",
+    "why": "Known combo"
+   }
+  ],
+  "combos": [
+   "Clive + Anger: discard to fill the graveyard and give haste (FF-pool)",
+   "Orthion + Fanatic of Mogis: known combo (outside FF)"
+  ],
+  "strengths": [
+   "Great refill engine",
+   "Devotion payoffs",
+   "Flexible Saga side"
+  ],
+  "weaknesses": [
+   "Expensive",
+   "Mono-red lacks card draw",
+   "Weak to removal"
+  ],
+  "tips": [
+   "Play cheap red permanents before Clive",
+   "Discard cards that can be returned",
+   "Flip Clive when mana is available"
+  ],
+  "power": 5,
+  "pairs": "Back face: Ifrit, Warden of Inferno (Saga that fights and adds {R}{R}{R}{R})."
+ },
+ {
+  "name": "Cloud of Darkness",
+  "tagline": "A flying Avatar of the void that shrinks a creature on arrival.",
+  "archetype": "Golgari graveyard blink",
+  "overview": "Cloud of Darkness is a 3/3 flier for {2}{B}{G}{G} that gives a target creature -X/-X when it enters, where X is the number of permanent cards in your graveyard. It is a flexible removal creature and rewards self-mill.\n\nThe deck is a Golgari graveyard list with blink. In the FF pool, Stitcher's Supplier, Summon: Titan and Town Greeter mill your deck, while Diamond Weapon and Exdeath, Void Warlock reward a full graveyard. Syr Konrad, the Grim, Ahriman and Fang, Fearless l'Cie provide additional value and Vanille returns permanents.\n\nA typical game plan is to fill the graveyard, play Cloud of Darkness, and use the ETB to kill something big. With blink effects you repeat the trigger. The deck is slow and relies on the graveyard, so graveyard hate is a danger. EDHREC lists only a small number of decks, so most builds are exploratory.",
+  "synergies": [
+   "graveyard",
+   "blink",
+   "draw"
+  ],
+  "keyFFCards": [
+   "Cloud of Darkness",
+   "Diamond Weapon",
+   "Exdeath, Void Warlock",
+   "Stitcher's Supplier",
+   "Summon: Titan",
+   "Ahriman",
+   "Syr Konrad, the Grim",
+   "Vanille, Cheerful l'Cie",
+   "Town Greeter",
+   "Fang, Fearless l'Cie",
+   "Rise of the Dark Realms",
+   "Reanimate",
+   "Evil Reawakened",
+   "Solemn Simulacrum",
+   "Sidequest: Hunt the Mark",
+   "Cultivate",
+   "Sol Ring"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Conjurer's Closet",
+    "why": "Blink engine"
+   },
+   {
+    "card": "Timeless Witness",
+    "why": "Blink value"
+   },
+   {
+    "card": "Aftermath Analyst",
+    "why": "Self-mill and recursion"
+   },
+   {
+    "card": "Eternal Witness",
+    "why": "Recursion"
+   },
+   {
+    "card": "Honest Rutstein",
+    "why": "Recursion"
+   },
+   {
+    "card": "Living Death + Eternal Witness + Phyrexian Altar",
+    "why": "Known combo"
+   }
+  ],
+  "combos": [
+   "Cloud of Darkness + blink effects: repeated ETB removal (blink pieces outside FF)"
+  ],
+  "strengths": [
+   "Flexible removal body",
+   "Strong self-mill support",
+   "Good graveyard payoffs"
+  ],
+  "weaknesses": [
+   "Needs graveyard",
+   "Weak to exile effects",
+   "Three-color mana"
+  ],
+  "tips": [
+   "Mill before casting",
+   "Target the biggest threat",
+   "Hold for a blink to repeat"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Cloud, Ex-SOLDIER",
+  "tagline": "The most popular Final Fantasy commander: haste, free Equipment, and card draw.",
+  "archetype": "Naya equipment voltron",
+  "overview": "Cloud, Ex-SOLDIER is a 4/4 haste for {2}{R}{G}{W} that attaches an Equipment when he enters and draws a card for each equipped attacker when he attacks, creating two Treasures if his power is 7 or more. He is the most-played FF commander on EDHREC with over 34,000 decks.\n\nCloud's enters trigger attaches expensive Equipment for free, so Colossus Hammer (+10/+10) and Blackblade Reforged are popular choices. In the FF pool, Puresteel Paladin, Sram, Sword of the Animist, Conqueror's Flail, Red XIII and Tifa, Martial Artist are the core of the deck, and Cid, Freeflier Pilot reduces Equipment costs. Professor Hojo and Buster Sword add pressure. Farewell is a popular reset.\n\nPlayers recommend holding Cloud until you have your best Equipment ready, then slamming him with haste for a huge first strike. Genji Glove provides extra combats. Naya mana is demanding, but Equipment pays for itself in card advantage.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Cloud, Ex-SOLDIER",
+   "Puresteel Paladin",
+   "Colossus Hammer",
+   "Conqueror's Flail",
+   "Red XIII, Proud Warrior",
+   "Tifa, Martial Artist",
+   "Sword of the Animist",
+   "Cid, Freeflier Pilot",
+   "Bugenhagen, Wise Elder",
+   "Buster Sword",
+   "Professor Hojo",
+   "Genji Glove",
+   "Sram, Senior Edificer",
+   "Lightning Greaves",
+   "Swiftfoot Boots",
+   "Jungle Shrine",
+   "Farewell"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Forge Anew",
+    "why": "Free equipment"
+   },
+   {
+    "card": "Sigarda's Aid",
+    "why": "Flash Equipment"
+   },
+   {
+    "card": "Stoneforge Mystic",
+    "why": "Equipment tutor and cheat"
+   },
+   {
+    "card": "The Reaver Cleaver",
+    "why": "Strong Equipment"
+   },
+   {
+    "card": "Steelshaper's Gift",
+    "why": "Equipment tutor"
+   },
+   {
+    "card": "Sword of Feast and Famine",
+    "why": "Powerful Equipment"
+   }
+  ],
+  "combos": [
+   "Cloud + Colossus Hammer: attach the 8-cost Equipment for free (all FF-pool)",
+   "Sword of Feast and Famine + Aggravated Assault: an extra-combat engine (outside FF)"
+  ],
+  "strengths": [
+   "Haste and card draw",
+   "Free Equipment attachment",
+   "Large Equipment pool in FF"
+  ],
+  "weaknesses": [
+   "Three colors",
+   "Dies to removal",
+   "Equipment hate"
+  ],
+  "tips": [
+   "Hold Cloud until your best Equipment is ready",
+   "Equip a second attacker for card draw",
+   "Keep Swiftfoot Boots for protection"
+  ],
+  "power": 6
+ }
+]

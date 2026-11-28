@@ -1,0 +1,36 @@
+equipment — Equipment & Job Select
+summons — Summons (Saga Creatures)
+towns — Towns & Lands Matter
+tiered — Tiered & Modal Spells
+spellslinger — Spellslinger (Black/Red/Blue Mages)
+artifacts — Artifacts & Machinists
+vehicles — Vehicles & Airships
+treasure — Treasure & Gil
+tokens — Tokens & Go-Wide
+counters — +1/+1 Counters & Proliferate
+voltron — Voltron (Big Single Hero)
+aggro — Attack Triggers & Combat
+blink — Blink & ETB
+lifegain — Lifegain (White Mages)
+aristocrats — Sacrifice & Aristocrats
+graveyard — Graveyard & Reanimation
+flying — Flyers & Dragoons
+control — Control & Stax
+draw-punish — Opponents Draw / Wheels
+big-mana — Big Mana & Ultimate Spells
+extra-turns — Time Magic & Extra Turns
+copy — Copy & Mimic
+legends — Legends Matter (Party Assembly)
+enchantments — Enchantments
+wizards — Wizards & Mages
+humans — Humans
+soldiers — Soldiers, Knights & Warriors
+moogles — Moogles & Chocobos (Critters)
+dragons — Dragons & Avatars
+ramp — Ramp (role)
+draw — Card Draw (role)
+removal — Spot Removal (role)
+wipe — Board Wipes (role)
+tutor — Tutors (role)
+protection — Protection (role)
+counterspell — Counterspells (role)

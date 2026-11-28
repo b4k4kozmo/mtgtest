@@ -1,0 +1,89 @@
+{
+  "mechanics": [
+    {
+      "name": "Job select",
+      "summary": "Equipment keyword: when it enters, create a 1/1 colorless Hero token and attach the Equipment to it (a Living Weapon variant). The Equipment also grants the equipped creature an extra creature type. In Commander it works as a free token maker and an equip-matters enabler, and it pairs with token doublers (only one Hero gets the Equipment)."
+    },
+    {
+      "name": "Summon (Saga Creatures)",
+      "summary": "Saga Creature cards (about 30 in the FIN pool, e.g. Dion, Bahamut's Dominant // Bahamut, Warden of Light). The creature side is cast first, and the Saga side then runs through chapters and ends in a powerful final chapter. They are temporary threats, so they work well as value creatures in Commander rather than permanent win conditions."
+    },
+    {
+      "name": "Tiered",
+      "summary": "Instant/sorcery mechanic (7 cards in the pool, e.g. Fire Magic, Tifa's Limit Break, Cloud's Limit Break) that works like Spree: choose one additional cost and the mode you pick determines both the cost and the effect. Higher tiers cost more mana and do more; the first tier is usually free. In Commander it gives flexible removal or utility on the same card."
+    },
+    {
+      "name": "Town (land type)",
+      "summary": "Land subtype with no inherent ability; a few Town cards are Adventure lands (e.g. Lindblum, Industrial Regency // Mage Siege) that can be cast as an adventure before being played as a land. Most Town lands enter tapped and add two colors, so they are dual lands; some cards in the set care about Towns, the way they care about Gates or Deserts."
+    },
+    {
+      "name": "Transform / DFC heroes",
+      "summary": "Double-faced cards (about 27 in the pool) such as Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel and Terra, Magical Adept // Esper Terra. The back face is typically a stronger legendary creature or enchantment, and the transform condition is listed on the front face. Useful in Commander as hard-to-answer threats, but check each card's flip condition."
+    },
+    {
+      "name": "Equipment matters (FIN/FIC)",
+      "summary": "The FIN set has many Equipment cards, most with Equip (about 48 with Equip in the pool) and a set of Job select Equipment, plus payoffs such as Ultima Weapon (Equip {7}) and Cloud, Ex-SOLDIER. Equipment is the main theme of the FF VII precon, so Equipment decks are the most consistent FF Commander archetype."
+    },
+    {
+      "name": "Trance",
+      "summary": "Keyword on Terra, Herald of Hope and Terra, Magical Adept that works through milling and flying/attack triggers during combat, tying into the mill-and-reanimate theme of the FF VI precon. Relevant for graveyard-based Commander decks."
+    },
+    {
+      "name": "Materia and Crystals",
+      "summary": "No mechanic called Crystal Materia. Crystal cards (e.g. The Fire Crystal, The Water Crystal) are legendary artifacts that reduce the cost of a color of spells, and Materia cards (e.g. Summoning Materia, an Equipment) are ordinary Equipment with a name. Both are flavor-based rather than new rules."
+    },
+    {
+      "name": "Set-wide notes",
+      "summary": "Final Fantasy (FIN) and Final Fantasy Commander (FIC) were released on June 13, 2025, with four Commander precons. FIC cards are legal in Commander, Legacy and Vintage. The set includes many Hero tokens (1/1 colorless Hero creatures) and Adventure cards alongside its new keywords."
+    }
+  ],
+  "precons": [
+    {
+      "name": "Revival Trance (Final Fantasy VI)",
+      "commander": "Terra, Herald of Hope",
+      "colors": "Mardu (BRW)",
+      "theme": "A reanimator and mill deck built around putting big creatures from the graveyard into play, with Terra's Trance triggers feeding the graveyard."
+    },
+    {
+      "name": "Limit Break (Final Fantasy VII)",
+      "commander": "Cloud, Ex-SOLDIER",
+      "colors": "Naya (GRW)",
+      "theme": "An Equipment and voltron deck that moves Equipment around to make Cloud and other creatures large and hard to remove."
+    },
+    {
+      "name": "Counter Blitz (Final Fantasy X)",
+      "commander": "Tidus, Yuna's Guardian",
+      "colors": "Bant (GUW)",
+      "theme": "A +1/+1 counters and proliferate deck that spreads counters across creatures and rewards counters-matter synergies."
+    },
+    {
+      "name": "Scions & Spellcraft (Final Fantasy XIV)",
+      "commander": "Y'shtola, Night's Blessed",
+      "colors": "Esper (BUW)",
+      "theme": "A spellslinger control deck with lifegain and instant/sorcery value, with the Esper colors matching the MMO's lore."
+    }
+  ],
+  "metaNotes": [
+    "Y'shtola, Night's Blessed is the most-played FIC commander in the local EDHREC snapshot (rank 1, about 60,797 decks), and it is the most-played overall FF commander there.",
+    "Vivi Ornitier is the most-discussed FF commander: local EDHREC data shows rank 6 with about 44,891 decks, and EDHREC articles report it entering the Top 10 most popular commanders in 2026 (the second FF commander to do so). It is also a staple in cEDH Izzet builds.",
+    "Cloud, Ex-SOLDIER (rank 19, about 34,688 decks) and Tidus, Yuna's Guardian (rank 45) are strong, widely played FF commanders; Terra, Herald of Hope is rank 63 in the local snapshot.",
+    "EDHREC's FF-set top-10 articles name Buster Sword, Sephiroth, Fabled SOLDIER, Vivi Ornitier and Traveling Chocobo among the most played main-set cards; the precon top-10 includes O'aka, Traveling Merchant and Fandaniel, Telophoroi Ascian. Exact counts vary by snapshot.",
+    "Game Changers (bracket system): Rhystic Study (most-played Game Changer), Bolas's Citadel and Farewell (added Feb 2026) are all on the 53-card list, which caps bracket 3 decks at three Game Changers.",
+    "Vivi Ornitier and Y'shtola both show spellslinger/storm themes in EDHREC data, so expect high power levels in FF commander pods; One review calls the FF VII (Limit Break) precon the most beginner-friendly of the four.",
+    "Hero tokens from Job select and cards like The Crystal's Chosen (four 1/1 Hero tokens) are common enablers across the set."
+  ],
+  "buildTemplate": {
+    "lands": 37,
+    "ramp": 10,
+    "draw": 10,
+    "removal": 10,
+    "wipes": 3,
+    "notes": [
+      "Standard 100-card template: about 37 lands, 10 ramp, 10 draw, 10 removal/interaction and about 3 board wipes, leaving roughly 30 slots for threats and synergy.",
+      "Land count should follow the curve: 34-38 lands is the common range; a low, aggressive curve can drop a land, a curve heavy at 4+ mana needs more lands plus ramp.",
+      "Count land-fetch spells as about half a land and treat mana rocks and dorks as acceleration on top of the land base.",
+      "An alternative 8/8/12 template (36 lands, 8 acceleration, 8 draw, 12 interaction with 4 sweepers, 37 free slots) is also common; the 8x8 'Command Zone' wording was not confirmed by sources.",
+      "Game Changers: up to three in bracket 3; brackets 4+ allow any number."
+    ]
+  }
+}

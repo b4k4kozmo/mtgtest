@@ -1,0 +1,3974 @@
+[
+ {
+  "current": {
+   "name": "Emet-Selch of the Third Seat",
+   "tagline": "Cheap graveyard spells and a free flashback each turn.",
+   "archetype": "Spellslinger recursion",
+   "overview": "Emet-Selch of the Third Seat makes spells you cast from the graveyard cost two less, and whenever opponents lose life lets you cast an instant or sorcery from your graveyard for free once per turn. It is a recursion engine for spell-heavy Dimir decks.\n\nThe core pairs with Fandaniel, Telophoroi Ascian and Exsanguinate for the life loss, and with Transpose, Circle of Power and Cornered by Black Mages for the spells. Reanimate and Archmage Emeritus are strong support, and Emet-Selch, Unsundered is another recursion piece.\n\nIn practice you play a few spells, drain or ping, and then recast your best spells each turn. He is a value engine rather than a finisher, so you want an actual win condition like Exsanguinate for X.",
+   "synergies": [
+    "spellslinger",
+    "graveyard",
+    "draw"
+   ],
+   "keyFFCards": [
+    "Fandaniel, Telophoroi Ascian",
+    "Circle of Power",
+    "Exsanguinate",
+    "Transpose",
+    "Emet-Selch, Unsundered",
+    "Archmage Emeritus",
+    "Black Mage's Rod",
+    "Cornered by Black Mages",
+    "Reanimate",
+    "Rise of the Dark Realms",
+    "Sunken Ruins",
+    "Millikin",
+    "Overkill",
+    "Dig Through Time",
+    "Resentful Revelation"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Vohar, Vodalian Desecrator",
+     "why": "Recasts spells from the graveyard."
+    },
+    {
+     "card": "Frantic Search",
+     "why": "Fills the graveyard cheaply."
+    },
+    {
+     "card": "Secrets of the Dead",
+     "why": "Draws from graveyard casts."
+    },
+    {
+     "card": "Fact or Fiction",
+     "why": "Fact or Fiction is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Scrawling Crawler",
+     "why": "Scrawling Crawler is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Neerdiv, Devious Diver",
+     "why": "Value engine for graveyard."
+    }
+   ],
+   "combos": [
+    "Emet-Selch + Exsanguinate (both FF-pool): life loss enables a free graveyard recast",
+    "Emet-Selch + Fandaniel (both FF-pool): life loss each end step turns on the free spell"
+   ],
+   "strengths": [
+    "Strong recursion engine",
+    "Good spell density",
+    "Free spells every turn"
+   ],
+   "weaknesses": [
+    "Needs opponents to lose life",
+    "Weak to graveyard hate",
+    "Slower to win"
+   ],
+   "tips": [
+    "Hold cheap spells to chain recasts",
+    "Use the drain trigger to flashback your best",
+    "Keep a way to win in the graveyard"
+   ],
+   "power": 6
+  },
+  "packet": {
+   "name": "Emet-Selch of the Third Seat",
+   "ci": "BU",
+   "cost": "{2}{U}{B}",
+   "type": "Legendary Creature \u2014 Elder Wizard",
+   "pt": "3/4",
+   "text": "Spells you cast from your graveyard cost {2} less to cast.\nWhenever one or more opponents lose life, you may cast target instant or sorcery card from your graveyard. If that spell would be put into your graveyard, exile it instead. Do this only once each turn.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 2066,
+    "rank": 1171,
+    "themes": [
+     "Spellslinger (135)",
+     "Graveyard (72)",
+     "Control (69)",
+     "Reanimator (63)",
+     "Mill (49)",
+     "Flashback (40)",
+     "Self-Mill (30)",
+     "Combo (19)",
+     "Burn (16)",
+     "Discard (11)"
+    ],
+    "combos": [
+     "Hullbreaker Horror + Sol Ring",
+     "Demonic Consultation + Thassa's Oracle",
+     "Tainted Pact + Thassa's Oracle",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Fandaniel, Telophoroi Ascian (syn 56%, in 58%)",
+    "Circle of Power (syn 47%, in 48%)",
+    "Exsanguinate (syn 43%, in 46%)",
+    "Transpose (syn 40%, in 40%)",
+    "Emet-Selch, Unsundered (syn 39%, in 40%)",
+    "Archmage Emeritus (syn 37%, in 41%)",
+    "Black Mage's Rod (syn 33%, in 34%)",
+    "Cornered by Black Mages (syn 29%, in 30%)",
+    "Reanimate (syn 23%, in 49%)",
+    "Hermes, Overseer of Elpis (syn 23%, in 23%)",
+    "Rise of the Dark Realms (syn 22%, in 32%)",
+    "Sunken Ruins (syn 20%, in 38%)",
+    "Millikin (syn 17%, in 21%)",
+    "Overkill (syn 17%, in 19%)",
+    "Underground River (syn 17%, in 59%)",
+    "Resentful Revelation (syn 16%, in 16%)",
+    "Fang, Fearless l'Cie (syn 15%, in 15%)",
+    "Lethal Scheme (syn 15%, in 18%)",
+    "Drowned Catacomb (syn 15%, in 71%)",
+    "Dreams of Laguna (syn 13%, in 14%)",
+    "Snapcaster Mage (syn 11%, in 14%)",
+    "Dark Ritual (syn 10%, in 48%)",
+    "Snuff Out (syn 10%, in 17%)",
+    "Swallowed by Leviathan (syn 10%, in 12%)",
+    "Espers to Magicite (syn 10%, in 11%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Vohar, Vodalian Desecrator (syn 68%, in 72%)",
+    "Frantic Search (syn 57%, in 77%)",
+    "Secrets of the Dead (syn 51%, in 53%)",
+    "Cryptolith Fragment (syn 45%, in 46%)",
+    "Neerdiv, Devious Diver (syn 45%, in 46%)",
+    "Rona, Sheoldred's Faithful (syn 43%, in 44%)",
+    "Teval's Judgment (syn 42%, in 44%)",
+    "Fact or Fiction (syn 39%, in 48%)",
+    "Leechridden Swamp (syn 39%, in 39%)",
+    "Scrawling Crawler (syn 39%, in 39%)",
+    "Forbidden Alchemy (syn 39%, in 40%)",
+    "Windfall (syn 38%, in 52%)",
+    "Breach the Multiverse (syn 38%, in 47%)",
+    "Unwind (syn 35%, in 39%)",
+    "Bender's Waterskin (syn 35%, in 41%)",
+    "Rewind (syn 34%, in 37%)",
+    "Ledger Shredder (syn 31%, in 35%)",
+    "Lier, Disciple of the Drowned (syn 30%, in 31%)",
+    "Talrand, Sky Summoner (syn 29%, in 31%)",
+    "Waterlogged Teachings (syn 29%, in 40%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Fang, Fearless l'Cie",
+   "tagline": "A cheap Warrior that draws whenever your graveyard is used.",
+   "archetype": "Graveyard value",
+   "overview": "Fang draws a card and loses a life once each turn whenever cards leave your graveyard. She melds with Vanille, Cheerful l'Cie into something bigger. For three mana she is a value engine for mono-black graveyard decks.\n\nThe deck plays Stitcher's Supplier, Syr Konrad, the Grim, Stitch Together and Reanimate to move cards in and out of the graveyard, with High Market and Pitiless Plunderer giving sacrifice value. Demolition Field and Midgar, City of Mako support the mana.\n\nMelded Fang is a payoff for patient graveyard decks, but plain Fang is a cantrip engine. Expect a medium-power deck that plays out a graveyard loop.",
+   "synergies": [
+    "graveyard",
+    "aristocrats",
+    "draw"
+   ],
+   "keyFFCards": [
+    "Stitcher's Supplier",
+    "Syr Konrad, the Grim",
+    "Stitch Together",
+    "High Market",
+    "Evolving Wilds",
+    "Reanimate",
+    "Solemn Simulacrum",
+    "Millikin",
+    "Demolition Field",
+    "Midgar, City of Mako",
+    "Vincent's Limit Break",
+    "Resentful Revelation",
+    "Pitiless Plunderer",
+    "Sephiroth, Fabled SOLDIER",
+    "Vanille, Cheerful l'Cie"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Tormod, the Desecrator",
+     "why": "Tormod, the Desecrator is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Reassembling Skeleton",
+     "why": "Sacrificial recursion."
+    },
+    {
+     "card": "Bloodghast",
+     "why": "Recurs again and again."
+    },
+    {
+     "card": "Skeleton Crew",
+     "why": "Skeleton Crew is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Tortured Existence",
+     "why": "Moves cards in and out of the yard."
+    },
+    {
+     "card": "Sela, Tal Shiar Paradox",
+     "why": "Sela, Tal Shiar Paradox is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    }
+   ],
+   "combos": [
+    "Fang + Reassembling Skeleton + Ashnod's Altar (outside): recur the Skeleton for a draw each turn",
+    "Fang + Vanille (both FF-pool): meld pair"
+   ],
+   "strengths": [
+    "Cheap",
+    "Consistent draw",
+    "Low risk"
+   ],
+   "weaknesses": [
+    "Life loss",
+    "Low raw power",
+    "Weak to graveyard hate"
+   ],
+   "tips": [
+    "Move cards out of the graveyard each turn",
+    "Don't overdraw",
+    "Look for the meld"
+   ],
+   "power": 3,
+   "pairs": "Melds with Vanille, Cheerful l'Cie."
+  },
+  "packet": {
+   "name": "Fang, Fearless l'Cie",
+   "ci": "B",
+   "cost": "{2}{B}",
+   "type": "Legendary Creature \u2014 Human Warrior",
+   "pt": "2/3",
+   "text": "Whenever one or more cards leave your graveyard, you draw a card and you lose 1 life. This ability triggers only once each turn.\n(Melds with Vanille, Cheerful l'Cie.)",
+   "sets": [
+    "fin"
+   ],
+   "edhrec": {
+    "decks": 67,
+    "rank": 3781,
+    "themes": [
+     "Reanimator (8)",
+     "Graveyard (6)",
+     "Self-Mill (4)",
+     "Dredge (2)",
+     "Lifedrain (2)",
+     "Control (1)",
+     "Discard (1)",
+     "Lifegain (1)",
+     "Midrange (1)",
+     "Self-Damage (1)"
+    ],
+    "combos": [
+     "Phyrexian Altar + Reassembling Skeleton + Tormod, the Desecrator",
+     "Tortured Existence + Phyrexian Altar + Tormod, the Desecrator",
+     "Pitiless Plunderer + Ashnod's Altar + Reassembling Skeleton",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Stitcher's Supplier (syn 46%, in 52%)",
+    "Syr Konrad, the Grim (syn 29%, in 49%)",
+    "Stitch Together (syn 18%, in 21%)",
+    "High Market (syn 15%, in 24%)",
+    "Evolving Wilds (syn 13%, in 16%)",
+    "Reanimate (syn 12%, in 54%)",
+    "Solemn Simulacrum (syn 11%, in 31%)",
+    "Millikin (syn 10%, in 13%)",
+    "Demolition Field (syn 10%, in 15%)",
+    "Midgar, City of Mako (syn 9%, in 18%)",
+    "Vincent's Limit Break (syn 7%, in 9%)",
+    "Resentful Revelation (syn 7%, in 9%)",
+    "Pitiless Plunderer (syn 6%, in 27%)",
+    "Sephiroth, Fabled SOLDIER (syn 6%, in 12%)",
+    "Overkill (syn 5%, in 11%)",
+    "Deadly Dispute (syn 4%, in 31%)",
+    "Night's Whisper (syn 4%, in 30%)",
+    "Mind Stone (syn 4%, in 31%)",
+    "Lethal Scheme (syn 3%, in 6%)",
+    "Wayfarer's Bauble (syn 2%, in 16%)",
+    "Swamp (syn 2%, in 97%)",
+    "Rise of the Dark Realms (syn 1%, in 15%)",
+    "Command Tower (syn 0%, in 6%)",
+    "Morbid Opportunist (syn -6%, in 19%)",
+    "Arcane Signet (syn -6%, in 55%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Tormod, the Desecrator (syn 53%, in 55%)",
+    "Sela, Tal Shiar Paradox (syn 50%, in 50%)",
+    "Skeleton Crew (syn 49%, in 51%)",
+    "Reassembling Skeleton (syn 46%, in 64%)",
+    "Bloodghast (syn 45%, in 58%)",
+    "Golgari Thug (syn 43%, in 45%)",
+    "Teval's Judgment (syn 42%, in 45%)",
+    "Desecrated Tomb (syn 37%, in 39%)",
+    "Tortured Existence (syn 36%, in 40%)",
+    "The Unicomplex (syn 35%, in 38%)",
+    "Persistent Specimen (syn 32%, in 34%)",
+    "Haunt of the Dead Marshes (syn 32%, in 33%)",
+    "Defiled Crypt // Cadaver Lab (syn 31%, in 31%)",
+    "Soul Enervation (syn 31%, in 31%)",
+    "Dread Return (syn 31%, in 43%)",
+    "Ripples of Undeath (syn 31%, in 37%)",
+    "Retrofitted Transmogrant (syn 30%, in 31%)",
+    "Nether Traitor (syn 29%, in 37%)",
+    "Entomb (syn 29%, in 42%)",
+    "Buried Alive (syn 29%, in 42%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "G'raha Tia",
+   "tagline": "A reach Cat that draws when your creatures or artifacts die.",
+   "archetype": "Artifact aristocrats",
+   "overview": "G'raha Tia is a five-mana 3/5 with reach that draws a card once each turn whenever other creatures or artifacts you control die. It is a pure value engine for sacrifice decks.\n\nThe FF pool lets you fill a white artifact deck with Wayfarer's Bauble, Mind Stone, Commander's Sphere, Thought Vessel, Skullclamp and Instant Ramen, all of which die or get sacrificed easily. High Market, Luminous Broodmoth and Sun Titan convert deaths into value, and The Gold Saucer provides Treasure.\n\nIn practice you play G'raha on turn five, sacrifice or trade your small artifacts and creatures each turn, and draw a card per turn cycle. The deck is low-power and very synergistic with Skullclamp, but G'raha only triggers once each turn, so you need sacrifice outlets and not extra fodder.",
+   "synergies": [
+    "aristocrats",
+    "artifacts",
+    "draw"
+   ],
+   "keyFFCards": [
+    "Wayfarer's Bauble",
+    "Luminous Broodmoth",
+    "Sidequest: Catch a Fish",
+    "The Gold Saucer",
+    "Mind Stone",
+    "Dispatch",
+    "High Market",
+    "Skullclamp",
+    "Instant Ramen",
+    "Sun Titan",
+    "Commander's Sphere",
+    "Zack Fair",
+    "Ishgard, the Holy See",
+    "Thought Vessel"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Ashnod's Altar",
+     "why": "Ashnod's Altar is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Selfless Spirit",
+     "why": "Selfless Spirit is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Cathar Commando",
+     "why": "Cheap artifact removal."
+    },
+    {
+     "card": "Burnished Hart",
+     "why": "Burnished Hart is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Valkyrie's Call",
+     "why": "Valkyrie's Call is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Captain Jean-Luc Picard",
+     "why": "Strong synergy in EDHREC data."
+    }
+   ],
+   "combos": [
+    "G'raha + Skullclamp (both FF-pool): sacrifice small creatures to draw",
+    "G'raha + Ashnod's Altar (outside): repeated death triggers"
+   ],
+   "strengths": [
+    "Cheap value",
+    "Reach body",
+    "Good artifact support"
+   ],
+   "weaknesses": [
+    "Slow",
+    "Low power",
+    "Weak to exile"
+   ],
+   "tips": [
+    "Keep small artifacts",
+    "Use sacrifice outlets",
+    "Hold G'raha until you have fodder"
+   ],
+   "power": 3
+  },
+  "packet": {
+   "name": "G'raha Tia",
+   "ci": "W",
+   "cost": "{4}{W}",
+   "type": "Legendary Creature \u2014 Cat Archer",
+   "pt": "3/5",
+   "text": "Reach\nThe Allagan Eye \u2014 Whenever one or more other creatures and/or artifacts you control die, draw a card. This ability triggers only once each turn.",
+   "sets": [
+    "fin"
+   ],
+   "edhrec": {
+    "decks": 38,
+    "rank": 4285,
+    "themes": [
+     "Aggro (1)",
+     "Aristocrats (1)",
+     "Artifacts (1)",
+     "Equipment (1)",
+     "Tokens (1)"
+    ],
+    "combos": [
+     "Approach of the Second Sun + Reprieve",
+     "Glaring Fleshraker + Myr Retriever + Junk Diver + Ashnod's Altar",
+     "Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Sol Ring + Junk Diver",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Wayfarer's Bauble (syn 37%, in 47%)",
+    "Luminous Broodmoth (syn 37%, in 39%)",
+    "Sidequest: Catch a Fish (syn 36%, in 37%)",
+    "The Gold Saucer (syn 34%, in 34%)",
+    "Mind Stone (syn 31%, in 58%)",
+    "Dispatch (syn 29%, in 37%)",
+    "High Market (syn 27%, in 29%)",
+    "Skullclamp (syn 25%, in 42%)",
+    "Instant Ramen (syn 23%, in 24%)",
+    "Sun Titan (syn 22%, in 42%)",
+    "Commander's Sphere (syn 22%, in 29%)",
+    "Zack Fair (syn 20%, in 24%)",
+    "Ishgard, the Holy See (syn 20%, in 29%)",
+    "Thought Vessel (syn 20%, in 37%)",
+    "Solemn Simulacrum (syn 19%, in 37%)",
+    "Delivery Moogle (syn 19%, in 21%)",
+    "World Map (syn 15%, in 16%)",
+    "Austere Command (syn 14%, in 42%)",
+    "Stroke of Midnight (syn 11%, in 37%)",
+    "Archaeomancer's Map (syn 10%, in 37%)",
+    "Blitzball (syn 10%, in 11%)",
+    "Bronze Guardian (syn 9%, in 11%)",
+    "Ranger-Captain of Eos (syn 8%, in 13%)",
+    "Promise of Loyalty (syn 7%, in 11%)",
+    "Moogles' Valor (syn 6%, in 8%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Captain Jean-Luc Picard (syn 99%, in 100%)",
+    "Deep Space 9 (syn 97%, in 100%)",
+    "Murmuring Volume (syn 50%, in 50%)",
+    "Eye of Jace (syn 50%, in 50%)",
+    "Burnished Hart (syn 44%, in 47%)",
+    "Cathar Commando (syn 43%, in 50%)",
+    "Valkyrie's Call (syn 43%, in 45%)",
+    "Candy Trail (syn 39%, in 39%)",
+    "Selfless Spirit (syn 38%, in 47%)",
+    "Technodrome (syn 38%, in 38%)",
+    "Soul-Guide Lantern (syn 38%, in 39%)",
+    "Kami of False Hope (syn 36%, in 37%)",
+    "Smile at Death (syn 35%, in 37%)",
+    "Lembas (syn 33%, in 34%)",
+    "Phyrexia's Core (syn 33%, in 34%)",
+    "Benevolent Bodyguard (syn 32%, in 34%)",
+    "Westfold Rider (syn 31%, in 32%)",
+    "Duty Beyond Death (syn 31%, in 34%)",
+    "Thousand Moons Smithy (syn 31%, in 34%)",
+    "Bagel and Schmear (syn 31%, in 32%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Gatta and Luzzu",
+   "tagline": "A flash trick that turns damage into counters.",
+   "archetype": "Protection tricks",
+   "overview": "Gatta and Luzzu is a three-mana 1/1 with flash that targets a creature when it enters: damage that would be dealt to it this turn is prevented, and it gets that many +1/+1 counters instead. It is a combat trick on a body, and an unusual Aikido commander.\n\nMono-white uses Ambrosia Whiteheart, Mangara, the Diplomat, Palace Jailer and Angel of the Ruins for value, with Thought Vessel and Archaeomancer's Map for ramp. Farewell and Clever Concealment provide late-game reset buttons, and Ash Barrens helps the mana.\n\nIn practice you hold the flash to blank a combat or a damage-based removal spell, then grow the target with counters. It rewards patience and blink effects. Be realistic: this is a low-power commander without many ways to win beyond growing a creature, so pick a clear secondary plan.",
+   "synergies": [
+    "protection",
+    "blink",
+    "counters"
+   ],
+   "keyFFCards": [
+    "Ambrosia Whiteheart",
+    "Mangara, the Diplomat",
+    "Palace Jailer",
+    "Thought Vessel",
+    "Ishgard, the Holy See",
+    "Angel of the Ruins",
+    "Archaeomancer's Map",
+    "Tataru Taru",
+    "Ash Barrens",
+    "Walking Ballista",
+    "Command Beacon",
+    "Farewell",
+    "Clever Concealment",
+    "Loran of the Third Path"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Selfless Squire",
+     "why": "Selfless Squire is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Ephemerate",
+     "why": "Ephemerate is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Restoration Angel",
+     "why": "Restoration Angel is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Cloudshift",
+     "why": "Cloudshift is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Pariah",
+     "why": "Pariah is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    },
+    {
+     "card": "Eldrazi Displacer",
+     "why": "Eldrazi Displacer is a high-synergy staple on EDHREC for this commander (not in the FF pool)."
+    }
+   ],
+   "combos": [
+    "Gatta + Ambrosia Whiteheart (FF-pool): flash blink value",
+    "Gatta + Pariah (outside): damage shield"
+   ],
+   "strengths": [
+    "Flash",
+    "Protection",
+    "Cheap"
+   ],
+   "weaknesses": [
+    "Low power",
+    "Few threats",
+    "Needs combos"
+   ],
+   "tips": [
+    "Hold flash",
+    "Protect your best",
+    "Combine with blink"
+   ],
+   "power": 2
+  },
+  "packet": {
+   "name": "Gatta and Luzzu",
+   "ci": "W",
+   "cost": "{2}{W}",
+   "type": "Legendary Creature \u2014 Human Soldier",
+   "pt": "1/1",
+   "text": "Flash\nWhen Gatta and Luzzu enters, choose target creature you control. If damage would be dealt to that creature this turn, prevent that damage and put that many +1/+1 counters on it.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 41,
+    "rank": 4214,
+    "themes": [
+     "Aikido (1)"
+    ],
+    "combos": [
+     "Stuffy Doll + Pariah",
+     "Stuffy Doll + Pariah's Shield",
+     "Anti-Venom, Horrifying Healer + Pariah",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Ambrosia Whiteheart (syn 40%, in 41%)",
+    "Mangara, the Diplomat (syn 30%, in 49%)",
+    "Palace Jailer (syn 20%, in 22%)",
+    "Thought Vessel (syn 20%, in 37%)",
+    "Ishgard, the Holy See (syn 18%, in 27%)",
+    "Angel of the Ruins (syn 15%, in 27%)",
+    "Archaeomancer's Map (syn 15%, in 41%)",
+    "Tataru Taru (syn 14%, in 20%)",
+    "Ash Barrens (syn 13%, in 15%)",
+    "Walking Ballista (syn 12%, in 17%)",
+    "Command Beacon (syn 12%, in 20%)",
+    "Farewell (syn 11%, in 32%)",
+    "Clever Concealment (syn 10%, in 22%)",
+    "Loran of the Third Path (syn 9%, in 32%)",
+    "Scavenger Grounds (syn 9%, in 17%)",
+    "Protection Magic (syn 7%, in 7%)",
+    "Eden, Seat of the Sanctum (syn 7%, in 8%)",
+    "Mind Stone (syn 7%, in 34%)",
+    "Starting Town (syn 7%, in 7%)",
+    "Cloud's Limit Break (syn 6%, in 7%)",
+    "Cut a Deal (syn 6%, in 22%)",
+    "Together Forever (syn 6%, in 7%)",
+    "Destroy Evil (syn 5%, in 7%)",
+    "Resourceful Defense (syn 5%, in 7%)",
+    "Slash of Light (syn 4%, in 5%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Selfless Squire (syn 68%, in 71%)",
+    "Ephemerate (syn 55%, in 68%)",
+    "Restoration Angel (syn 48%, in 56%)",
+    "Gideon's Sacrifice (syn 47%, in 51%)",
+    "Cloudshift (syn 43%, in 54%)",
+    "Claim Jumper (syn 42%, in 51%)",
+    "Flicker of Fate (syn 41%, in 46%)",
+    "Pariah (syn 40%, in 49%)",
+    "Deep Gnome Terramancer (syn 37%, in 44%)",
+    "Eldrazi Displacer (syn 37%, in 39%)",
+    "Comeuppance (syn 37%, in 39%)",
+    "Sunpearl Kirin (syn 36%, in 37%)",
+    "Essence Reliquary (syn 34%, in 34%)",
+    "Alms Collector (syn 34%, in 37%)",
+    "Tribble Cluster (syn 33%, in 33%)",
+    "Gilraen, D\u00fanedain Protector (syn 33%, in 34%)",
+    "Angel of the Dire Hour (syn 32%, in 34%)",
+    "Saving Grace (syn 31%, in 34%)",
+    "Mandate of Peace (syn 30%, in 32%)",
+    "Palisade Giant (syn 29%, in 29%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Ignis Scientia",
+   "tagline": "A food-making ramp commander with land-heavy value.",
+   "archetype": "Landfall food value",
+   "overview": "Ignis Scientia is a three-mana Simic cook that ramps on entry, digging six cards for a land and putting the rest on the bottom, and can exile graveyard cards to make Food. The value engine is the combination of land ramp and graveyard control.\n\nThe FF list is built around landfall and Towns: Chocobo Racetrack, Traveling Chocobo, Sazh's Chocobo, Tifa Lockhart, Ride the Shoopuf, Campsite Cuisine and Prishe's Wanderings. Y'shtola Rhul and Tireless Tracker give a blink and Clue engine, and The Regalia, Balamb Garden and The Gold Saucer add Town value.\n\nPlay Ignis on turn three, ramp, then land a landfall payoff. The plan is a go-wide landfall board with Food tokens for life and incidental sacrifice triggers. It is a casual-friendly deck with strong synergy.",
+   "synergies": [
+    "towns",
+    "counters",
+    "tokens"
+   ],
+   "keyFFCards": [
+    "Y'shtola Rhul",
+    "Campsite Cuisine",
+    "Omega, Heartless Evolution",
+    "Tireless Tracker",
+    "Guadosalam, Farplane Gateway",
+    "Chocobo Racetrack",
+    "Instant Ramen",
+    "Traveling Chocobo",
+    "Sazh's Chocobo",
+    "Tifa Lockhart",
+    "The Regalia",
+    "Adventurer's Inn",
+    "Ride the Shoopuf",
+    "Prishe's Wanderings",
+    "The Gold Saucer",
+    "Balamb Garden, SeeD Academy"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Conjurer's Closet",
+     "why": "Blink Ignis for repeated land ramp"
+    },
+    {
+     "card": "Tireless Provisioner",
+     "why": "Land and Treasure value in a Simic shell"
+    },
+    {
+     "card": "Ghostly Flicker",
+     "why": "Cheap blink"
+    },
+    {
+     "card": "Academy Manufactor",
+     "why": "Triple Food/Treasure/Clue tokens"
+    },
+    {
+     "card": "Gilded Goose",
+     "why": "Early Food-themed ramp"
+    },
+    {
+     "card": "Peregrin Took",
+     "why": "Food synergy and doubling"
+    },
+    {
+     "card": "Essence Flux",
+     "why": "Flicker protection"
+    }
+   ],
+   "combos": [
+    "Ignis + Conjurer's Closet (Closet outside FF): repeated land digging each turn",
+    "Peregrin Took + Nuka-Cola Vending Machine (outside FF): EDHREC combo"
+   ],
+   "strengths": [
+    "Efficient ramp and a deep FF landfall pool",
+    "Graveyard hate and Food synergy",
+    "Easy to build"
+   ],
+   "weaknesses": [
+    "Low win-condition density",
+    "Vulnerable to wrath effects",
+    "Needs blink to shine"
+   ],
+   "tips": [
+    "Mulligan for lands plus a two-drop",
+    "Use Ignis early to hit land drops",
+    "Hold Y'shtola for a blink turn"
+   ],
+   "power": 5
+  },
+  "packet": {
+   "name": "Ignis Scientia",
+   "ci": "GU",
+   "cost": "{1}{G}{U}",
+   "type": "Legendary Creature \u2014 Human Advisor",
+   "pt": "2/2",
+   "text": "When Ignis Scientia enters, look at the top six cards of your library. You may put a land card from among them onto the battlefield tapped. Put the rest on the bottom of your library in a random order.\nI've Come Up with a New Recipe! \u2014 {1}{G}{U}, {T}: Exile target card from a graveyard. If a creature card was exiled this way, create a Food token.",
+   "sets": [
+    "fin"
+   ],
+   "edhrec": {
+    "decks": 278,
+    "rank": 2688,
+    "themes": [
+     "Lands Matter (13)",
+     "Tokens (13)",
+     "Blink (10)",
+     "Ramp (8)",
+     "+1/+1 Counters (4)",
+     "Food (4)",
+     "Landfall (4)",
+     "Lifegain (4)",
+     "Mill (3)",
+     "Artifacts (2)"
+    ],
+    "combos": [
+     "Peregrin Took + Nuka-Cola Vending Machine",
+     "Doppelgang + Eternal Witness",
+     "Ignis Scientia + Deadeye Navigator + Tireless Provisioner + Spelunking",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Y'shtola Rhul (syn 36%, in 37%)",
+    "Campsite Cuisine (syn 34%, in 34%)",
+    "Omega, Heartless Evolution (syn 20%, in 22%)",
+    "Tireless Tracker (syn 19%, in 25%)",
+    "Guadosalam, Farplane Gateway (syn 18%, in 19%)",
+    "Chocobo Racetrack (syn 17%, in 18%)",
+    "Instant Ramen (syn 14%, in 14%)",
+    "Traveling Chocobo (syn 14%, in 17%)",
+    "Sazh's Chocobo (syn 14%, in 15%)",
+    "Tifa Lockhart (syn 14%, in 15%)",
+    "The Regalia (syn 13%, in 14%)",
+    "Adventurer's Inn (syn 13%, in 13%)",
+    "Inspiring Statuary (syn 10%, in 12%)",
+    "Ride the Shoopuf (syn 10%, in 12%)",
+    "Zanarkand, Ancient Metropolis (syn 10%, in 11%)",
+    "Jidoor, Aristocratic Capital (syn 10%, in 10%)",
+    "Relm's Sketching (syn 9%, in 10%)",
+    "Commune with Beavers (syn 9%, in 9%)",
+    "World Map (syn 8%, in 9%)",
+    "Propaganda (syn 8%, in 15%)",
+    "Balamb Garden, SeeD Academy (syn 8%, in 10%)",
+    "The Gold Saucer (syn 8%, in 9%)",
+    "Prishe's Wanderings (syn 7%, in 8%)",
+    "Rite of Replication (syn 7%, in 14%)",
+    "Combat Tutorial (syn 7%, in 8%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Conjurer's Closet (syn 42%, in 45%)",
+    "Tireless Provisioner (syn 39%, in 52%)",
+    "Ghostly Flicker (syn 37%, in 42%)",
+    "Academy Manufactor (syn 36%, in 40%)",
+    "Essence Flux (syn 35%, in 38%)",
+    "Blur (syn 35%, in 37%)",
+    "Gilded Goose (syn 34%, in 36%)",
+    "Peregrin Took (syn 32%, in 35%)",
+    "Dour Port-Mage (syn 31%, in 35%)",
+    "Ninja Pizza (syn 31%, in 31%)",
+    "Planar Incision (syn 29%, in 31%)",
+    "Thassa, Deep-Dwelling (syn 28%, in 31%)",
+    "Unlucky Cabbage Merchant (syn 27%, in 27%)",
+    "Displacer Kitten (syn 27%, in 29%)",
+    "Displace (syn 26%, in 28%)",
+    "Lilysplash Mentor (syn 24%, in 28%)",
+    "The Goose Mother (syn 24%, in 28%)",
+    "Deadeye Navigator (syn 24%, in 27%)",
+    "Eternal Witness (syn 23%, in 40%)",
+    "Oko, Thief of Crowns (syn 23%, in 28%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Isshin, Two Heavens as One",
+   "tagline": "Double every attack trigger and swing with an army.",
+   "archetype": "Attack-trigger Mardu aggro",
+   "overview": "Isshin doubles any triggered ability that a creature attacking causes to trigger. That makes every 'whenever this attacks' effect, token maker or equipment trigger happen twice. It is one of the most popular Mardu commanders on EDHREC.\n\nThe FF pool provides a strong attack-trigger suite: Adeline, Resplendent Cathar, Captain Lannery Storm, Sword of the Animist, Sun Titan, Godo, Bandit Warlord, Winota, Joiner of Forces and Genji Glove. Lightning Greaves and Swiftfoot Boots protect the board, Path to Exile and Swords to Plowshares remove blockers, and Akroma's Will, Farewell and Ruinous Ultimatum give mass effects.\n\nThe plan is to go wide, swing with Adeline and Winota, and double the token triggers. Godo and Genji Glove give extra combats. It is aggressive and strong in casual pods, though it is not cEDH speed.",
+   "synergies": [
+    "aggro",
+    "tokens",
+    "equipment"
+   ],
+   "keyFFCards": [
+    "Sword of the Animist",
+    "Adeline, Resplendent Cathar",
+    "Captain Lannery Storm",
+    "Sun Titan",
+    "Lightning Greaves",
+    "Akroma's Will",
+    "Swiftfoot Boots",
+    "Godo, Bandit Warlord",
+    "Farewell",
+    "Winota, Joiner of Forces",
+    "Path to Exile",
+    "Genji Glove",
+    "Swords to Plowshares",
+    "Chaos Warp",
+    "Ruinous Ultimatum",
+    "The Fire Crystal"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Krenko, Tin Street Kingpin",
+     "why": "Doubled goblin creation on attack"
+    },
+    {
+     "card": "Hero of Bladehold",
+     "why": "Doubled tokens and battle cry"
+    },
+    {
+     "card": "Windcrag Siege",
+     "why": "Extra tokens or doubled damage"
+    },
+    {
+     "card": "Etali, Primal Storm",
+     "why": "Doubled free spells on attack"
+    },
+    {
+     "card": "Anim Pakal, Thousandth Moon",
+     "why": "Doubled Gnome creation"
+    },
+    {
+     "card": "Fervent Charge",
+     "why": "Anthem for the horde"
+    },
+    {
+     "card": "Mardu Ascendancy",
+     "why": "Attack-trigger token engine"
+    }
+   ],
+   "combos": [
+    "Aurelia, the Warleader + Helm of the Host (both outside FF): infinite extra combats with doubled triggers",
+    "Godo, Bandit Warlord + Helm of the Host (Godo in FF-pool, Helm outside): copies Godo for extra combats"
+   ],
+   "strengths": [
+    "Doubles attack triggers",
+    "Strong Mardu pool in FF",
+    "Lots of equipment and extra combat"
+   ],
+   "weaknesses": [
+    "Needs creatures to survive",
+    "Vulnerable to sweepers",
+    "Three colors"
+   ],
+   "tips": [
+    "Cast Isshin after your attack triggers are in play",
+    "Protect with Greaves",
+    "Don't overextend into wipes"
+   ],
+   "power": 7
+  },
+  "packet": {
+   "name": "Isshin, Two Heavens as One",
+   "ci": "BRW",
+   "cost": "{R}{W}{B}",
+   "type": "Legendary Creature \u2014 Human Samurai",
+   "pt": "3/4",
+   "text": "If a creature attacking causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+   "sets": [
+    "fca"
+   ],
+   "edhrec": {
+    "decks": 31811,
+    "rank": 25,
+    "themes": [
+     "Aggro (1500)",
+     "Tokens (1440)",
+     "Attack Triggers (1389)",
+     "Extra Combats (788)",
+     "Equipment (391)",
+     "Samurai (295)",
+     "Legends (194)",
+     "Midrange (142)",
+     "Burn (139)",
+     "+1/+1 Counters (134)"
+    ],
+    "combos": [
+     "Aurelia, the Warleader + Helm of the Host",
+     "Godo, Bandit Warlord + Helm of the Host",
+     "Combat Celebrant + Helm of the Host",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Sword of the Animist (syn 44%, in 52%)",
+    "Adeline, Resplendent Cathar (syn 42%, in 59%)",
+    "Captain Lannery Storm (syn 39%, in 46%)",
+    "Sun Titan (syn 25%, in 36%)",
+    "Lightning Greaves (syn 16%, in 50%)",
+    "Akroma's Will (syn 15%, in 29%)",
+    "Swiftfoot Boots (syn 13%, in 44%)",
+    "Godo, Bandit Warlord (syn 12%, in 14%)",
+    "Farewell (syn 12%, in 21%)",
+    "Winota, Joiner of Forces (syn 11%, in 13%)",
+    "Path to Exile (syn 10%, in 57%)",
+    "Vandalblast (syn 8%, in 18%)",
+    "Genji Glove (syn 8%, in 10%)",
+    "Swords to Plowshares (syn 7%, in 69%)",
+    "Chaos Warp (syn 7%, in 23%)",
+    "Ruinous Ultimatum (syn 7%, in 46%)",
+    "Explorer's Scope (syn 6%, in 7%)",
+    "Clever Concealment (syn 5%, in 10%)",
+    "Rogue's Passage (syn 5%, in 29%)",
+    "Slayers' Stronghold (syn 5%, in 9%)",
+    "Mountain (syn 4%, in 98%)",
+    "Clifftop Retreat (syn 4%, in 56%)",
+    "Austere Command (syn 3%, in 10%)",
+    "The Fire Crystal (syn 3%, in 6%)",
+    "Plains (syn 3%, in 98%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Krenko, Tin Street Kingpin (syn 49%, in 57%)",
+    "Windcrag Siege (syn 43%, in 61%)",
+    "Etali, Primal Storm (syn 42%, in 50%)",
+    "Fervent Charge (syn 40%, in 47%)",
+    "Anim Pakal, Thousandth Moon (syn 39%, in 52%)",
+    "Hero of Bladehold (syn 38%, in 47%)",
+    "Skyknight Vanguard (syn 37%, in 42%)",
+    "Mardu Ascendancy (syn 37%, in 42%)",
+    "Aurelia, the Law Above (syn 34%, in 43%)",
+    "Otharri, Suns' Glory (syn 33%, in 38%)",
+    "Brutal Hordechief (syn 33%, in 37%)",
+    "Caesar, Legion's Emperor (syn 32%, in 41%)",
+    "Iroas, God of Victory (syn 32%, in 40%)",
+    "Alesha, Who Laughs at Fate (syn 31%, in 44%)",
+    "Commissar Severina Raine (syn 31%, in 37%)",
+    "Aurelia, the Warleader (syn 29%, in 47%)",
+    "Zurgo Stormrender (syn 28%, in 37%)",
+    "Reconnaissance (syn 27%, in 39%)",
+    "Audacious Thief (syn 26%, in 28%)",
+    "Myrel, Shield of Argive (syn 25%, in 31%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Jodah, the Unifier",
+   "tagline": "Five-color legends matter with free cascade-style casts.",
+   "archetype": "Legends matter good stuff",
+   "overview": "Jodah pumps every legendary creature and casts a free lesser-cost legendary card whenever you cast a legendary spell from your hand. Stack legends and you hit a free spell each turn, with the army getting larger anthem bonuses.\n\nFF has an unusually deep legend pool: Relic of Legends, Serah Farron, Kenrith, Venat, Najeela, Lightning, Atraxa and Ragavan are all in the pool, along with Counterspell, Farseek and Swiftfoot Boots. The deck wants as many legends as possible with ETB or attack value.\n\nCurve legends, chain the Jodah triggers, and attack with oversized legends. It is a legendary good-stuff deck rather than a combo.",
+   "synergies": [
+    "legends",
+    "big-mana",
+    "aggro"
+   ],
+   "keyFFCards": [
+    "Relic of Legends",
+    "Serah Farron",
+    "Kenrith, the Returned King",
+    "Venat, Heart of Hydaelyn",
+    "Najeela, the Blade-Blossom",
+    "Counterspell",
+    "Farseek",
+    "Lightning Greaves",
+    "Atraxa, Grand Unifier",
+    "Lightning, Army of One",
+    "Swords to Plowshares",
+    "Ragavan, Nimble Pilferer",
+    "Path to Exile",
+    "Night's Whisper",
+    "Chromatic Lantern",
+    "Birds of Paradise"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Urza's Ruinous Blast",
+     "why": "Legendary one-sided wipe"
+    },
+    {
+     "card": "Sisay, Weatherlight Captain",
+     "why": "Legend tutor and mana"
+    },
+    {
+     "card": "Primevals' Glorious Rebirth",
+     "why": "Legendary reanimation"
+    },
+    {
+     "card": "Annie Joins Up",
+     "why": "Legendary free ETB"
+    },
+    {
+     "card": "Heroes' Podium",
+     "why": "Legendary anthem"
+    },
+    {
+     "card": "Shanid, Sleepers' Scourge",
+     "why": "Legendary value"
+    },
+    {
+     "card": "Plaza of Heroes",
+     "why": "Legend land"
+    }
+   ],
+   "combos": [
+    "Najeela, the Blade-Blossom + Esika, God of the Tree (Najeela FF-pool, Esika outside): extra combat engine",
+    "Jodah + any legend with high cost (FF-pool): free spell cascade"
+   ],
+   "strengths": [
+    "Deep legend pool",
+    "Cascade-like value",
+    "Strong anthem"
+   ],
+   "weaknesses": [
+    "Five colors",
+    "Needs many legends",
+    "Fragile mana"
+   ],
+   "tips": [
+    "Cast legends from hand",
+    "Protect Jodah",
+    "Include enough ramp"
+   ],
+   "power": 5
+  },
+  "packet": {
+   "name": "Jodah, the Unifier",
+   "ci": "BGRUW",
+   "cost": "{W}{U}{B}{R}{G}",
+   "type": "Legendary Creature \u2014 Human Wizard",
+   "pt": "5/5",
+   "text": "Legendary creatures you control get +X/+X, where X is the number of legendary creatures you control.\nWhenever you cast a legendary spell from your hand, exile cards from the top of your library until you exile a legendary nonland card with lesser mana value. You may cast that card without paying its mana cost. Put the rest on the bottom of your library in a random order.",
+   "sets": [
+    "fca"
+   ],
+   "edhrec": {
+    "decks": 34968,
+    "rank": 17,
+    "themes": [
+     "Legends (3211)",
+     "Historic (1009)",
+     "Cascade (858)",
+     "Aggro (283)",
+     "+1/+1 Counters (277)",
+     "Good Stuff (252)",
+     "Humans (201)",
+     "Planeswalkers (147)",
+     "Combo (145)",
+     "Midrange (132)"
+    ],
+    "combos": [
+     "Najeela, the Blade-Blossom + Esika, God of the Tree",
+     "Najeela, the Blade-Blossom + Faeburrow Elder",
+     "Ratadrabik of Urborg + Boromir, Warden of the Tower",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Relic of Legends (syn 43%, in 50%)",
+    "Serah Farron (syn 30%, in 32%)",
+    "Kenrith, the Returned King (syn 29%, in 32%)",
+    "Venat, Heart of Hydaelyn (syn 18%, in 20%)",
+    "Najeela, the Blade-Blossom (syn 18%, in 20%)",
+    "Counterspell (syn 14%, in 38%)",
+    "Farseek (syn 12%, in 55%)",
+    "Lightning Greaves (syn 11%, in 27%)",
+    "Atraxa, Grand Unifier (syn 10%, in 13%)",
+    "Lightning, Army of One (syn 10%, in 11%)",
+    "Swords to Plowshares (syn 9%, in 48%)",
+    "Ragavan, Nimble Pilferer (syn 9%, in 13%)",
+    "Path to Exile (syn 9%, in 39%)",
+    "Nature's Lore (syn 8%, in 35%)",
+    "Night's Whisper (syn 8%, in 9%)",
+    "Chromatic Lantern (syn 8%, in 58%)",
+    "Nomad Outpost (syn 8%, in 19%)",
+    "Birds of Paradise (syn 7%, in 33%)",
+    "Commander's Sphere (syn 7%, in 20%)",
+    "Cultivate (syn 6%, in 41%)",
+    "Akroma's Will (syn 6%, in 9%)",
+    "Three Visits (syn 6%, in 29%)",
+    "Rampant Growth (syn 6%, in 24%)",
+    "Swiftfoot Boots (syn 6%, in 19%)",
+    "Clive's Hideaway (syn 6%, in 8%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Urza's Ruinous Blast (syn 48%, in 53%)",
+    "Sisay, Weatherlight Captain (syn 44%, in 48%)",
+    "Primevals' Glorious Rebirth (syn 40%, in 45%)",
+    "Annie Joins Up (syn 39%, in 46%)",
+    "Heroes' Podium (syn 38%, in 41%)",
+    "Shanid, Sleepers' Scourge (syn 38%, in 41%)",
+    "Jhoira, Weatherlight Captain (syn 36%, in 41%)",
+    "Plaza of Heroes (syn 35%, in 43%)",
+    "Reki, the History of Kamigawa (syn 31%, in 33%)",
+    "Esika, God of the Tree (syn 31%, in 37%)",
+    "Hajar, Loyal Bodyguard (syn 31%, in 34%)",
+    "Kellan, the Kid (syn 30%, in 33%)",
+    "Surrak Dragonclaw (syn 29%, in 32%)",
+    "Kutzil, Malamet Exemplar (syn 28%, in 33%)",
+    "Kethis, the Hidden Hand (syn 27%, in 29%)",
+    "Flowering of the White Tree (syn 27%, in 30%)",
+    "Great Hall of the Citadel (syn 27%, in 31%)",
+    "Ratadrabik of Urborg (syn 26%, in 28%)",
+    "Shalai, Voice of Plenty (syn 23%, in 27%)",
+    "Vraska Joins Up (syn 23%, in 26%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Kain, Traitorous Dragoon",
+   "tagline": "A political goad commander that gives opponents a gift for card advantage.",
+   "archetype": "Group-slug politics",
+   "overview": "Kain is a three-mana 2/4 that has flying on your turn and gives himself to the player he hits. You draw that many cards, create Treasure and lose life equal to damage dealt. He is a politics and goad commander that gives opponents the damage and pings.\n\nFF offers Eye of Nidhogg, Sword of the Animist, Buster Sword, World Map, Thought Vessel, Exsanguinate, Zenos yae Galvus, Gix, Vincent's Limit Break and The Darkness Crystal. Pair Kain with equipment and forced-combat cards like Eye of Nidhogg. Darksteel Plate keeps him safe.\n\nAttack with Kain, hand him to the best target, steal the cards and Treasure, and use him for a group slug plan.",
+   "synergies": [
+    "voltron",
+    "control",
+    "equipment"
+   ],
+   "keyFFCards": [
+    "Eye of Nidhogg",
+    "Sword of the Animist",
+    "Buster Sword",
+    "Rogue's Passage",
+    "World Map",
+    "Thought Vessel",
+    "Exsanguinate",
+    "Zenos yae Galvus",
+    "Gix, Yawgmoth Praetor",
+    "Swiftfoot Boots",
+    "The Darkness Crystal",
+    "Vincent's Limit Break",
+    "Overkill",
+    "Mask of Memory",
+    "Summon: Primal Odin",
+    "Hero's Blade"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Parasitic Impetus",
+     "why": "Forces combat and drains"
+    },
+    {
+     "card": "Homeward Path",
+     "why": "Gets Kain back"
+    },
+    {
+     "card": "Bloodthirsty Blade",
+     "why": "Goad equipment"
+    },
+    {
+     "card": "Vampiric Link",
+     "why": "Lifelink aura"
+    },
+    {
+     "card": "Ghoulish Impetus",
+     "why": "Goad aura"
+    },
+    {
+     "card": "Assault Suit",
+     "why": "Goad and sacrifice"
+    },
+    {
+     "card": "Vow of Malice",
+     "why": "Goad aura"
+    }
+   ],
+   "combos": [
+    "Peer into the Abyss + Underworld Dreams (both outside FF): lethal draw loops",
+    "Sheoldred, the Apocalypse + Peer into the Abyss (outside FF): drains opponents"
+   ],
+   "strengths": [
+    "Politics",
+    "Card advantage",
+    "Treasure ramp"
+   ],
+   "weaknesses": [
+    "Gives away your commander",
+    "Vulnerable to life loss",
+    "Unconventional"
+   ],
+   "tips": [
+    "Choose a safe target",
+    "Use Treasure to rebuy",
+    "Equip with protection"
+   ],
+   "power": 4
+  },
+  "packet": {
+   "name": "Kain, Traitorous Dragoon",
+   "ci": "B",
+   "cost": "{2}{B}",
+   "type": "Legendary Creature \u2014 Human Knight",
+   "pt": "2/4",
+   "text": "Jump \u2014 During your turn, Kain has flying.\nWhenever Kain deals combat damage to a player, that player gains control of Kain. If they do, you draw that many cards, create that many tapped Treasure tokens, then lose that much life.",
+   "sets": [
+    "fin",
+    "pfin"
+   ],
+   "edhrec": {
+    "decks": 1325,
+    "rank": 1488,
+    "themes": [
+     "Voltron (75)",
+     "Equipment (49)",
+     "Group Slug (48)",
+     "Forced Combat (45)",
+     "Group Hug (26)",
+     "Artifacts (23)",
+     "Aggro (21)",
+     "Donate (20)",
+     "Auras (17)",
+     "Tokens (11)"
+    ],
+    "combos": [
+     "Peer into the Abyss + Underworld Dreams",
+     "Sheoldred, the Apocalypse + Peer into the Abyss",
+     "Enduring Tenacity + Bloodthirsty Conqueror",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Eye of Nidhogg (syn 72%, in 72%)",
+    "Sword of the Animist (syn 56%, in 60%)",
+    "Buster Sword (syn 30%, in 31%)",
+    "Rogue's Passage (syn 30%, in 50%)",
+    "World Map (syn 25%, in 27%)",
+    "Thought Vessel (syn 25%, in 48%)",
+    "Exsanguinate (syn 23%, in 48%)",
+    "Zenos yae Galvus (syn 22%, in 25%)",
+    "Gix, Yawgmoth Praetor (syn 20%, in 25%)",
+    "Swiftfoot Boots (syn 17%, in 49%)",
+    "The Darkness Crystal (syn 17%, in 37%)",
+    "Vincent's Limit Break (syn 16%, in 18%)",
+    "Overkill (syn 13%, in 19%)",
+    "Mask of Memory (syn 13%, in 16%)",
+    "Summon: Primal Odin (syn 12%, in 15%)",
+    "Hero's Blade (syn 10%, in 11%)",
+    "Al Bhed Salvagers (syn 9%, in 12%)",
+    "Wrecking Ball Arm (syn 7%, in 7%)",
+    "Coveted Jewel (syn 7%, in 7%)",
+    "Night's Whisper (syn 6%, in 32%)",
+    "Trailblazer's Boots (syn 6%, in 8%)",
+    "Command Beacon (syn 6%, in 14%)",
+    "Demolition Field (syn 6%, in 11%)",
+    "Varragoth, Bloodsky Sire (syn 5%, in 9%)",
+    "Darksteel Plate (syn 5%, in 7%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Parasitic Impetus (syn 76%, in 76%)",
+    "Homeward Path (syn 75%, in 77%)",
+    "Bloodthirsty Blade (syn 74%, in 75%)",
+    "Vampiric Link (syn 71%, in 73%)",
+    "Ghoulish Impetus (syn 71%, in 72%)",
+    "Assault Suit (syn 66%, in 66%)",
+    "Vow of Malice (syn 56%, in 56%)",
+    "Vow of Torment (syn 54%, in 54%)",
+    "Coercive Impetus (syn 50%, in 50%)",
+    "Disciple of the Vault (syn 48%, in 50%)",
+    "Scrawling Crawler (syn 47%, in 51%)",
+    "Supernatural Stamina (syn 46%, in 54%)",
+    "Fungal Fortitude (syn 44%, in 45%)",
+    "Undying Malice (syn 42%, in 52%)",
+    "Fake Your Own Death (syn 38%, in 46%)",
+    "Silent Arbiter (syn 37%, in 39%)",
+    "Vorpal Sword (syn 37%, in 41%)",
+    "Underworld Dreams (syn 37%, in 43%)",
+    "Mirkwood Bats (syn 36%, in 44%)",
+    "Feign Death (syn 36%, in 44%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Kimahri, Valiant Guardian",
+   "tagline": "A growing Cat that copies the best creature at combat.",
+   "archetype": "Clone voltron",
+   "overview": "Kimahri is a four-mana vigilance 3/3 that grows each combat, taps an opposing creature, and can become a copy of it. He gets bigger each turn and copies the best opposing creature.\n\nFF offers Bred for the Hunt, Rikku, Sphere Grid, Altered Ego, Rite of Replication, Hardened Scales, Farseek, Relm's Sketching, Duskshell Crawler, Inspiring Call, Three Visits and Lulu. Clone effects can copy Kimahri.\n\nAttack each turn, copy the best creature, and grow. It is a Simic clone and counters deck.",
+   "synergies": [
+    "copy",
+    "counters",
+    "voltron"
+   ],
+   "keyFFCards": [
+    "Bred for the Hunt",
+    "Rikku, Resourceful Guardian",
+    "Sphere Grid",
+    "Altered Ego",
+    "Rite of Replication",
+    "Hardened Scales",
+    "Farseek",
+    "Relm's Sketching",
+    "Duskshell Crawler",
+    "Inspiring Call",
+    "Three Visits",
+    "Lulu, Stern Guardian",
+    "The Earth Crystal",
+    "Forgotten Ancient",
+    "Sin, Unending Cataclysm",
+    "Flash Photography"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Verity Circle",
+     "why": "Draw and tap"
+    },
+    {
+     "card": "Spark Double",
+     "why": "Clone effect that copies Kimahri or the best creature on board"
+    },
+    {
+     "card": "Progenitor Mimic",
+     "why": "Clone effect that copies Kimahri or the best creature on board"
+    },
+    {
+     "card": "Phyrexian Metamorph",
+     "why": "Clone effect that copies Kimahri or the best creature on board"
+    },
+    {
+     "card": "Clever Impersonator",
+     "why": "Clone effect that copies Kimahri or the best creature on board"
+    },
+    {
+     "card": "Sakashima of a Thousand Faces",
+     "why": "Clone effect that copies Kimahri or the best creature on board"
+    },
+    {
+     "card": "Kodama of the West Tree",
+     "why": "Synergizes with your counter engine"
+    }
+   ],
+   "combos": [
+    "Biovisionary + Rite of Replication (Biovisionary outside FF, Rite in FF-pool): win lines",
+    "Kimahri + Rite of Replication (both FF-pool): copy Kimahri with counters"
+   ],
+   "strengths": [
+    "Grows naturally",
+    "Taps blockers",
+    "Strong clone pool"
+   ],
+   "weaknesses": [
+    "Needs combat",
+    "Slow",
+    "Weak to removal"
+   ],
+   "tips": [
+    "Copy the best target",
+    "Use Hardened Scales",
+    "Protect Kimahri"
+   ],
+   "power": 4
+  },
+  "packet": {
+   "name": "Kimahri, Valiant Guardian",
+   "ci": "GU",
+   "cost": "{2}{G}{U}",
+   "type": "Legendary Creature \u2014 Cat Warrior",
+   "pt": "3/3",
+   "text": "Vigilance\nRonso Rage \u2014 At the beginning of combat on your turn, put a +1/+1 counter on Kimahri and tap target creature an opponent controls. Then you may have Kimahri become a copy of that creature, except its name is Kimahri, Valiant Guardian and it has vigilance and this ability.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 1157,
+    "rank": 1608,
+    "themes": [
+     "Clones (113)",
+     "+1/+1 Counters (79)",
+     "Voltron (23)",
+     "Control (12)",
+     "Tokens (10)",
+     "Aggro (8)",
+     "Midrange (8)",
+     "Spell Copy (8)",
+     "Proliferate (6)",
+     "Ramp (6)"
+    ],
+    "combos": [
+     "Hullbreaker Horror + Sol Ring",
+     "Biovisionary + Rite of Replication",
+     "Naga Fleshcrafter + Biovisionary",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Bred for the Hunt (syn 53%, in 59%)",
+    "Rikku, Resourceful Guardian (syn 53%, in 54%)",
+    "Sphere Grid (syn 45%, in 50%)",
+    "Altered Ego (syn 43%, in 47%)",
+    "Rite of Replication (syn 40%, in 47%)",
+    "Hardened Scales (syn 39%, in 57%)",
+    "Farseek (syn 32%, in 58%)",
+    "Relm's Sketching (syn 32%, in 33%)",
+    "Duskshell Crawler (syn 29%, in 32%)",
+    "Inspiring Call (syn 28%, in 42%)",
+    "Three Visits (syn 27%, in 53%)",
+    "Lulu, Stern Guardian (syn 27%, in 27%)",
+    "Nature's Lore (syn 24%, in 57%)",
+    "Forgotten Ancient (syn 24%, in 35%)",
+    "The Earth Crystal (syn 22%, in 27%)",
+    "Sin, Unending Cataclysm (syn 21%, in 24%)",
+    "O'aka, Traveling Merchant (syn 21%, in 22%)",
+    "Fight Rigging (syn 20%, in 21%)",
+    "Overflowing Basin (syn 20%, in 42%)",
+    "Swiftfoot Boots (syn 19%, in 43%)",
+    "Flooded Grove (syn 18%, in 62%)",
+    "An Offer You Can't Refuse (syn 17%, in 41%)",
+    "Rogue's Passage (syn 17%, in 41%)",
+    "Exotic Orchard (syn 16%, in 42%)",
+    "Maester Seymour (syn 14%, in 15%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Verity Circle (syn 54%, in 55%)",
+    "Spark Double (syn 43%, in 52%)",
+    "Progenitor Mimic (syn 42%, in 46%)",
+    "Phyrexian Metamorph (syn 39%, in 48%)",
+    "Clever Impersonator (syn 38%, in 44%)",
+    "Sakashima of a Thousand Faces (syn 38%, in 43%)",
+    "Irenicus's Vile Duplication (syn 38%, in 44%)",
+    "Kodama of the West Tree (syn 35%, in 38%)",
+    "Glasspool Mimic (syn 34%, in 38%)",
+    "Naga Fleshcrafter (syn 34%, in 35%)",
+    "Mirror Box (syn 34%, in 37%)",
+    "Irma, Part-Time Mutant (syn 31%, in 33%)",
+    "Quantum Misalignment (syn 31%, in 34%)",
+    "Phantasmal Image (syn 30%, in 33%)",
+    "Herd Heirloom (syn 30%, in 32%)",
+    "Silent Hallcreeper (syn 28%, in 30%)",
+    "Double Major (syn 27%, in 35%)",
+    "Vizier of Many Faces (syn 26%, in 27%)",
+    "Chameleon, Master of Disguise (syn 26%, in 28%)",
+    "Mirrorhall Mimic (syn 26%, in 27%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Kuja, Genome Sorcerer // Trance Kuja, Fate Defied",
+   "tagline": "Make a Wizard every turn and ping the table with every spell.",
+   "archetype": "Wizard burn spellslinger",
+   "overview": "Kuja makes a 0/1 Wizard at each end step that pings opponents when you cast noncreature spells. With four Wizards, he flips into Trance Kuja, doubling all damage from Wizards.\n\nFF offers Black Waltz No. 3, Circle of Power, Black Mage's Rod, Cornered by Black Mages, Transpose, Lindblum, Queen Brahne, Mysidian Elder, Lightning Bolt, Fandaniel and Night's Whisper. The Destined Black Mage and Vivi's Persistence add synergy. The deck is a burn-and-draw machine.\n\nCast cheap spells to ping, flip Kuja, and win with double damage. It is a popular mono Rakdos deck.",
+   "synergies": [
+    "wizards",
+    "spellslinger",
+    "tokens"
+   ],
+   "keyFFCards": [
+    "Black Waltz No. 3",
+    "Circle of Power",
+    "Black Mage's Rod",
+    "Cornered by Black Mages",
+    "Transpose",
+    "Lindblum, Industrial Regency",
+    "Queen Brahne",
+    "Mysidian Elder",
+    "Lightning Bolt",
+    "Fandaniel, Telophoroi Ascian",
+    "Night's Whisper",
+    "Vivi's Persistence",
+    "The Destined Black Mage",
+    "Mizzix's Mastery",
+    "Laughing Mad",
+    "Dark Confidant"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Coruscation Mage",
+     "why": "Rewards a Wizard-heavy board"
+    },
+    {
+     "card": "Harmonic Prodigy",
+     "why": "Doubles triggers"
+    },
+    {
+     "card": "Storm-Kiln Artist",
+     "why": "Spellslinger payoff"
+    },
+    {
+     "card": "Guttersnipe",
+     "why": "Burn payoff"
+    },
+    {
+     "card": "Artist's Talent",
+     "why": "Spell cost reduction"
+    },
+    {
+     "card": "Collective Inferno",
+     "why": "Burn that triggers spellslinger payoffs"
+    },
+    {
+     "card": "Thrill of Possibility",
+     "why": "Cheap spell that triggers prowess and cost reduction"
+    }
+   ],
+   "combos": [
+    "Dualcaster Mage + Saw in Half (both outside FF): combo loops",
+    "Dualcaster Mage + Twinflame (outside FF): infinite hasty Wizards"
+   ],
+   "strengths": [
+    "Steady pings",
+    "Doubled damage",
+    "Deep Wizard pool"
+   ],
+   "weaknesses": [
+    "Needs noncreature spells",
+    "Slow without Wizards",
+    "Fragile tokens"
+   ],
+   "tips": [
+    "Cast spells after the tokens",
+    "Flip Kuja quickly",
+    "Keep cheap burn"
+   ],
+   "power": 6
+  },
+  "packet": {
+   "name": "Kuja, Genome Sorcerer // Trance Kuja, Fate Defied",
+   "ci": "BR",
+   "cost": "{2}{B}{R}",
+   "type": "Legendary Creature \u2014 Human Mutant Wizard // Legendary Creature \u2014 Avatar Wizard",
+   "pt": "3/4",
+   "text": "At the beginning of your end step, create a tapped 0/1 black Wizard creature token with \"Whenever you cast a noncreature spell, this token deals 1 damage to each opponent.\" Then if you control four or more Wizards, transform Kuja.\n//\nFlare Star \u2014 If a Wizard you control would deal damage to a permanent or player, it deals double that damage instead.",
+   "sets": [
+    "fin",
+    "pfin"
+   ],
+   "edhrec": {
+    "decks": 24377,
+    "rank": 41,
+    "themes": [
+     "Burn (1765)",
+     "Spellslinger (1630)",
+     "Wizards (802)",
+     "Group Slug (279)",
+     "Tokens (278)",
+     "Storm (141)",
+     "Pingers (126)",
+     "Aggro (119)",
+     "Combo (93)",
+     "Control (60)"
+    ],
+    "combos": [
+     "Dualcaster Mage + Saw in Half",
+     "Dualcaster Mage + Twinflame",
+     "Reiterate + Mana Geyser",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Black Waltz No. 3 (syn 84%, in 92%)",
+    "Circle of Power (syn 83%, in 90%)",
+    "Black Mage's Rod (syn 81%, in 90%)",
+    "Cornered by Black Mages (syn 80%, in 88%)",
+    "Transpose (syn 73%, in 79%)",
+    "Lindblum, Industrial Regency (syn 71%, in 79%)",
+    "Queen Brahne (syn 70%, in 76%)",
+    "Mysidian Elder (syn 70%, in 76%)",
+    "Lightning Bolt (syn 50%, in 69%)",
+    "Fandaniel, Telophoroi Ascian (syn 47%, in 51%)",
+    "Night's Whisper (syn 46%, in 67%)",
+    "Vivi's Persistence (syn 41%, in 45%)",
+    "Mizzix's Mastery (syn 40%, in 45%)",
+    "Dark Confidant (syn 33%, in 38%)",
+    "Big Score (syn 32%, in 55%)",
+    "Laughing Mad (syn 32%, in 36%)",
+    "Light Up the Stage (syn 32%, in 40%)",
+    "Dark Ritual (syn 30%, in 74%)",
+    "Kefka, Dancing Mad (syn 25%, in 28%)",
+    "Overkill (syn 23%, in 26%)",
+    "Midgar, City of Mako (syn 23%, in 28%)",
+    "The Destined Black Mage (syn 21%, in 22%)",
+    "Vandalblast (syn 21%, in 51%)",
+    "Gogo, Mysterious Mime (syn 20%, in 23%)",
+    "Path of Ancestry (syn 20%, in 36%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Coruscation Mage (syn 75%, in 84%)",
+    "Harmonic Prodigy (syn 73%, in 80%)",
+    "Storm-Kiln Artist (syn 50%, in 62%)",
+    "Guttersnipe (syn 49%, in 58%)",
+    "Artist's Talent (syn 47%, in 52%)",
+    "Collective Inferno (syn 40%, in 46%)",
+    "Fiery Inscription (syn 40%, in 45%)",
+    "Thrill of Possibility (syn 37%, in 55%)",
+    "Faithless Looting (syn 37%, in 64%)",
+    "Gandalf, Goblins' Bane (syn 36%, in 39%)",
+    "Boltwave (syn 36%, in 42%)",
+    "Roaming Throne (syn 34%, in 40%)",
+    "Sign in Blood (syn 34%, in 56%)",
+    "Mana Geyser (syn 34%, in 48%)",
+    "Tomik, Izzet Sparkmage (syn 33%, in 42%)",
+    "Wizard's Lightning (syn 32%, in 34%)",
+    "Gleeful Arsonist (syn 32%, in 42%)",
+    "City on Fire (syn 31%, in 37%)",
+    "Demand Answers (syn 30%, in 42%)",
+    "Flashback (syn 30%, in 35%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Locke, Treasure Hunter",
+   "tagline": "An evasive Rogue that mills both players and steals the spells.",
+   "archetype": "Rakdos theft treasure",
+   "overview": "Locke is a three-mana Rakdos Rogue that cannot be blocked by creatures with greater power. When he attacks each player mills, you make Treasure for land milled, and you can cast the milled spells that turn.\n\nFF offers Vaan, Professional Face-Breaker, Kefka, Big Score, Reanimate, Ragavan, Deadly Dispute, Espers to Magicite, Rise of the Dark Realms, Captain Lannery Storm, Gogo, Exotic Orchard and Hellkite Tyrant. Treasure, theft and aggression are the core.\n\nAttack with Locke, steal spells and ramp. It is a fun aggressive deck.",
+   "synergies": [
+    "treasure",
+    "aggro",
+    "graveyard"
+   ],
+   "keyFFCards": [
+    "Vaan, Street Thief",
+    "Professional Face-Breaker",
+    "Kefka, Dancing Mad",
+    "Big Score",
+    "Reanimate",
+    "Ragavan, Nimble Pilferer",
+    "Deadly Dispute",
+    "Espers to Magicite",
+    "Rise of the Dark Realms",
+    "Captain Lannery Storm",
+    "Gogo, Mysterious Mime",
+    "Exotic Orchard",
+    "Anger",
+    "Triple Triad",
+    "Reno and Rude",
+    "Hellkite Tyrant"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Gonti, Night Minister",
+     "why": "Steal cards"
+    },
+    {
+     "card": "Xorn",
+     "why": "Treasure doubler"
+    },
+    {
+     "card": "Laughing Jasper Flint",
+     "why": "Exile value"
+    },
+    {
+     "card": "Grim Hireling",
+     "why": "Treasure generation"
+    },
+    {
+     "card": "Goldspan Dragon",
+     "why": "Treasure payoff"
+    },
+    {
+     "card": "Rev, Tithe Extractor",
+     "why": "Treasure generation"
+    },
+    {
+     "card": "Rain of Riches",
+     "why": "Treasure generation"
+    }
+   ],
+   "combos": [
+    "Brass's Bounty + Revel in Riches (both outside FF): Treasure win",
+    "Dualcaster Mage + Saw in Half (outside FF): combo loop"
+   ],
+   "strengths": [
+    "Evasion",
+    "Treasure",
+    "Value"
+   ],
+   "weaknesses": [
+    "Fragile",
+    "Needs tokens",
+    "Low pressure"
+   ],
+   "tips": [
+    "Attack each turn",
+    "Use Treasure to double-spell",
+    "Protect Locke"
+   ],
+   "power": 4
+  },
+  "packet": {
+   "name": "Locke, Treasure Hunter",
+   "ci": "BR",
+   "cost": "{1}{B}{R}",
+   "type": "Legendary Creature \u2014 Human Rogue",
+   "pt": "2/3",
+   "text": "Locke can't be blocked by creatures with greater power.\nMug \u2014 Whenever Locke attacks, each player mills a card. If a land card was milled this way, create a Treasure token. Until end of turn, you may cast a spell from among those cards.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 1423,
+    "rank": 1432,
+    "themes": [
+     "Theft (115)",
+     "Treasure (67)",
+     "Reanimator (40)",
+     "Tokens (30)",
+     "Mill (25)",
+     "Artifacts (21)",
+     "Burn (11)",
+     "Aggro (9)",
+     "Combo (7)",
+     "Graveyard (7)"
+    ],
+    "combos": [
+     "Brass's Bounty + Revel in Riches",
+     "Dualcaster Mage + Saw in Half",
+     "Prosper, Tome-Bound + Professional Face-Breaker + Sensei's Divining Top + Xorn",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Vaan, Street Thief (syn 61%, in 62%)",
+    "Professional Face-Breaker (syn 56%, in 74%)",
+    "Kefka, Dancing Mad (syn 50%, in 54%)",
+    "Big Score (syn 36%, in 58%)",
+    "Reanimate (syn 32%, in 55%)",
+    "Ragavan, Nimble Pilferer (syn 32%, in 43%)",
+    "Deadly Dispute (syn 30%, in 59%)",
+    "Espers to Magicite (syn 30%, in 31%)",
+    "Rise of the Dark Realms (syn 28%, in 32%)",
+    "Captain Lannery Storm (syn 26%, in 30%)",
+    "Gogo, Mysterious Mime (syn 22%, in 25%)",
+    "Exotic Orchard (syn 21%, in 52%)",
+    "Anger (syn 20%, in 33%)",
+    "Triple Triad (syn 20%, in 21%)",
+    "Lightning Greaves (syn 18%, in 53%)",
+    "Rogue's Passage (syn 18%, in 38%)",
+    "Strago and Relm (syn 15%, in 16%)",
+    "Midgar, City of Mako (syn 15%, in 21%)",
+    "Ancient Copper Dragon (syn 14%, in 19%)",
+    "Sepulchral Primordial (syn 12%, in 14%)",
+    "Shadow, Mysterious Assassin (syn 12%, in 13%)",
+    "Overkill (syn 11%, in 14%)",
+    "Reno and Rude (syn 10%, in 10%)",
+    "Hellkite Tyrant (syn 10%, in 14%)",
+    "Chromatic Lantern (syn 9%, in 10%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Gonti, Night Minister (syn 50%, in 52%)",
+    "Xorn (syn 49%, in 58%)",
+    "Laughing Jasper Flint (syn 46%, in 48%)",
+    "Grim Hireling (syn 45%, in 55%)",
+    "Goldspan Dragon (syn 41%, in 52%)",
+    "Rev, Tithe Extractor (syn 40%, in 42%)",
+    "Guild Artisan (syn 38%, in 39%)",
+    "Rain of Riches (syn 38%, in 43%)",
+    "Thieving Varmint (syn 35%, in 36%)",
+    "Kellogg, Dangerous Mind (syn 35%, in 40%)",
+    "Tinybones, the Pickpocket (syn 35%, in 37%)",
+    "Sticky Fingers (syn 35%, in 37%)",
+    "Etali, Primal Storm (syn 33%, in 40%)",
+    "Crime Novelist (syn 33%, in 39%)",
+    "Blood Money (syn 29%, in 34%)",
+    "Thieves' Tools (syn 29%, in 31%)",
+    "Smaug, Wicked Worm (syn 28%, in 39%)",
+    "Academy Manufactor (syn 28%, in 36%)",
+    "Mastermind Plum (syn 28%, in 29%)",
+    "Alchemist's Talent (syn 28%, in 32%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Lyse Hext",
+   "tagline": "A prowess double striker that makes every noncreature spell cheaper.",
+   "archetype": "Prowess spellslinger voltron",
+   "overview": "Lyse is a three-mana prowess Human Monk that reduces noncreature spells by one and gets double strike after two noncreature spells. She is a Voltron/spellslinger commander.\n\nFF offers Combat Tutorial, Brainstorm, Archmage Emeritus, Alphinaud and Alisaie Leveilleur, Swiftfoot Boots, Astrologian's Planisphere, Talisman of Progress, Sram, Cut a Deal, Hraesvelgr of the First Brood, Secret Rendezvous and Magic Damper. Auras and equipment make her larger.\n\nCast cheap spells, swing with double strike, and win in combat.",
+   "synergies": [
+    "voltron",
+    "spellslinger",
+    "wizards"
+   ],
+   "keyFFCards": [
+    "Combat Tutorial",
+    "Brainstorm",
+    "Archmage Emeritus",
+    "Alphinaud Leveilleur",
+    "Alisaie Leveilleur",
+    "Swiftfoot Boots",
+    "Astrologian's Planisphere",
+    "Talisman of Progress",
+    "Sram, Senior Edificer",
+    "Rogue's Passage",
+    "Cut a Deal",
+    "Hraesvelgr of the First Brood",
+    "Secret Rendezvous",
+    "Magic Damper",
+    "Brilliant Wings",
+    "Ishgard, the Holy See"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Enter the Enigma",
+     "why": "Draw and evasion"
+    },
+    {
+     "card": "Rebellious Strike",
+     "why": "Pump that helps connect"
+    },
+    {
+     "card": "Cartouche of Knowledge",
+     "why": "Aura that supports the voltron plan"
+    },
+    {
+     "card": "Shelter",
+     "why": "Protects key creatures from removal"
+    },
+    {
+     "card": "Feather of Flight",
+     "why": "Aura that supports the voltron plan"
+    },
+    {
+     "card": "Slip Through Space",
+     "why": "Evasion to push damage through"
+    },
+    {
+     "card": "Frantic Search",
+     "why": "Cheap spell that triggers prowess and cost reduction"
+    }
+   ],
+   "combos": [
+    "Sensei's Divining Top + The Reality Chip + Lyse Hext (outside FF): draw loop",
+    "Sensei's Divining Top + Mystic Forge + Lyse Hext (outside FF): draw loop"
+   ],
+   "strengths": [
+    "Cheap spells",
+    "Double strike",
+    "Protection"
+   ],
+   "weaknesses": [
+    "Fragile",
+    "Needs spells",
+    "Removal"
+   ],
+   "tips": [
+    "Cast multiple spells",
+    "Use Auras",
+    "Protect Lyse"
+   ],
+   "power": 5
+  },
+  "packet": {
+   "name": "Lyse Hext",
+   "ci": "UW",
+   "cost": "{1}{W}{U}",
+   "type": "Legendary Creature \u2014 Human Rebel Monk",
+   "pt": "2/2",
+   "text": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nNoncreature spells you cast cost {1} less to cast.\nAs long as you've cast two or more noncreature spells this turn, Lyse Hext has double strike.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 3117,
+    "rank": 875,
+    "themes": [
+     "Voltron (273)",
+     "Spellslinger (185)",
+     "Auras (117)",
+     "Prowess (79)",
+     "Aggro (65)",
+     "Enchantress (46)",
+     "Equipment (39)",
+     "Artifacts (35)",
+     "Cantrips (34)",
+     "Combo (33)"
+    ],
+    "combos": [
+     "Sensei's Divining Top + The Reality Chip + Lyse Hext",
+     "Sensei's Divining Top + Mystic Forge + Lyse Hext",
+     "Sensei's Divining Top + Crystal Skull, Isu Spyglass + Lyse Hext",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Combat Tutorial (syn 43%, in 45%)",
+    "Brainstorm (syn 33%, in 52%)",
+    "Archmage Emeritus (syn 26%, in 31%)",
+    "Alphinaud Leveilleur (syn 24%, in 25%)",
+    "Alisaie Leveilleur (syn 24%, in 25%)",
+    "Swiftfoot Boots (syn 23%, in 49%)",
+    "Astrologian's Planisphere (syn 23%, in 24%)",
+    "Talisman of Progress (syn 22%, in 74%)",
+    "Sram, Senior Edificer (syn 20%, in 26%)",
+    "Rogue's Passage (syn 20%, in 35%)",
+    "Cut a Deal (syn 17%, in 22%)",
+    "Hraesvelgr of the First Brood (syn 16%, in 16%)",
+    "Secret Rendezvous (syn 14%, in 17%)",
+    "Glacial Fortress (syn 13%, in 77%)",
+    "Skycloud Expanse (syn 12%, in 47%)",
+    "Arcane Denial (syn 11%, in 39%)",
+    "Port Town (syn 11%, in 57%)",
+    "Hermes, Overseer of Elpis (syn 9%, in 11%)",
+    "Promise of Loyalty (syn 9%, in 12%)",
+    "Magic Damper (syn 8%, in 9%)",
+    "Mask of Memory (syn 8%, in 9%)",
+    "Arcane Signet (syn 8%, in 90%)",
+    "Bastion Protector (syn 6%, in 9%)",
+    "Brilliant Wings (syn 6%, in 6%)",
+    "Ishgard, the Holy See (syn 6%, in 10%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Enter the Enigma (syn 61%, in 63%)",
+    "Rebellious Strike (syn 60%, in 61%)",
+    "Cartouche of Knowledge (syn 59%, in 60%)",
+    "Shelter (syn 58%, in 61%)",
+    "Feather of Flight (syn 58%, in 59%)",
+    "Slip Through Space (syn 54%, in 55%)",
+    "Frantic Search (syn 52%, in 65%)",
+    "Keep Safe (syn 52%, in 53%)",
+    "Steel of the Godhead (syn 50%, in 55%)",
+    "Distortion Strike (syn 48%, in 48%)",
+    "Combat Research (syn 48%, in 50%)",
+    "Zhalfirin Shapecraft (syn 43%, in 43%)",
+    "Shadow Rift (syn 42%, in 44%)",
+    "Angelic Gift (syn 41%, in 42%)",
+    "Reprieve (syn 40%, in 46%)",
+    "Apostle's Blessing (syn 39%, in 40%)",
+    "Water Wings (syn 38%, in 38%)",
+    "Monastery Mentor (syn 38%, in 42%)",
+    "Proft's Eidetic Memory (syn 38%, in 42%)",
+    "Defiant Strike (syn 37%, in 38%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Quistis Trepe",
+   "tagline": "Cast any instant or sorcery from any graveyard, over and over.",
+   "archetype": "Blue Magic blink spellslinger",
+   "overview": "Quistis is a 2/2 for three that casts an instant or sorcery from any graveyard when she enters, with any mana type allowed. The spell is exiled instead of going to the graveyard. Blink her and the effect repeats.\n\nThe obvious FF engine is Y'shtola Rhul: she flickers a creature at each end step, which means Quistis can recast a spell each turn. Venser, Shaper Savant, Jill, Shiva's Dominant and Snapcaster Mage provide additional blinks and value, while Archmage Emeritus and Relm's Sketching add copy value. Counterspell, Cryptic Command and Ice Magic provide interaction.\n\nTypical games involve baiting opponents into using spells, then stealing them with Quistis. She is a powerful value engine but needs targets. The deck is slower than a dedicated combo deck but is full of tricks.",
+   "synergies": [
+    "blink",
+    "spellslinger",
+    "copy"
+   ],
+   "keyFFCards": [
+    "The Water Crystal",
+    "Jidoor, Aristocratic Capital",
+    "Archmage Emeritus",
+    "Y'shtola Rhul",
+    "Relm's Sketching",
+    "Blue Mage's Cane",
+    "Snapcaster Mage",
+    "Memories Returning",
+    "Solemn Simulacrum",
+    "Jill, Shiva's Dominant",
+    "Venser, Shaper Savant",
+    "Ice Magic",
+    "Counterspell",
+    "Cryptic Command",
+    "Torrential Gearhulk",
+    "Teferi, Mage of Zhalfir"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Essence Flux",
+     "why": "Cheap blink."
+    },
+    {
+     "card": "Ghostly Flicker",
+     "why": "Flicker two permanents."
+    },
+    {
+     "card": "Blur",
+     "why": "Blink with value."
+    },
+    {
+     "card": "Riptide Laboratory",
+     "why": "Reuse Quistis."
+    },
+    {
+     "card": "Planar Incision",
+     "why": "Another flicker."
+    },
+    {
+     "card": "Displacer Kitten",
+     "why": "Blink on each spell."
+    }
+   ],
+   "combos": [
+    "Quistis + Y'shtola Rhul (both FF-pool): flicker Quistis every end step to recast a spell from any graveyard."
+   ],
+   "strengths": [
+    "Steals opponents' best spells",
+    "Lots of blink",
+    "Good counterspells"
+   ],
+   "weaknesses": [
+    "Needs graveyard targets",
+    "Fragile 2/2",
+    "Slow start"
+   ],
+   "tips": [
+    "Hold Quistis until a good spell is in a yard",
+    "Use Snapcaster Mage too",
+    "Play around graveyard hate"
+   ],
+   "power": 5
+  },
+  "packet": {
+   "name": "Quistis Trepe",
+   "ci": "U",
+   "cost": "{2}{U}",
+   "type": "Legendary Creature \u2014 Human Wizard",
+   "pt": "2/2",
+   "text": "Blue Magic \u2014 When Quistis Trepe enters, you may cast target instant or sorcery card from a graveyard, and mana of any type can be spent to cast that spell. If that spell would be put into a graveyard, exile it instead.",
+   "sets": [
+    "fin"
+   ],
+   "edhrec": {
+    "decks": 256,
+    "rank": 2741,
+    "themes": [
+     "Blink (12)",
+     "Mill (12)",
+     "Spellslinger (9)",
+     "Combo (4)",
+     "Control (4)",
+     "Theft (3)",
+     "Tokens (2)",
+     "Blue Moon (1)",
+     "Card Draw (1)",
+     "Enchantress (1)"
+    ],
+    "combos": [
+     "Riverchurn Monument + Maddening Cacophony",
+     "Peregrine Drake + Deadeye Navigator",
+     "Ghostly Flicker + Peregrine Drake + Archaeomancer",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "The Water Crystal (syn 46%, in 57%)",
+    "Jidoor, Aristocratic Capital (syn 39%, in 43%)",
+    "Archmage Emeritus (syn 36%, in 56%)",
+    "Y'shtola Rhul (syn 34%, in 36%)",
+    "Relm's Sketching (syn 23%, in 26%)",
+    "Blue Mage's Cane (syn 22%, in 23%)",
+    "Snapcaster Mage (syn 19%, in 26%)",
+    "Memories Returning (syn 17%, in 17%)",
+    "Solemn Simulacrum (syn 14%, in 33%)",
+    "Jill, Shiva's Dominant (syn 10%, in 11%)",
+    "Venser, Shaper Savant (syn 9%, in 14%)",
+    "Ice Magic (syn 9%, in 10%)",
+    "Rite of Replication (syn 8%, in 15%)",
+    "Command Beacon (syn 8%, in 13%)",
+    "Gogo, Master of Mimicry (syn 7%, in 9%)",
+    "Hermes, Overseer of Elpis (syn 6%, in 9%)",
+    "Wayfarer's Bauble (syn 6%, in 22%)",
+    "Ether (syn 6%, in 6%)",
+    "Torrential Gearhulk (syn 5%, in 8%)",
+    "Sublime Epiphany (syn 5%, in 11%)",
+    "Arcane Signet (syn 4%, in 69%)",
+    "Ash Barrens (syn 4%, in 5%)",
+    "Pull from Tomorrow (syn 2%, in 11%)",
+    "Demolition Field (syn 2%, in 7%)",
+    "Dig Through Time (syn 1%, in 9%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Essence Flux (syn 64%, in 73%)",
+    "Ghostly Flicker (syn 57%, in 68%)",
+    "Blur (syn 55%, in 61%)",
+    "Riptide Laboratory (syn 52%, in 61%)",
+    "Planar Incision (syn 49%, in 54%)",
+    "Displacer Kitten (syn 46%, in 55%)",
+    "Deadeye Navigator (syn 43%, in 48%)",
+    "Dour Port-Mage (syn 43%, in 46%)",
+    "Maddening Cacophony (syn 37%, in 43%)",
+    "Conjurer's Closet (syn 36%, in 41%)",
+    "Ruin Crab (syn 35%, in 42%)",
+    "Fractured Sanity (syn 35%, in 41%)",
+    "Siren's Ruse (syn 34%, in 36%)",
+    "Archmage of Runes (syn 32%, in 43%)",
+    "Thassa, Deep-Dwelling (syn 32%, in 36%)",
+    "Displace (syn 32%, in 36%)",
+    "Archaeomancer (syn 28%, in 42%)",
+    "Exhibition Tidecaller (syn 28%, in 31%)",
+    "Splash Portal (syn 28%, in 31%)",
+    "Candlekeep Sage (syn 27%, in 28%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Reno and Rude",
+   "tagline": "Menace thieves who sacrifice to steal and cast the top of the library.",
+   "archetype": "Mono-black theft aristocrats",
+   "overview": "Reno and Rude is a 2/1 menace that exiles the top card of the damaged player's library, and lets you sacrifice another creature or artifact to play that card with any mana. The sacrifice cost aligns with aristocrats, so the deck wants fodder.\n\nTrailblazer's Boots and Rogue's Passage help it connect. Pitiless Plunderer, Deadly Dispute, Overkill, Midgar, City of Mako and Bastion of Remembrance provide fodder and value. Solemn Simulacrum and Al Bhed Salvagers are good sacrifice targets, while Gix, Yawgmoth Praetor draws off combat damage.\n\nTypically you play cheap creatures, attack, and sacrifice tokens or artifacts to cast stolen cards. It is a fast, small deck that benefits from the opponent's top-end.",
+   "synergies": [
+    "aristocrats",
+    "treasure",
+    "aggro"
+   ],
+   "keyFFCards": [
+    "Trailblazer's Boots",
+    "Pitiless Plunderer",
+    "Rogue's Passage",
+    "Deadly Dispute",
+    "Overkill",
+    "The Darkness Crystal",
+    "Midgar, City of Mako",
+    "Solemn Simulacrum",
+    "Gix, Yawgmoth Praetor",
+    "Bastion of Remembrance",
+    "Al Bhed Salvagers",
+    "Sephiroth, Fabled SOLDIER",
+    "Skullclamp",
+    "Magic Pot",
+    "Undercity Dire Rat",
+    "Phantom Train"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Gonti, Night Minister",
+     "why": "Another thief."
+    },
+    {
+     "card": "Reassembling Skeleton",
+     "why": "Free fodder."
+    },
+    {
+     "card": "Rev, Tithe Extractor",
+     "why": "Treasure ramp."
+    },
+    {
+     "card": "Thieves' Tools",
+     "why": "Equipment for theft."
+    },
+    {
+     "card": "Greedy Freebooter",
+     "why": "Theft with a body."
+    },
+    {
+     "card": "Bloodghast",
+     "why": "Recursive fodder."
+    }
+   ],
+   "combos": [
+    "Reno and Rude + Pitiless Plunderer (both FF-pool): sacrificing creatures creates Treasure to fund stolen spells."
+   ],
+   "strengths": [
+    "Cheap",
+    "Steals value",
+    "Aristocrats synergy"
+   ],
+   "weaknesses": [
+    "Needs to connect",
+    "Fragile",
+    "Needs fodder"
+   ],
+   "tips": [
+    "Make fodder first",
+    "Use Boots to connect",
+    "Hold sacrifices until a good card is exiled"
+   ],
+   "power": 4
+  },
+  "packet": {
+   "name": "Reno and Rude",
+   "ci": "B",
+   "cost": "{1}{B}",
+   "type": "Legendary Creature \u2014 Human Assassin",
+   "pt": "2/1",
+   "text": "Menace\nWhenever Reno and Rude deals combat damage to a player, exile the top card of that player's library. Then you may sacrifice another creature or artifact. If you do, you may play the exiled card this turn, and mana of any type can be spent to cast it.",
+   "sets": [
+    "fin"
+   ],
+   "edhrec": {
+    "decks": 118,
+    "rank": 3344,
+    "themes": [
+     "Theft (8)",
+     "Tokens (5)",
+     "Aristocrats (4)",
+     "Artifacts (3)",
+     "Voltron (3)",
+     "Aggro (2)",
+     "Equipment (2)",
+     "Discard (1)",
+     "Lifegain (1)",
+     "Midrange (1)"
+    ],
+    "combos": [
+     "Pitiless Plunderer + Reassembling Skeleton + Phyrexian Altar",
+     "Gravecrawler + Phyrexian Altar",
+     "Pitiless Plunderer + Ashnod's Altar + Reassembling Skeleton",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Trailblazer's Boots (syn 32%, in 35%)",
+    "Pitiless Plunderer (syn 31%, in 52%)",
+    "Rogue's Passage (syn 27%, in 47%)",
+    "Deadly Dispute (syn 24%, in 52%)",
+    "Overkill (syn 24%, in 30%)",
+    "The Darkness Crystal (syn 21%, in 41%)",
+    "Midgar, City of Mako (syn 20%, in 29%)",
+    "Solemn Simulacrum (syn 17%, in 37%)",
+    "Gix, Yawgmoth Praetor (syn 16%, in 21%)",
+    "Bastion of Remembrance (syn 16%, in 34%)",
+    "Al Bhed Salvagers (syn 14%, in 17%)",
+    "Sephiroth, Fabled SOLDIER (syn 11%, in 16%)",
+    "Undercity Dire Rat (syn 11%, in 13%)",
+    "Fight On! (syn 11%, in 13%)",
+    "Resentful Revelation (syn 11%, in 13%)",
+    "Genji Glove (syn 11%, in 13%)",
+    "Jecht, Reluctant Guardian (syn 10%, in 12%)",
+    "Key to the City (syn 9%, in 11%)",
+    "Syr Konrad, the Grim (syn 8%, in 28%)",
+    "Vincent Valentine (syn 8%, in 13%)",
+    "Vincent's Limit Break (syn 8%, in 10%)",
+    "Night's Whisper (syn 8%, in 35%)",
+    "Lightning Greaves (syn 8%, in 42%)",
+    "Magic Pot (syn 7%, in 7%)",
+    "Fatal Push (syn 7%, in 10%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Gonti, Night Minister (syn 46%, in 48%)",
+    "Reassembling Skeleton (syn 38%, in 56%)",
+    "Rev, Tithe Extractor (syn 37%, in 39%)",
+    "Thieves' Tools (syn 37%, in 39%)",
+    "Greedy Freebooter (syn 36%, in 42%)",
+    "Gutterbones (syn 32%, in 33%)",
+    "Bloodghast (syn 31%, in 44%)",
+    "Nine-Lives Familiar (syn 29%, in 37%)",
+    "Thieving Varmint (syn 29%, in 32%)",
+    "Access Tunnel (syn 27%, in 31%)",
+    "Tinybones, the Pickpocket (syn 26%, in 31%)",
+    "Grim Hireling (syn 26%, in 30%)",
+    "Brotherhood Regalia (syn 25%, in 28%)",
+    "Pawn of Ulamog (syn 23%, in 33%)",
+    "Dream-Thief's Bandana (syn 21%, in 22%)",
+    "Gonti, Lord of Luxury (syn 21%, in 24%)",
+    "Cunning Rhetoric (syn 21%, in 23%)",
+    "Ichor Wellspring (syn 20%, in 22%)",
+    "Mari, the Killing Quill (syn 19%, in 20%)",
+    "Ophiomancer (syn 18%, in 36%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Rosa, Resolute White Mage",
+   "tagline": "Counters and lifelink each combat, one creature at a time.",
+   "archetype": "White counters lifegain",
+   "overview": "Rosa is a 2/3 reach that puts a +1/+1 counter on a creature each combat and gives it lifelink. Over time, this builds a huge, lifelinking threat.\n\nThe pool supports Rosa with Aerith Gainsborough, Minwu, White Mage, Chocobo Knights, Sunscorch Regent, Auron, Venerated Guardian, and Restoration Magic. Damning Verdict is one-sided because your creatures have counters, while The Wind Crystal and Authority of the Consuls provide support.\n\nThe usual game is to play Rosa, buff the best creature, and attack. The deck is a midrange value deck that wins through slow, steady growth.",
+   "synergies": [
+    "counters",
+    "lifegain",
+    "control"
+   ],
+   "keyFFCards": [
+    "Aerith Gainsborough",
+    "The Wind Crystal",
+    "Damning Verdict",
+    "Minwu, White Mage",
+    "Chocobo Knights",
+    "Sunscorch Regent",
+    "Restoration Magic",
+    "Adventurer's Inn",
+    "Auron, Venerated Guardian",
+    "Authority of the Consuls",
+    "Secret Rendezvous",
+    "White Mage's Staff",
+    "Lord Jyscal Guado",
+    "Cloudbound Moogle",
+    "Excalibur II",
+    "Swords to Plowshares"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Abzan Falconer",
+     "why": "Flyer counters."
+    },
+    {
+     "card": "Exemplar of Light",
+     "why": "Counters and lifegain."
+    },
+    {
+     "card": "Voice of the Blessed",
+     "why": "Lifegain growth."
+    },
+    {
+     "card": "Luminarch Aspirant",
+     "why": "Counter engine."
+    },
+    {
+     "card": "Dusk Legion Duelist",
+     "why": "Draws."
+    },
+    {
+     "card": "Envoy of the Ancestors",
+     "why": "Cleric growth."
+    }
+   ],
+   "combos": [
+    "Rosa + Damning Verdict (both FF-pool): wipe the board while keeping creatures with counters."
+   ],
+   "strengths": [
+    "Steady growth",
+    "Lifelink",
+    "Wipe synergy"
+   ],
+   "weaknesses": [
+    "Slow",
+    "Single target",
+    "Removal vulnerable"
+   ],
+   "tips": [
+    "Build one big creature",
+    "Use Damning Verdict wisely",
+    "Protect Rosa"
+   ],
+   "power": 4
+  },
+  "packet": {
+   "name": "Rosa, Resolute White Mage",
+   "ci": "W",
+   "cost": "{3}{W}",
+   "type": "Legendary Creature \u2014 Human Noble Cleric",
+   "pt": "2/3",
+   "text": "Reach (This creature can block creatures with flying.)\nAt the beginning of combat on your turn, put a +1/+1 counter on target creature you control. It gains lifelink until end of turn. (Damage dealt by the creature also causes you to gain that much life.)",
+   "sets": [
+    "fin"
+   ],
+   "edhrec": {
+    "decks": 148,
+    "rank": 3159,
+    "themes": [
+     "+1/+1 Counters (12)",
+     "Lifegain (10)",
+     "Midrange (3)",
+     "Birds (2)",
+     "Monarch (2)",
+     "Tokens (2)",
+     "Angels (1)",
+     "Anthems (1)",
+     "Clerics (1)",
+     "Equipment (1)"
+    ],
+    "combos": [
+     "Heliod, Sun-Crowned + Walking Ballista",
+     "Cleric Class + Walking Ballista",
+     "Archangel of Thune + Walking Ballista",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Aerith Gainsborough (syn 50%, in 55%)",
+    "The Wind Crystal (syn 43%, in 64%)",
+    "Damning Verdict (syn 40%, in 43%)",
+    "Minwu, White Mage (syn 31%, in 32%)",
+    "Chocobo Knights (syn 29%, in 30%)",
+    "Sunscorch Regent (syn 29%, in 33%)",
+    "Restoration Magic (syn 29%, in 41%)",
+    "Adventurer's Inn (syn 27%, in 32%)",
+    "Auron, Venerated Guardian (syn 21%, in 22%)",
+    "Authority of the Consuls (syn 21%, in 44%)",
+    "Secret Rendezvous (syn 18%, in 32%)",
+    "White Mage's Staff (syn 18%, in 20%)",
+    "Rogue's Passage (syn 18%, in 45%)",
+    "Stroke of Midnight (syn 15%, in 41%)",
+    "Mind Stone (syn 15%, in 42%)",
+    "White Auracite (syn 14%, in 17%)",
+    "Battle Menu (syn 13%, in 14%)",
+    "Mangara, the Diplomat (syn 12%, in 30%)",
+    "The Destined White Mage (syn 12%, in 13%)",
+    "Excalibur II (syn 12%, in 15%)",
+    "Thought Vessel (syn 11%, in 28%)",
+    "The Crystal's Chosen (syn 8%, in 9%)",
+    "Slash of Light (syn 7%, in 8%)",
+    "Wayfarer's Bauble (syn 7%, in 18%)",
+    "Together Forever (syn 7%, in 8%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Abzan Falconer (syn 46%, in 49%)",
+    "Exemplar of Light (syn 41%, in 57%)",
+    "Voice of the Blessed (syn 41%, in 45%)",
+    "Luminarch Aspirant (syn 40%, in 41%)",
+    "Dusk Legion Duelist (syn 40%, in 42%)",
+    "Nykthos Paragon (syn 39%, in 43%)",
+    "Envoy of the Ancestors (syn 39%, in 42%)",
+    "Urdnan, Dromoka Warrior (syn 31%, in 33%)",
+    "Cleric Class (syn 30%, in 37%)",
+    "Ainok Bond-Kin (syn 29%, in 30%)",
+    "Ajani's Pridemate (syn 29%, in 34%)",
+    "Well of Lost Dreams (syn 29%, in 36%)",
+    "Soul's Attendant (syn 28%, in 42%)",
+    "Lae'zel, Vlaakith's Champion (syn 27%, in 30%)",
+    "The Gaffer (syn 25%, in 30%)",
+    "Abzan Battle Priest (syn 25%, in 28%)",
+    "Dawn of Hope (syn 25%, in 32%)",
+    "Soul Warden (syn 23%, in 44%)",
+    "Archangel of Thune (syn 23%, in 37%)",
+    "Light of Promise (syn 23%, in 27%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Sazh Katzroy",
+   "tagline": "Fetch a Chocobo, then double the counters on your best creature each attack.",
+   "archetype": "Green Birds counters",
+   "overview": "Sazh is a 3/3 for four who tutors a Bird or basic land, and doubles counters on a creature each attack (after adding one).\n\nSazh's Chocobo, Traveling Chocobo, Bartz and Boko, Summon: Fat Chocobo and Sidequest: Raise a Chocobo are Birds that you can fetch. Hardened Scales, The Earth Crystal, Ride the Shoopuf, Tifa Lockhart and Chocobo Racetrack give landfall value.\n\nTypically you play Sazh, find the best Bird, and double counters every attack.",
+   "synergies": [
+    "moogles",
+    "counters",
+    "ramp"
+   ],
+   "keyFFCards": [
+    "Sazh's Chocobo",
+    "Traveling Chocobo",
+    "Chocobo Racetrack",
+    "Bartz and Boko",
+    "Chocobo Kick",
+    "Hardened Scales",
+    "Ride the Shoopuf",
+    "Sidequest: Raise a Chocobo",
+    "Summon: Fat Chocobo",
+    "The Earth Crystal",
+    "Gysahl Greens",
+    "Tifa Lockhart",
+    "Birds of Paradise",
+    "Cactuar",
+    "Rampant Growth",
+    "Cultivate"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Branching Evolution",
+     "why": "Doubles counters."
+    },
+    {
+     "card": "Mossborn Hydra",
+     "why": "Counter doubling."
+    },
+    {
+     "card": "Bristly Bill, Spine Sower",
+     "why": "Landfall counters."
+    },
+    {
+     "card": "Gilded Goose",
+     "why": "Ramp."
+    },
+    {
+     "card": "Ozolith, the Shattered Spire",
+     "why": "Counter retention."
+    },
+    {
+     "card": "Evolution Sage",
+     "why": "Proliferate."
+    }
+   ],
+   "combos": [
+    "Sazh + Hardened Scales (both FF-pool): add and double counters for explosive growth."
+   ],
+   "strengths": [
+    "Doubling",
+    "Tutor",
+    "Chocobos"
+   ],
+   "weaknesses": [
+    "Needs counters",
+    "Single-target",
+    "Removal"
+   ],
+   "tips": [
+    "Grow one creature",
+    "Fetch a Bird",
+    "Hold protection"
+   ],
+   "power": 5
+  },
+  "packet": {
+   "name": "Sazh Katzroy",
+   "ci": "G",
+   "cost": "{3}{G}",
+   "type": "Legendary Creature \u2014 Human Pilot",
+   "pt": "3/3",
+   "text": "When Sazh Katzroy enters, you may search your library for a Bird or basic land card, reveal it, put it into your hand, then shuffle.\nWhenever Sazh Katzroy attacks, put a +1/+1 counter on target creature, then double the number of +1/+1 counters on that creature.",
+   "sets": [
+    "fin",
+    "pfin"
+   ],
+   "edhrec": {
+    "decks": 307,
+    "rank": 2613,
+    "themes": [
+     "+1/+1 Counters (22)",
+     "Lands Matter (15)",
+     "Landfall (8)",
+     "Ramp (6)",
+     "Aggro (5)",
+     "Birds (5)",
+     "Tokens (5)",
+     "Voltron (2)",
+     "Auras (1)",
+     "Big Mana (1)"
+    ],
+    "combos": [
+     "Springheart Nantuko + Lotus Cobra",
+     "Springheart Nantuko + Lotus Cobra",
+     "Springheart Nantuko + Tireless Provisioner",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Sazh's Chocobo (syn 75%, in 79%)",
+    "Traveling Chocobo (syn 56%, in 63%)",
+    "Chocobo Racetrack (syn 53%, in 56%)",
+    "Bartz and Boko (syn 47%, in 48%)",
+    "Chocobo Kick (syn 46%, in 48%)",
+    "Hardened Scales (syn 45%, in 59%)",
+    "Ride the Shoopuf (syn 45%, in 51%)",
+    "Sidequest: Raise a Chocobo (syn 44%, in 45%)",
+    "Summon: Fat Chocobo (syn 44%, in 45%)",
+    "The Earth Crystal (syn 43%, in 60%)",
+    "Gysahl Greens (syn 35%, in 35%)",
+    "Tifa Lockhart (syn 35%, in 38%)",
+    "Inspiring Call (syn 34%, in 47%)",
+    "Forgotten Ancient (syn 33%, in 44%)",
+    "Prishe's Wanderings (syn 31%, in 33%)",
+    "Sphere Grid (syn 31%, in 36%)",
+    "Birds of Paradise (syn 27%, in 50%)",
+    "Chocobo Camp (syn 27%, in 27%)",
+    "Summon: Fenrir (syn 25%, in 27%)",
+    "Tifa's Limit Break (syn 23%, in 28%)",
+    "Evolving Wilds (syn 23%, in 39%)",
+    "Duskshell Crawler (syn 22%, in 25%)",
+    "Zanarkand, Ancient Metropolis (syn 20%, in 21%)",
+    "Gyre Sage (syn 19%, in 25%)",
+    "Azusa, Lost but Seeking (syn 18%, in 35%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Branching Evolution (syn 32%, in 43%)",
+    "Mossborn Hydra (syn 29%, in 42%)",
+    "Bristly Bill, Spine Sower (syn 29%, in 38%)",
+    "Gilded Goose (syn 25%, in 28%)",
+    "Ozolith, the Shattered Spire (syn 25%, in 32%)",
+    "Retreat to Kazandu (syn 25%, in 29%)",
+    "Evolution Sage (syn 24%, in 36%)",
+    "Kami of Whispered Hopes (syn 23%, in 30%)",
+    "Roaring Earth (syn 22%, in 25%)",
+    "Terramorphic Expanse (syn 21%, in 35%)",
+    "Amanda Grayson, Logic's Link (syn 20%, in 20%)",
+    "Kodama of the West Tree (syn 20%, in 26%)",
+    "Evolution Witness (syn 20%, in 24%)",
+    "Owlbear Cub (syn 19%, in 23%)",
+    "Terrasymbiosis (syn 19%, in 29%)",
+    "Fabled Passage (syn 19%, in 34%)",
+    "Scythecat Cub (syn 18%, in 23%)",
+    "Ouroboroid (syn 17%, in 24%)",
+    "The Ozolith (syn 16%, in 23%)",
+    "Explore (syn 15%, in 37%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Sephiroth, Fallen Hero",
+   "tagline": "A 7/5 that sets every modified creature to 7/5.",
+   "archetype": "Boros modified creatures",
+   "overview": "Sephiroth is a 7/5 for five who adds a cell counter to a creature when he attacks and sets modified creatures to 7/5. Modified creatures include those with counters, Equipment or Auras.\n\nZack Fair, Vincent, Vengeful Atoner, Samurai's Katana, Dancer's Chakrams, Dragoon's Lance, SOLDIER Military Program, Puresteel Paladin, Firion, Luminous Broodmoth and Machinist's Arsenal support. Lightning Greaves and Damning Verdict protect or control.\n\nThe usual game is to equip small creatures, attack with Sephiroth, and make all 7/5. He recurs from graveyard by sacrificing a modified creature.",
+   "synergies": [
+    "equipment",
+    "counters",
+    "aggro"
+   ],
+   "keyFFCards": [
+    "Zack Fair",
+    "Vincent, Vengeful Atoner",
+    "Samurai's Katana",
+    "Dancer's Chakrams",
+    "Dragoon's Lance",
+    "SOLDIER Military Program",
+    "Puresteel Paladin",
+    "Firion, Wild Rose Warrior",
+    "Luminous Broodmoth",
+    "Machinist's Arsenal",
+    "Damning Verdict",
+    "Lightning Greaves",
+    "Red Mage's Rapier",
+    "Warrior's Sword",
+    "White Mage's Staff",
+    "Skullclamp"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Envoy of the Ancestors",
+     "why": "Counters."
+    },
+    {
+     "card": "Requisition Raid",
+     "why": "Removal."
+    },
+    {
+     "card": "Glimmer Lens",
+     "why": "Equipment."
+    },
+    {
+     "card": "Bladehold War-Whip",
+     "why": "Equipment."
+    },
+    {
+     "card": "Mandibular Kite",
+     "why": "Equipment."
+    },
+    {
+     "card": "Mikaeus, the Lunarch",
+     "why": "Counters."
+    }
+   ],
+   "combos": [
+    "Sephiroth + Samurai's Katana (both FF-pool): every equipped creature becomes 7/5."
+   ],
+   "strengths": [
+    "Huge team",
+    "Recursion",
+    "Equipment"
+   ],
+   "weaknesses": [
+    "Needs modifications",
+    "Vulnerable to wraths",
+    "Two colors"
+   ],
+   "tips": [
+    "Modify small creatures",
+    "Attack with all",
+    "Hold protection"
+   ],
+   "power": 5
+  },
+  "packet": {
+   "name": "Sephiroth, Fallen Hero",
+   "ci": "RW",
+   "cost": "{3}{R}{W}",
+   "type": "Legendary Creature \u2014 Human Avatar Soldier",
+   "pt": "7/5",
+   "text": "Jenova Cells \u2014 Whenever Sephiroth attacks, you may put a cell counter on target creature. Until end of turn, each modified creature you control has base power and toughness 7/5. (Equipment, Auras you control, and counters are modifications.)\nThe Reunion \u2014 {3}, Sacrifice a modified creature: Return this card from your graveyard to the battlefield tapped.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 3954,
+    "rank": 742,
+    "themes": [
+     "Equipment (211)",
+     "+1/+1 Counters (181)",
+     "Aggro (122)",
+     "Tokens (102)",
+     "Modified Creatures (96)",
+     "Artifacts (59)",
+     "Modular (48)",
+     "Historic (20)",
+     "Extra Combats (18)",
+     "Voltron (13)"
+    ],
+    "combos": [
+     "Aurelia, the Warleader + Helm of the Host",
+     "Akki Battle Squad + Sword of Hearth and Home",
+     "Akki Battle Squad + Helm of the Host",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Zack Fair (syn 59%, in 62%)",
+    "Vincent, Vengeful Atoner (syn 48%, in 49%)",
+    "Samurai's Katana (syn 47%, in 50%)",
+    "Dancer's Chakrams (syn 43%, in 45%)",
+    "Dragoon's Lance (syn 40%, in 42%)",
+    "SOLDIER Military Program (syn 37%, in 38%)",
+    "Puresteel Paladin (syn 35%, in 52%)",
+    "Firion, Wild Rose Warrior (syn 33%, in 37%)",
+    "Luminous Broodmoth (syn 32%, in 34%)",
+    "Machinist's Arsenal (syn 29%, in 31%)",
+    "Damning Verdict (syn 28%, in 29%)",
+    "Lightning Greaves (syn 25%, in 54%)",
+    "Paladin's Arms (syn 25%, in 27%)",
+    "Sram, Senior Edificer (syn 24%, in 42%)",
+    "Cloud, Midgar Mercenary (syn 24%, in 31%)",
+    "Lightning, Army of One (syn 24%, in 30%)",
+    "Protection Magic (syn 23%, in 24%)",
+    "Auron, Venerated Guardian (syn 22%, in 23%)",
+    "White Mage's Staff (syn 22%, in 23%)",
+    "Collective Effort (syn 20%, in 22%)",
+    "Freya Crescent (syn 19%, in 23%)",
+    "Red Mage's Rapier (syn 19%, in 20%)",
+    "Cid, Freeflier Pilot (syn 17%, in 20%)",
+    "Nibelheim Aflame (syn 17%, in 19%)",
+    "Sword of the Animist (syn 17%, in 34%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Envoy of the Ancestors (syn 47%, in 49%)",
+    "Requisition Raid (syn 45%, in 49%)",
+    "Glimmer Lens (syn 44%, in 47%)",
+    "Bladehold War-Whip (syn 40%, in 44%)",
+    "Mandibular Kite (syn 40%, in 42%)",
+    "Thundering Raiju (syn 39%, in 40%)",
+    "Mikaeus, the Lunarch (syn 37%, in 38%)",
+    "Bitterthorn, Nissa's Animus (syn 36%, in 40%)",
+    "Hexgold Halberd (syn 36%, in 38%)",
+    "Batterbone (syn 35%, in 36%)",
+    "Swiftblade Vindicator (syn 32%, in 35%)",
+    "Duty Beyond Death (syn 32%, in 35%)",
+    "Akki Battle Squad (syn 31%, in 33%)",
+    "Felidar Retreat (syn 31%, in 35%)",
+    "Nettlecyst (syn 30%, in 35%)",
+    "Abzan Falconer (syn 27%, in 29%)",
+    "Arcbound Mouser (syn 27%, in 28%)",
+    "Hexplate Wallbreaker (syn 25%, in 29%)",
+    "Cathars' Crusade (syn 25%, in 30%)",
+    "Krenko, Tin Street Kingpin (syn 24%, in 29%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Shelinda, Yevon Acolyte",
+   "tagline": "Lifelink counter-engine that buffs every creature that enters.",
+   "archetype": "Counters go-wide",
+   "overview": "Shelinda is a two-mana Selesnya lifelinker. Whenever another creature enters under your control, it gets a +1/+1 counter if its power is lower than Shelinda's; otherwise Shelinda gets the counter. That makes every creature larger and Shelinda a growing lifelink threat.\n\nThe EDHREC FF list is a counters deck: Hardened Scales, Inspiring Call, Duskshell Crawler, Incubation Druid, Gyre Sage, Sphere Grid and The Earth Crystal. Walking Ballista and Adeline, Resplendent Cathar are easy adds. Outside the set, Conclave Mentor, Branching Evolution and Cathars' Crusade make the deck explode.\n\nPlay lots of cheap creatures, ramp with Incubation Druid, and swing with a buffed team. Shelinda gains life, so racing is difficult. Wrath is the main foe.",
+   "synergies": [
+    "counters",
+    "tokens",
+    "lifegain"
+   ],
+   "keyFFCards": [
+    "Inspiring Call",
+    "Hardened Scales",
+    "Duskshell Crawler",
+    "Incubation Druid",
+    "Damning Verdict",
+    "Sphere Grid",
+    "Gyre Sage",
+    "The Earth Crystal",
+    "Forgotten Ancient",
+    "Chocobo Knights",
+    "Maester Seymour",
+    "Tromell, Seymour's Butler",
+    "Walking Ballista",
+    "Aerith Gainsborough",
+    "Adeline, Resplendent Cathar",
+    "Wakka, Devoted Guardian"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Conclave Mentor",
+     "why": "Doubles counters"
+    },
+    {
+     "card": "Branching Evolution",
+     "why": "Doubles counters"
+    },
+    {
+     "card": "Cathars' Crusade",
+     "why": "Massive counter engine"
+    },
+    {
+     "card": "Abzan Falconer",
+     "why": "Gives flying to counter creatures"
+    },
+    {
+     "card": "Terrasymbiosis",
+     "why": "Draws on counters"
+    },
+    {
+     "card": "Arwen, Weaver of Hope",
+     "why": "Counter doubling and card draw"
+    }
+   ],
+   "combos": [
+    "Scurry Oak + Cathars' Crusade (outside the pool) creates an infinite counter engine"
+   ],
+   "strengths": [
+    "Cheap and robust",
+    "Lifelink protects against aggro",
+    "Strong counter shell"
+   ],
+   "weaknesses": [
+    "Weak to sweepers",
+    "Requires creature density",
+    "Needs enters-the-battlefield bodies"
+   ],
+   "tips": [
+    "Play the smallest creatures first",
+    "Keep Shelinda alive with protection",
+    "Use proliferate or doublers"
+   ],
+   "power": 4
+  },
+  "packet": {
+   "name": "Shelinda, Yevon Acolyte",
+   "ci": "GW",
+   "cost": "{G}{W}",
+   "type": "Legendary Creature \u2014 Human Cleric",
+   "pt": "2/2",
+   "text": "Lifelink\nWhenever another creature you control enters, put a +1/+1 counter on that creature if its power is less than Shelinda's power. Otherwise, put a +1/+1 counter on Shelinda.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 293,
+    "rank": 2645,
+    "themes": [
+     "+1/+1 Counters (29)",
+     "Tokens (5)",
+     "Aggro (4)",
+     "Lifegain (4)",
+     "Combo (3)",
+     "Legends (2)",
+     "Ramp (2)",
+     "-1/-1 Counters (1)",
+     "Aristocrats (1)",
+     "Birthing Pod (1)"
+    ],
+    "combos": [
+     "Scurry Oak + Ivy Lane Denizen",
+     "Scurry Oak + Cathars' Crusade",
+     "Herd Baloth + Ivy Lane Denizen",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Inspiring Call (syn 49%, in 66%)",
+    "Hardened Scales (syn 49%, in 66%)",
+    "Duskshell Crawler (syn 43%, in 49%)",
+    "Incubation Druid (syn 40%, in 44%)",
+    "Damning Verdict (syn 39%, in 46%)",
+    "Sphere Grid (syn 38%, in 42%)",
+    "Gyre Sage (syn 33%, in 39%)",
+    "The Earth Crystal (syn 28%, in 36%)",
+    "Forgotten Ancient (syn 27%, in 37%)",
+    "Chocobo Knights (syn 20%, in 21%)",
+    "Maester Seymour (syn 19%, in 20%)",
+    "Tromell, Seymour's Butler (syn 17%, in 18%)",
+    "Walking Ballista (syn 16%, in 22%)",
+    "Aerith Gainsborough (syn 16%, in 20%)",
+    "Adeline, Resplendent Cathar (syn 15%, in 24%)",
+    "Wakka, Devoted Guardian (syn 14%, in 15%)",
+    "Resourceful Defense (syn 10%, in 13%)",
+    "Brushland (syn 10%, in 47%)",
+    "Stroke of Midnight (syn 7%, in 20%)",
+    "Moogles' Valor (syn 7%, in 9%)",
+    "Collective Effort (syn 7%, in 9%)",
+    "Ride the Shoopuf (syn 7%, in 8%)",
+    "Sunpetal Grove (syn 7%, in 65%)",
+    "Birds of Paradise (syn 6%, in 32%)",
+    "Together Forever (syn 6%, in 8%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Conclave Mentor (syn 51%, in 61%)",
+    "Kami of Whispered Hopes (syn 40%, in 52%)",
+    "Abzan Falconer (syn 36%, in 48%)",
+    "Metastatic Evangel (syn 34%, in 37%)",
+    "Terrasymbiosis (syn 34%, in 42%)",
+    "Arwen, Weaver of Hope (syn 31%, in 35%)",
+    "Branching Evolution (syn 31%, in 41%)",
+    "Rishkar, Peema Renegade (syn 30%, in 38%)",
+    "Good-Fortune Unicorn (syn 30%, in 38%)",
+    "Armorcraft Judge (syn 30%, in 33%)",
+    "Hamza, Guardian of Arashin (syn 29%, in 34%)",
+    "Ouroboroid (syn 29%, in 33%)",
+    "Ozolith, the Shattered Spire (syn 28%, in 35%)",
+    "Botanical Brawler (syn 27%, in 31%)",
+    "Mikaeus, the Lunarch (syn 26%, in 34%)",
+    "Champion of Lambholt (syn 23%, in 43%)",
+    "Kutzil, Malamet Exemplar (syn 22%, in 53%)",
+    "Dyadrine, Synthesis Amalgam (syn 21%, in 23%)",
+    "Innkeeper's Talent (syn 21%, in 28%)",
+    "Karn's Bastion (syn 21%, in 29%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Snow Villiers",
+   "tagline": "Power equals creatures controlled; token swarm is the plan.",
+   "archetype": "Mono-white go-wide",
+   "overview": "Snow Villiers is a three-mana Vigilance creature whose power equals the number of creatures you control. It slots right into mono-white tokens: Adeline, Resplendent Cathar, Champions from Beyond, Skullclamp, and the Summon: Knights of Round.\n\nEquipment like Dragoon's Lance, Paladin's Arms and White Mage's Staff turns him into a huge attacker. Outside the set, Hero of Bladehold, Mentor of the Meek and Cathars' Crusade are the best cards.\n\nGo wide, hit for a lot, and use Akroma's Will for a one-turn kill. It's simple, but a wrath ruins it.",
+   "synergies": [
+    "tokens",
+    "equipment",
+    "soldiers"
+   ],
+   "keyFFCards": [
+    "Moogles' Valor",
+    "Adeline, Resplendent Cathar",
+    "Champions from Beyond",
+    "Summon: Knights of Round",
+    "Skullclamp",
+    "The Wind Crystal",
+    "Rogue's Passage",
+    "Aerith Rescue Mission",
+    "Slash of Light",
+    "The Crystal's Chosen",
+    "Dragoon's Lance",
+    "White Mage's Staff",
+    "Akroma's Will",
+    "Solemn Simulacrum",
+    "Paladin's Arms",
+    "Dwarven Castle Guard"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Hero of Bladehold",
+     "why": "Elite go-wide threat"
+    },
+    {
+     "card": "Mentor of the Meek",
+     "why": "Draw engine"
+    },
+    {
+     "card": "Lossarnach Captain",
+     "why": "Anthem"
+    },
+    {
+     "card": "Keeper of the Accord",
+     "why": "Token generation"
+    },
+    {
+     "card": "Elspeth, Storm Slayer",
+     "why": "Token generation"
+    },
+    {
+     "card": "Mondrak, Glory Dominus",
+     "why": "Token doubling"
+    }
+   ],
+   "combos": [
+    "Ashnod's Altar + Cathars' Crusade (outside the pool) is a common loop"
+   ],
+   "strengths": [
+    "Cheap",
+    "Big when wide",
+    "Strong mono-white tokens"
+   ],
+   "weaknesses": [
+    "Weak to wrath",
+    "Needs board",
+    "Plain strategy"
+   ],
+   "tips": [
+    "Hold Akroma's Will for the alpha strike",
+    "Skullclamp for card advantage",
+    "Don't overextend"
+   ],
+   "power": 4
+  },
+  "packet": {
+   "name": "Snow Villiers",
+   "ci": "W",
+   "cost": "{2}{W}",
+   "type": "Legendary Creature \u2014 Human Rebel Monk",
+   "pt": "*/3",
+   "text": "Vigilance\nSnow Villiers's power is equal to the number of creatures you control.",
+   "sets": [
+    "fin"
+   ],
+   "edhrec": {
+    "decks": 107,
+    "rank": 3426,
+    "themes": [
+     "Tokens (7)",
+     "Equipment (2)",
+     "Snow (2)",
+     "+1/+1 Counters (1)",
+     "Angels (1)",
+     "Artifacts (1)",
+     "Flying (1)",
+     "Humans (1)",
+     "Landfall (1)",
+     "Lands Matter (1)"
+    ],
+    "combos": [
+     "Ashnod's Altar + Cathars' Crusade",
+     "Gleaming Splendor + Smothering Tithe + Mondrak, Glory Dominus",
+     "Gleaming Splendor + Smothering Tithe + Elspeth, Storm Slayer",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Moogles' Valor (syn 49%, in 50%)",
+    "Adeline, Resplendent Cathar (syn 45%, in 55%)",
+    "Champions from Beyond (syn 41%, in 43%)",
+    "Summon: Knights of Round (syn 28%, in 30%)",
+    "Skullclamp (syn 25%, in 42%)",
+    "The Wind Crystal (syn 20%, in 41%)",
+    "Rogue's Passage (syn 20%, in 47%)",
+    "Aerith Rescue Mission (syn 19%, in 20%)",
+    "Slash of Light (syn 19%, in 20%)",
+    "The Crystal's Chosen (syn 18%, in 19%)",
+    "Dragoon's Lance (syn 14%, in 15%)",
+    "White Mage's Staff (syn 13%, in 14%)",
+    "Akroma's Will (syn 12%, in 37%)",
+    "Solemn Simulacrum (syn 11%, in 28%)",
+    "Paladin's Arms (syn 11%, in 12%)",
+    "Dwarven Castle Guard (syn 10%, in 10%)",
+    "Ishgard, the Holy See (syn 10%, in 19%)",
+    "White Auracite (syn 10%, in 13%)",
+    "Evolving Wilds (syn 10%, in 14%)",
+    "Summon: Good King Mog XII (syn 9%, in 9%)",
+    "Trailblazer's Boots (syn 9%, in 13%)",
+    "Zack Fair (syn 8%, in 12%)",
+    "Stroke of Midnight (syn 8%, in 34%)",
+    "Battle Menu (syn 8%, in 9%)",
+    "Genji Glove (syn 8%, in 13%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Lossarnach Captain (syn 38%, in 40%)",
+    "Keeper of the Accord (syn 35%, in 50%)",
+    "Castle Ardenvale (syn 30%, in 48%)",
+    "Visions of Glory (syn 29%, in 30%)",
+    "Ainok Strike Leader (syn 29%, in 31%)",
+    "Mondrak, Glory Dominus (syn 28%, in 39%)",
+    "Mentor of the Meek (syn 27%, in 44%)",
+    "Hero of Bladehold (syn 27%, in 31%)",
+    "Elspeth, Storm Slayer (syn 27%, in 38%)",
+    "Will of the Mardu (syn 26%, in 27%)",
+    "Elspeth, Sun's Champion (syn 26%, in 36%)",
+    "Oketra's Monument (syn 23%, in 49%)",
+    "Moonshaker Cavalry (syn 23%, in 34%)",
+    "Selfless Spirit (syn 22%, in 31%)",
+    "Finale of Glory (syn 22%, in 26%)",
+    "Enduring Innocence (syn 21%, in 36%)",
+    "Rabble Rousing (syn 21%, in 22%)",
+    "Ojer Taq, Deepest Foundation (syn 20%, in 27%)",
+    "Horn of Valhalla (syn 20%, in 22%)",
+    "Martial Coup (syn 19%, in 25%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Stiltzkin, Moogle Merchant",
+   "tagline": "Donate junk to opponents and draw cards from it.",
+   "archetype": "Donate group hug",
+   "overview": "Stiltzkin is a one-mana lifelinker whose ability gives an opponent control of another permanent you control and draws you a card. It's the classic Donate deck: give opponents Coveted Jewel, Cut a Deal, or Promise of Loyalty and draw.\n\nFF cards: Tataru Taru, Delivery Moogle, Secret Rendezvous, Moogles' Valor and Sun Titan. Outside the set, Nine Lives, Rust Elemental and Steel Golem are the chosen donate fodder.\n\nPlay politically: donate bad cards and make the table dependent on you. Win with a combo like Approach of the Second Sun.",
+   "synergies": [
+    "control",
+    "draw",
+    "moogles"
+   ],
+   "keyFFCards": [
+    "Tataru Taru",
+    "Delivery Moogle",
+    "Cut a Deal",
+    "Loran of the Third Path",
+    "Secret Rendezvous",
+    "Coveted Jewel",
+    "Moogles' Valor",
+    "Promise of Loyalty",
+    "Thought Vessel",
+    "Ishgard, the Holy See",
+    "Sun Titan",
+    "Summon: Good King Mog XII",
+    "Mangara, the Diplomat",
+    "Farewell",
+    "Archaeomancer's Map",
+    "Authority of the Consuls"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Nine Lives",
+     "why": "Donate fodder"
+    },
+    {
+     "card": "Steel Golem",
+     "why": "Restriction fodder"
+    },
+    {
+     "card": "Rust Elemental",
+     "why": "Fodder"
+    },
+    {
+     "card": "Transcendence",
+     "why": "Life-based donation"
+    },
+    {
+     "card": "Jinxed Idol",
+     "why": "Classic donate target"
+    },
+    {
+     "card": "Jinxed Choker",
+     "why": "Donate target"
+    }
+   ],
+   "combos": [
+    "Approach of the Second Sun + Reprieve (outside the pool)"
+   ],
+   "strengths": [
+    "Cheap",
+    "Cards on demand",
+    "Politics"
+   ],
+   "weaknesses": [
+    "Needs fodder",
+    "Donations may help opponents",
+    "Low pressure"
+   ],
+   "tips": [
+    "Donate permanents that harm opponents",
+    "Keep lifelink up",
+    "Choose targets carefully"
+   ],
+   "power": 5
+  },
+  "packet": {
+   "name": "Stiltzkin, Moogle Merchant",
+   "ci": "W",
+   "cost": "{W}",
+   "type": "Legendary Creature \u2014 Moogle",
+   "pt": "1/2",
+   "text": "Lifelink\n{2}, {T}: Target opponent gains control of another target permanent you control. If they do, you draw a card.",
+   "sets": [
+    "fin",
+    "pfin"
+   ],
+   "edhrec": {
+    "decks": 2340,
+    "rank": 1073,
+    "themes": [
+     "Donate (106)",
+     "Group Hug (105)",
+     "Pillow Fort (46)",
+     "Control (39)",
+     "Stax (34)",
+     "Lifegain (32)",
+     "Group Slug (26)",
+     "Artifacts (24)",
+     "Blink (15)",
+     "Enchantress (13)"
+    ],
+    "combos": [
+     "Approach of the Second Sun + Reprieve",
+     "Solemnity + Nine Lives",
+     "Transcendence + Angel's Grace",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Tataru Taru (syn 45%, in 50%)",
+    "Delivery Moogle (syn 40%, in 43%)",
+    "Cut a Deal (syn 37%, in 53%)",
+    "Loran of the Third Path (syn 36%, in 59%)",
+    "Secret Rendezvous (syn 34%, in 48%)",
+    "Coveted Jewel (syn 31%, in 33%)",
+    "Moogles' Valor (syn 27%, in 28%)",
+    "Promise of Loyalty (syn 27%, in 31%)",
+    "Thought Vessel (syn 27%, in 44%)",
+    "Ishgard, the Holy See (syn 24%, in 32%)",
+    "Sun Titan (syn 23%, in 44%)",
+    "Summon: Good King Mog XII (syn 23%, in 23%)",
+    "Mangara, the Diplomat (syn 22%, in 41%)",
+    "Farewell (syn 13%, in 33%)",
+    "Archaeomancer's Map (syn 11%, in 37%)",
+    "Authority of the Consuls (syn 9%, in 33%)",
+    "Cloudbound Moogle (syn 8%, in 8%)",
+    "Austere Command (syn 7%, in 35%)",
+    "Sidequest: Catch a Fish (syn 7%, in 8%)",
+    "The Wind Crystal (syn 6%, in 27%)",
+    "Elixir (syn 6%, in 6%)",
+    "Wall of Omens (syn 4%, in 13%)",
+    "World Map (syn 4%, in 5%)",
+    "White Auracite (syn 4%, in 7%)",
+    "Command Tower (syn 4%, in 11%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Nine Lives (syn 77%, in 77%)",
+    "Steel Golem (syn 63%, in 64%)",
+    "Rust Elemental (syn 61%, in 62%)",
+    "Transcendence (syn 59%, in 59%)",
+    "Yes Man, Personal Securitron (syn 57%, in 59%)",
+    "Grid Monitor (syn 57%, in 58%)",
+    "Jinxed Idol (syn 55%, in 56%)",
+    "Bronze Bombshell (syn 49%, in 49%)",
+    "Jinxed Choker (syn 49%, in 50%)",
+    "Homeward Path (syn 49%, in 53%)",
+    "Jinxed Ring (syn 48%, in 49%)",
+    "Windborn Muse (syn 48%, in 54%)",
+    "Ghostly Prison (syn 47%, in 68%)",
+    "Grafted Skullcap (syn 46%, in 47%)",
+    "Approach of the Second Sun (syn 44%, in 48%)",
+    "Flumph (syn 42%, in 44%)",
+    "Wedding Ring (syn 42%, in 47%)",
+    "Lich's Tomb (syn 41%, in 41%)",
+    "Keeper of the Accord (syn 39%, in 53%)",
+    "Crystal Barricade (syn 39%, in 41%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Teferi, Mage of Zhalfir",
+   "tagline": "Flash creatures, and opponents can only cast at sorcery speed.",
+   "archetype": "Flash control",
+   "overview": "Teferi gives your creature cards flash while not on the battlefield, and forces opponents to cast spells only at sorcery speed. He is a blue control commander that dominates the stack.\n\nFF support includes Venser, Shaper Savant, Cryptic Command, Snapcaster Mage, Archmage Emeritus, Rhystic Study, Counterspell, Force of Negation, Dig Through Time and Brainstorm.\n\nHold counterspells, flash in creatures, and win with Laboratory Maniac or Hullbreaker Horror. A cEDH-viable shell.",
+   "synergies": [
+    "control",
+    "counterspell",
+    "wizards"
+   ],
+   "keyFFCards": [
+    "Venser, Shaper Savant",
+    "Cryptic Command",
+    "Snapcaster Mage",
+    "Archmage Emeritus",
+    "Rhystic Study",
+    "Dig Through Time",
+    "Counterspell",
+    "Force of Negation",
+    "Propaganda",
+    "Laboratory Maniac",
+    "Pull from Tomorrow",
+    "Solemn Simulacrum",
+    "Brainstorm",
+    "Sublime Epiphany",
+    "Temple of the False God",
+    "Rite of Replication"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Knowledge Pool",
+     "why": "Lock piece"
+    },
+    {
+     "card": "Arcanis the Omnipotent",
+     "why": "Card draw"
+    },
+    {
+     "card": "Gadwick, the Wizened",
+     "why": "Draw engine"
+    },
+    {
+     "card": "Rewind",
+     "why": "Counterspell"
+    },
+    {
+     "card": "Azami, Lady of Scrolls",
+     "why": "Wizard engine"
+    },
+    {
+     "card": "Hullbreaker Horror",
+     "why": "Win condition"
+    }
+   ],
+   "combos": [
+    "Teferi + Knowledge Pool (outside)",
+    "Hullbreaker Horror + Sol Ring (outside)"
+   ],
+   "strengths": [
+    "Counter wars",
+    "Flash threats",
+    "Lock pieces"
+   ],
+   "weaknesses": [
+    "Five mana with UUU",
+    "Reactive",
+    "Commander taxes"
+   ],
+   "tips": [
+    "Hold counters",
+    "Flash threats at end of turn",
+    "Cast spells on your turn"
+   ],
+   "power": 6
+  },
+  "packet": {
+   "name": "Teferi, Mage of Zhalfir",
+   "ci": "U",
+   "cost": "{2}{U}{U}{U}",
+   "type": "Legendary Creature \u2014 Human Wizard",
+   "pt": "3/4",
+   "text": "Flash\nCreature cards you own that aren't on the battlefield have flash.\nEach opponent can cast spells only any time they could cast a sorcery.",
+   "sets": [
+    "fca"
+   ],
+   "edhrec": {
+    "decks": 557,
+    "rank": 2183,
+    "themes": [
+     "Control (38)",
+     "Combo (15)",
+     "Wizards (10)",
+     "Flash (9)",
+     "Counterspells (6)",
+     "Extra Turns (6)",
+     "Clones (5)",
+     "Stax (5)",
+     "Bounce (4)",
+     "Good Stuff (4)"
+    ],
+    "combos": [
+     "Hullbreaker Horror + Sol Ring",
+     "Teferi, Mage of Zhalfir + Knowledge Pool",
+     "Dramatic Reversal + Isochron Scepter",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Venser, Shaper Savant (syn 30%, in 35%)",
+    "Cryptic Command (syn 21%, in 33%)",
+    "Snapcaster Mage (syn 19%, in 25%)",
+    "Archmage Emeritus (syn 12%, in 32%)",
+    "Rhystic Study (syn 11%, in 41%)",
+    "Dig Through Time (syn 10%, in 19%)",
+    "Counterspell (syn 9%, in 75%)",
+    "Force of Negation (syn 9%, in 24%)",
+    "Propaganda (syn 9%, in 40%)",
+    "Laboratory Maniac (syn 7%, in 28%)",
+    "Pull from Tomorrow (syn 6%, in 15%)",
+    "Solemn Simulacrum (syn 5%, in 25%)",
+    "Brainstorm (syn 4%, in 45%)",
+    "Sublime Epiphany (syn 4%, in 10%)",
+    "Temple of the False God (syn 4%, in 13%)",
+    "Rite of Replication (syn 3%, in 11%)",
+    "Wayfarer's Bauble (syn 3%, in 19%)",
+    "Arcane Denial (syn 0%, in 38%)",
+    "Sol Ring (syn 0%, in 85%)",
+    "Scavenger Grounds (syn -1%, in 6%)",
+    "Arcane Signet (syn -1%, in 64%)",
+    "Mind Stone (syn -1%, in 34%)",
+    "Commander's Sphere (syn -1%, in 6%)",
+    "Thought Vessel (syn -2%, in 50%)",
+    "Island (syn -3%, in 91%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Knowledge Pool (syn 35%, in 35%)",
+    "Arcanis the Omnipotent (syn 31%, in 38%)",
+    "Gadwick, the Wizened (syn 30%, in 33%)",
+    "Rewind (syn 29%, in 41%)",
+    "Azami, Lady of Scrolls (syn 28%, in 31%)",
+    "Riptide Laboratory (syn 26%, in 35%)",
+    "Archaeomancer (syn 25%, in 39%)",
+    "Geyser Drake (syn 24%, in 26%)",
+    "Naiad of Hidden Coves (syn 22%, in 23%)",
+    "Baral, Chief of Compliance (syn 22%, in 32%)",
+    "Wavebreak Hippocamp (syn 21%, in 31%)",
+    "Hullbreaker Horror (syn 20%, in 44%)",
+    "Cyclone Summoner (syn 20%, in 21%)",
+    "Treasure Mage (syn 19%, in 21%)",
+    "Narset, Parter of Veils (syn 19%, in 28%)",
+    "Fatespinner (syn 18%, in 19%)",
+    "Snap (syn 18%, in 38%)",
+    "Blue Sun's Zenith (syn 17%, in 27%)",
+    "Cyclonic Rift (syn 16%, in 46%)",
+    "Mana Sculpt (syn 16%, in 22%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Thancred Waters",
+   "tagline": "Flash blocker that makes your legend indestructible.",
+   "archetype": "Legends protection",
+   "overview": "Thancred has flash and gives another legendary permanent indestructible while he stays, and gains indestructible whenever you cast a noncreature spell.\n\nFF: Venat, Rosa, Elena, Dancer's Chakrams, The Wind Crystal, Tataru Taru, Adeline, Vanquish the Horde, Cleansing Nova. Outside: Odric, Minas Tirith, Gandalf the White, Reprieve.\n\nA mono-white legends pillow-fort deck. Low power.",
+   "synergies": [
+    "legends",
+    "protection",
+    "control"
+   ],
+   "keyFFCards": [
+    "Venat, Heart of Hydaelyn",
+    "Rosa, Resolute White Mage",
+    "Elena, Turk Recruit",
+    "Dancer's Chakrams",
+    "The Wind Crystal",
+    "Tataru Taru",
+    "Adeline, Resplendent Cathar",
+    "Vanquish the Horde",
+    "Cleansing Nova",
+    "Restoration Magic",
+    "Loran of the Third Path",
+    "Aerith Gainsborough",
+    "Mangara, the Diplomat",
+    "Bastion Protector",
+    "Ultimate Magic: Holy",
+    "Auron, Venerated Guardian"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Odric, Lunarch Marshal",
+     "why": "Keyword sharing"
+    },
+    {
+     "card": "Gandalf the White",
+     "why": "Legend"
+    },
+    {
+     "card": "Flowering of the White Tree",
+     "why": "Protection"
+    },
+    {
+     "card": "Reprieve",
+     "why": "Protection"
+    },
+    {
+     "card": "Ephemerate",
+     "why": "Protection"
+    },
+    {
+     "card": "Minas Tirith",
+     "why": "Land"
+    }
+   ],
+   "combos": [
+    "Approach of the Second Sun + Reprieve (outside the pool)"
+   ],
+   "strengths": [
+    "Flash",
+    "Protection",
+    "Cheap"
+   ],
+   "weaknesses": [
+    "Low power",
+    "Five mana",
+    "Narrow"
+   ],
+   "tips": [
+    "Hold flash",
+    "Protect your best legend",
+    "Use noncreature spells"
+   ],
+   "power": 3
+  },
+  "packet": {
+   "name": "Thancred Waters",
+   "ci": "W",
+   "cost": "{4}{W}",
+   "type": "Legendary Creature \u2014 Human Warrior",
+   "pt": "3/5",
+   "text": "Flash\nRoyal Guard \u2014 When Thancred Waters enters, another target legendary permanent you control gains indestructible for as long as you control Thancred Waters.\nWhenever you cast a noncreature spell, Thancred Waters gains indestructible until end of turn.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 61,
+    "rank": 3863,
+    "themes": [
+     "Legends (3)",
+     "Equipment (1)",
+     "Indestructible (1)",
+     "Pillow Fort (1)"
+    ],
+    "combos": [
+     "Caduceus, Staff of Hermes + Pariah",
+     "Approach of the Second Sun + Reprieve",
+     "Anti-Venom, Horrifying Healer + Pariah",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Venat, Heart of Hydaelyn (syn 49%, in 52%)",
+    "Rosa, Resolute White Mage (syn 46%, in 48%)",
+    "Elena, Turk Recruit (syn 44%, in 46%)",
+    "Dancer's Chakrams (syn 42%, in 43%)",
+    "The Wind Crystal (syn 35%, in 56%)",
+    "Tataru Taru (syn 34%, in 39%)",
+    "Adeline, Resplendent Cathar (syn 33%, in 43%)",
+    "Vanquish the Horde (syn 30%, in 41%)",
+    "Cleansing Nova (syn 30%, in 38%)",
+    "Restoration Magic (syn 29%, in 41%)",
+    "Loran of the Third Path (syn 28%, in 51%)",
+    "Aerith Gainsborough (syn 28%, in 33%)",
+    "Mangara, the Diplomat (syn 27%, in 46%)",
+    "Bastion Protector (syn 27%, in 38%)",
+    "Ultimate Magic: Holy (syn 27%, in 30%)",
+    "Auron, Venerated Guardian (syn 25%, in 26%)",
+    "Cloud, Midgar Mercenary (syn 24%, in 30%)",
+    "Rogue's Passage (syn 24%, in 51%)",
+    "Ishgard, the Holy See (syn 21%, in 30%)",
+    "Alisaie Leveilleur (syn 18%, in 18%)",
+    "Champion's Helm (syn 18%, in 23%)",
+    "Cloud's Limit Break (syn 17%, in 18%)",
+    "Secret Rendezvous (syn 17%, in 31%)",
+    "Summon: Knights of Round (syn 16%, in 18%)",
+    "Dion, Bahamut's Dominant (syn 15%, in 16%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Odric, Lunarch Marshal (syn 36%, in 41%)",
+    "Minas Tirith (syn 36%, in 62%)",
+    "Flowering of the White Tree (syn 33%, in 44%)",
+    "Reprieve (syn 32%, in 56%)",
+    "Gandalf the White (syn 31%, in 33%)",
+    "Odric, Master Tactician (syn 30%, in 36%)",
+    "Phelia, Exuberant Shepherd (syn 29%, in 34%)",
+    "Anafenza, Kin-Tree Spirit (syn 29%, in 31%)",
+    "Ephemerate (syn 29%, in 43%)",
+    "Cloudshift (syn 29%, in 39%)",
+    "Wrath of God (syn 29%, in 43%)",
+    "Fumigate (syn 29%, in 36%)",
+    "Blackblade Reforged (syn 28%, in 34%)",
+    "Thalia, Heretic Cathar (syn 27%, in 36%)",
+    "Gilraen, D\u00fanedain Protector (syn 26%, in 28%)",
+    "Urza's Ruinous Blast (syn 26%, in 28%)",
+    "Day of Destiny (syn 25%, in 26%)",
+    "Day of Judgment (syn 25%, in 31%)",
+    "Elesh Norn, Mother of Machines (syn 24%, in 31%)",
+    "Linden, the Steadfast Queen (syn 24%, in 30%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "The Destined White Mage",
+   "tagline": "Lifelink commander that turns lifegain into counters.",
+   "archetype": "Lifegain counters",
+   "overview": "The Destined White Mage gives lifelink and grows creatures whenever you gain life (three counters with full party).\n\nFF: Aerith Gainsborough, Minwu, White Mage, The Wind Crystal, Adventurer's Inn, Authority of the Consuls, Restoration Magic, Rosa, Alisaie, Walking Ballista.\n\nA mono-white lifegain deck. Outside: Soul Warden, Soul's Attendant.",
+   "synergies": [
+    "lifegain",
+    "counters",
+    "protection"
+   ],
+   "keyFFCards": [
+    "Aerith Gainsborough",
+    "Minwu, White Mage",
+    "The Wind Crystal",
+    "Adventurer's Inn",
+    "Authority of the Consuls",
+    "Restoration Magic",
+    "Rosa, Resolute White Mage",
+    "Alisaie Leveilleur",
+    "Damning Verdict",
+    "Excalibur II",
+    "Sunscorch Regent",
+    "Walking Ballista",
+    "Resourceful Defense",
+    "Mangara, the Diplomat",
+    "Ultimate Magic: Holy",
+    "White Mage's Staff"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Soul Warden",
+     "why": "Lifegain"
+    },
+    {
+     "card": "Soul's Attendant",
+     "why": "Lifegain"
+    },
+    {
+     "card": "Cleric Class",
+     "why": "Party"
+    },
+    {
+     "card": "Voice of the Blessed",
+     "why": "Lifegain"
+    },
+    {
+     "card": "Heliod, Sun-Crowned",
+     "why": "Combo"
+    },
+    {
+     "card": "Exemplar of Light",
+     "why": "Lifegain"
+    }
+   ],
+   "combos": [
+    "Walking Ballista + The Destined White Mage (outside)"
+   ],
+   "strengths": [
+    "Lifegain",
+    "Counters",
+    "Cheap"
+   ],
+   "weaknesses": [
+    "Slow",
+    "Narrow",
+    "Vulnerable"
+   ],
+   "tips": [
+    "Gain life",
+    "Spread counters",
+    "Hold removal"
+   ],
+   "power": 4
+  },
+  "packet": {
+   "name": "The Destined White Mage",
+   "ci": "W",
+   "cost": "{2}{W}",
+   "type": "Legendary Creature \u2014 Human Cleric",
+   "pt": "2/3",
+   "text": "Lifelink\n{W}, {T}: Another target creature you control gains lifelink until end of turn.\nWhenever you gain life, put a +1/+1 counter on target creature you control. If you have a full party, put three +1/+1 counters on that creature instead.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 217,
+    "rank": 2865,
+    "themes": [
+     "Lifegain (28)",
+     "+1/+1 Counters (22)",
+     "Party (6)",
+     "Combo (3)",
+     "Aggro (1)",
+     "Clerics (1)",
+     "Weenies (1)"
+    ],
+    "combos": [
+     "Walking Ballista + The Destined White Mage",
+     "Heliod, Sun-Crowned + Walking Ballista",
+     "Cleric Class + Walking Ballista",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Aerith Gainsborough (syn 62%, in 67%)",
+    "Minwu, White Mage (syn 50%, in 52%)",
+    "The Wind Crystal (syn 46%, in 67%)",
+    "Adventurer's Inn (syn 46%, in 50%)",
+    "Authority of the Consuls (syn 43%, in 66%)",
+    "Restoration Magic (syn 42%, in 54%)",
+    "Rosa, Resolute White Mage (syn 35%, in 38%)",
+    "Alisaie Leveilleur (syn 34%, in 34%)",
+    "Damning Verdict (syn 32%, in 35%)",
+    "Excalibur II (syn 31%, in 35%)",
+    "Sunscorch Regent (syn 30%, in 34%)",
+    "Walking Ballista (syn 21%, in 26%)",
+    "Resourceful Defense (syn 19%, in 21%)",
+    "Mangara, the Diplomat (syn 18%, in 37%)",
+    "Ultimate Magic: Holy (syn 16%, in 18%)",
+    "White Mage's Staff (syn 13%, in 14%)",
+    "Stroke of Midnight (syn 12%, in 38%)",
+    "Judgment of Alexander (syn 12%, in 13%)",
+    "Akroma's Will (syn 10%, in 35%)",
+    "Moogles' Valor (syn 7%, in 9%)",
+    "Cut a Deal (syn 5%, in 21%)",
+    "Secret Rendezvous (syn 5%, in 19%)",
+    "Champions from Beyond (syn 5%, in 7%)",
+    "White Auracite (syn 5%, in 8%)",
+    "Rogue's Passage (syn 4%, in 31%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Soul's Attendant (syn 64%, in 78%)",
+    "Soul Warden (syn 60%, in 81%)",
+    "Cleric Class (syn 58%, in 65%)",
+    "Voice of the Blessed (syn 57%, in 62%)",
+    "Haliya, Guided by Light (syn 48%, in 59%)",
+    "Exemplar of Light (syn 47%, in 63%)",
+    "Qala, Ajani's Pridemate (syn 46%, in 49%)",
+    "Mage's Attendant (syn 45%, in 46%)",
+    "Lae'zel, Vlaakith's Champion (syn 44%, in 47%)",
+    "Well of Lost Dreams (syn 43%, in 51%)",
+    "Heliod, Sun-Crowned (syn 42%, in 51%)",
+    "Celestine, the Living Saint (syn 41%, in 44%)",
+    "Elenda's Hierophant (syn 41%, in 44%)",
+    "Distinguished Conjurer (syn 40%, in 44%)",
+    "Auriok Champion (syn 38%, in 43%)",
+    "Radiant Fountain (syn 38%, in 45%)",
+    "Guide of Souls (syn 36%, in 43%)",
+    "Squad Commander (syn 35%, in 35%)",
+    "Mistmeadow Skulk (syn 35%, in 35%)",
+    "The Gaffer (syn 34%, in 39%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Thrasios, Triton Hero",
+   "tagline": "Partner ramp-and-draw engine for any four-mana investment.",
+   "archetype": "Simic value partner",
+   "overview": "Thrasios scries and either puts a land onto the battlefield or draws a card for {4}. It's a partner commander for Simic good-stuff, ramp, and combo.\n\nFF: Kinnan, Birds of Paradise, Rhystic Study, Laboratory Maniac, Force of Negation, An Offer You Can't Refuse, Azusa, Nyxbloom Ancient, Walking Ballista, Brainstorm, Counterspell.\n\nOutside: Thassa's Oracle, Eternal Witness, Cyclonic Rift, Mystic Remora.",
+   "synergies": [
+    "draw",
+    "ramp",
+    "counterspell"
+   ],
+   "keyFFCards": [
+    "Kinnan, Bonder Prodigy",
+    "Birds of Paradise",
+    "Rhystic Study",
+    "Laboratory Maniac",
+    "Force of Negation",
+    "An Offer You Can't Refuse",
+    "Azusa, Lost but Seeking",
+    "Nyxbloom Ancient",
+    "Nature's Claim",
+    "Carpet of Flowers",
+    "Walking Ballista",
+    "Arcane Denial",
+    "Brainstorm",
+    "Counterspell",
+    "Nature's Lore",
+    "Thought Vessel"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Thassa's Oracle",
+     "why": "Win"
+    },
+    {
+     "card": "Eternal Witness",
+     "why": "Value"
+    },
+    {
+     "card": "Cyclonic Rift",
+     "why": "Removal"
+    },
+    {
+     "card": "Mystic Remora",
+     "why": "Draw"
+    },
+    {
+     "card": "Seedborn Muse",
+     "why": "Untap"
+    },
+    {
+     "card": "Wilderness Reclamation",
+     "why": "Mana"
+    }
+   ],
+   "combos": [
+    "Kinnan + Basalt Monolith (outside)"
+   ],
+   "strengths": [
+    "Cheap",
+    "Partner",
+    "Value"
+   ],
+   "weaknesses": [
+    "No win condition",
+    "Four mana",
+    "Weak"
+   ],
+   "tips": [
+    "Pair",
+    "Ramp",
+    "Draw"
+   ],
+   "power": 6,
+   "pairs": "Partner (Thrasios can pair with any other partner commander)."
+  },
+  "packet": {
+   "name": "Thrasios, Triton Hero",
+   "ci": "GU",
+   "cost": "{G}{U}",
+   "type": "Legendary Creature \u2014 Merfolk Wizard",
+   "pt": "1/3",
+   "text": "{4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a card.\nPartner (You can have two commanders if both have partner.)",
+   "sets": [
+    "fca"
+   ],
+   "edhrec": {
+    "decks": 235,
+    "rank": 2794,
+    "themes": [
+     "Combo (12)",
+     "Ramp (7)",
+     "Lands Matter (6)",
+     "Control (4)",
+     "Card Draw (2)",
+     "Extra Turns (2)",
+     "Landfall (2)",
+     "Midrange (2)",
+     "Artifacts (1)",
+     "Burn (1)"
+    ],
+    "combos": [
+     "Kinnan, Bonder Prodigy + Basalt Monolith",
+     "Hullbreaker Horror + Sol Ring",
+     "Dramatic Reversal + Isochron Scepter",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Kinnan, Bonder Prodigy (syn 30%, in 33%)",
+    "Birds of Paradise (syn 23%, in 51%)",
+    "Rhystic Study (syn 22%, in 41%)",
+    "Laboratory Maniac (syn 21%, in 27%)",
+    "Force of Negation (syn 17%, in 25%)",
+    "An Offer You Can't Refuse (syn 15%, in 40%)",
+    "Azusa, Lost but Seeking (syn 11%, in 24%)",
+    "Nyxbloom Ancient (syn 11%, in 18%)",
+    "Nature's Claim (syn 10%, in 18%)",
+    "Carpet of Flowers (syn 8%, in 10%)",
+    "Walking Ballista (syn 7%, in 13%)",
+    "Arcane Denial (syn 7%, in 29%)",
+    "Brainstorm (syn 7%, in 22%)",
+    "Counterspell (syn 4%, in 52%)",
+    "Nature's Lore (syn 4%, in 37%)",
+    "Thought Vessel (syn 3%, in 23%)",
+    "Scavenger Grounds (syn 2%, in 6%)",
+    "Mind Stone (syn 2%, in 6%)",
+    "Three Visits (syn 1%, in 27%)",
+    "Farseek (syn 0%, in 26%)",
+    "Rite of Replication (syn -1%, in 6%)",
+    "Lightning Greaves (syn -1%, in 18%)",
+    "Commander's Sphere (syn -1%, in 6%)",
+    "Propaganda (syn -2%, in 5%)",
+    "Sol Ring (syn -2%, in 78%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Training Grounds (syn 49%, in 53%)",
+    "Biomancer's Familiar (syn 43%, in 47%)",
+    "Seedborn Muse (syn 29%, in 45%)",
+    "Thassa's Oracle (syn 26%, in 30%)",
+    "Eternal Witness (syn 25%, in 43%)",
+    "Cyclonic Rift (syn 24%, in 46%)",
+    "Mystic Remora (syn 24%, in 38%)",
+    "Wilderness Reclamation (syn 24%, in 33%)",
+    "Breeding Pool (syn 23%, in 71%)",
+    "Misty Rainforest (syn 23%, in 54%)",
+    "Swan Song (syn 22%, in 41%)",
+    "Fierce Guardianship (syn 22%, in 38%)",
+    "Marwyn, the Preserver (syn 21%, in 23%)",
+    "Force of Will (syn 21%, in 30%)",
+    "Mystical Tutor (syn 20%, in 28%)",
+    "Boseiju, Who Endures (syn 20%, in 43%)",
+    "Otawara, Soaring City (syn 20%, in 39%)",
+    "Tropical Island (syn 20%, in 35%)",
+    "Mox Amber (syn 19%, in 25%)",
+    "Finale of Devastation (syn 18%, in 30%)"
+   ]
+  }
+ },
+ {
+  "current": {
+   "name": "Tifa, Martial Artist",
+   "tagline": "Seven-power creatures untap your team and add combats.",
+   "archetype": "Extra combats",
+   "overview": "Tifa has melee and, when creatures with power seven or more connect, untaps your team and adds a combat.\n\nFF: Lightning, Sephiroth, Bugenhagen, Professional Face-Breaker, Vincent, Tifa's Limit Break, Lightning Greaves, Clever Concealment, Sword of the Animist, Cloud, Buster Sword, Slayers' Stronghold, Nature's Lore, Birds of Paradise, Bastion Protector, Jumbo Cactuar.\n\nOutside: Goreclaw, Iroas, Xenagos, Karlach.",
+   "synergies": [
+    "aggro",
+    "voltron",
+    "equipment"
+   ],
+   "keyFFCards": [
+    "Lightning, Army of One",
+    "Sephiroth, Fallen Hero",
+    "Bugenhagen, Wise Elder",
+    "Professional Face-Breaker",
+    "Vincent, Vengeful Atoner",
+    "Tifa's Limit Break",
+    "Lightning Greaves",
+    "Clever Concealment",
+    "Sword of the Animist",
+    "Cloud, Ex-SOLDIER",
+    "Buster Sword",
+    "Slayers' Stronghold",
+    "Nature's Lore",
+    "Birds of Paradise",
+    "Bastion Protector",
+    "Jumbo Cactuar"
+   ],
+   "outsideSynergies": [
+    {
+     "card": "Goreclaw, Terror of Qal Sisma",
+     "why": "Power"
+    },
+    {
+     "card": "Iroas, God of Victory",
+     "why": "Combat"
+    },
+    {
+     "card": "Xenagos, God of Revels",
+     "why": "Haste"
+    },
+    {
+     "card": "Karlach, Fury of Avernus",
+     "why": "Extra combat"
+    },
+    {
+     "card": "Anzrag, the Quake-Mole",
+     "why": "Combat"
+    },
+    {
+     "card": "Garruk's Uprising",
+     "why": "Draw"
+    }
+   ],
+   "combos": [
+    "Jumbo Cactuar + Selvala (outside)"
+   ],
+   "strengths": [
+    "Extra combat",
+    "Untap",
+    "Power"
+   ],
+   "weaknesses": [
+    "Three colors",
+    "Needs seven power",
+    "Fragile"
+   ],
+   "tips": [
+    "Pump creatures",
+    "Attack",
+    "Protect"
+   ],
+   "power": 5
+  },
+  "packet": {
+   "name": "Tifa, Martial Artist",
+   "ci": "GRW",
+   "cost": "{1}{R}{G}{W}",
+   "type": "Legendary Creature \u2014 Human Monk",
+   "pt": "4/4",
+   "text": "Melee (Whenever this creature attacks, it gets +1/+1 until end of turn for each opponent you attacked this combat.)\nWhenever one or more creatures you control with power 7 or greater deal combat damage to a player, untap all creatures you control. If it's the first combat phase of your turn, there is an additional combat phase after this phase.",
+   "sets": [
+    "fic"
+   ],
+   "edhrec": {
+    "decks": 8413,
+    "rank": 329,
+    "themes": [
+     "Extra Combats (651)",
+     "Aggro (336)",
+     "Equipment (174)",
+     "+1/+1 Counters (157)",
+     "Voltron (104)",
+     "Legends (87)",
+     "Attack Triggers (73)",
+     "Ramp (53)",
+     "Midrange (50)",
+     "Stompy (49)"
+    ],
+    "combos": [
+     "Swords to Plowshares + Jumbo Cactuar",
+     "Aggravated Assault + Selvala, Heart of the Wilds",
+     "Jumbo Cactuar + Selvala, Heart of the Wilds",
+     "See More..."
+    ]
+   },
+   "ffCardsEdhrecLikes": [
+    "Lightning, Army of One (syn 43%, in 47%)",
+    "Sephiroth, Fallen Hero (syn 42%, in 48%)",
+    "Bugenhagen, Wise Elder (syn 40%, in 49%)",
+    "Professional Face-Breaker (syn 40%, in 49%)",
+    "Vincent, Vengeful Atoner (syn 37%, in 43%)",
+    "Tifa's Limit Break (syn 31%, in 33%)",
+    "Lightning Greaves (syn 29%, in 55%)",
+    "Clever Concealment (syn 25%, in 35%)",
+    "Sword of the Animist (syn 23%, in 32%)",
+    "Cloud, Ex-SOLDIER (syn 22%, in 23%)",
+    "Buster Sword (syn 22%, in 30%)",
+    "Slayers' Stronghold (syn 22%, in 28%)",
+    "Nature's Lore (syn 21%, in 60%)",
+    "Birds of Paradise (syn 21%, in 46%)",
+    "Bastion Protector (syn 21%, in 25%)",
+    "Jumbo Cactuar (syn 20%, in 22%)",
+    "Akroma's Will (syn 20%, in 40%)",
+    "Ultimate Magic: Holy (syn 20%, in 26%)",
+    "Battlefield Forge (syn 20%, in 46%)",
+    "Brushland (syn 20%, in 43%)",
+    "Fire-Lit Thicket (syn 20%, in 29%)",
+    "Rogue's Passage (syn 19%, in 45%)",
+    "Red XIII, Proud Warrior (syn 18%, in 28%)",
+    "Conqueror's Flail (syn 18%, in 26%)",
+    "Rootbound Crag (syn 18%, in 59%)"
+   ],
+   "outsideCardsEdhrecLikes": [
+    "Adriana, Captain of the Guard (syn 49%, in 50%)",
+    "Anzrag, the Quake-Mole (syn 47%, in 48%)",
+    "Goreclaw, Terror of Qal Sisma (syn 44%, in 46%)",
+    "Iroas, God of Victory (syn 41%, in 43%)",
+    "Garruk's Uprising (syn 39%, in 64%)",
+    "Wulfgar of Icewind Dale (syn 39%, in 41%)",
+    "Skyhunter Strike Force (syn 39%, in 42%)",
+    "Karlach, Fury of Avernus (syn 38%, in 40%)",
+    "Xenagos, God of Revels (syn 36%, in 42%)",
+    "Annie Joins Up (syn 34%, in 55%)",
+    "Aurelia, the Warleader (syn 34%, in 38%)",
+    "Unnatural Growth (syn 34%, in 38%)",
+    "Kutzil, Malamet Exemplar (syn 33%, in 55%)",
+    "Rhythm of the Wild (syn 29%, in 57%)",
+    "Moraug, Fury of Akoum (syn 29%, in 34%)",
+    "Halana and Alena, Partners (syn 29%, in 33%)",
+    "Zopandrel, Hunger Dominus (syn 29%, in 31%)",
+    "Herd Heirloom (syn 29%, in 34%)",
+    "Fanatic of Rhonas (syn 28%, in 33%)",
+    "Toski, Bearer of Secrets (syn 27%, in 35%)"
+   ]
+  }
+ }
+]

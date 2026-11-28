@@ -17,7 +17,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main, 'claude/magic-card-price-search-g2ab3w']
+    branches: [main, 'claude/magic-card-price-search-g2ab3w', 'claude/ff-commander-deckbuilder-a0zyy5']
   workflow_dispatch:
 
 permissions:
@@ -41,6 +41,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      - run: npm run ff:build
       - run: npm run build:static
       # No `configure-pages` here: its only job is handing a base path to site
       # generators, and this build uses relative paths so it works from any
