@@ -465,7 +465,7 @@
    },
    {
     "card": "Jacob Frye",
-    "why": "A legendary Assassin that attacks every turn, giving you a legendary attacker and a menace creature."
+    "why": "Another legendary Assassin: a cheap legend to attack with that also gets menace from Interceptor."
    },
    {
     "card": "Royal Assassin",
@@ -506,7 +506,7 @@
   "name": "Jenova, Ancient Calamity",
   "tagline": "Pump a creature each combat, then sacrifice the Mutant for a pile of cards.",
   "archetype": "Counters sacrifice",
-  "overview": "Jenova, Ancient Calamity is a four-mana 1/5 whose combat-start trigger puts +1/+1 counters equal to Jenova's power on up to one other creature, which becomes a Mutant. Whenever a Mutant you control dies during your turn, you draw cards equal to its power. Jenova turns every counter doubler into a draw engine: a Mutant that has been pumped each turn is large enough that sacrificing it refills your hand.\n\nBecause Jenova's power is only 1, the deck leans on counter multipliers. Hardened Scales adds one and The Earth Crystal doubles the counters, so each combat adds 2 or 4 to the target. Maester Seymour, Tromell, Duskshell Crawler, Sphere Grid and Summon: Magus Sisters supply more counters, while Gyre Sage and Incubation Druid use the counters to make mana. Forgotten Ancient collects a counter for every spell and can hand them to your Mutant, and Nesting Grounds moves counters between creatures.\n\nThe finish is sacrificing a large Mutant on your own turn. Ahriman, Phantom Train, Diabolic Intent, Yawgmoth, High Market and Midgar all let you do it after Jenova's trigger, and Inspiring Call draws cards for each creature with counters while making them indestructible. Alternatively, the pumped creature simply attacks with trample from Sphere Grid or Duskshell Crawler, with Walking Ballista-like threats such as Gyre Sage growing along the way.\n\nJenova's 5 toughness makes it a good blocker, but you need to hold up a sacrifice outlet because the draw only works on your own turn.",
+  "overview": "Jenova, Ancient Calamity is a four-mana 1/5 whose combat-start trigger puts +1/+1 counters equal to Jenova's power on up to one other creature, which becomes a Mutant. Whenever a Mutant you control dies during your turn, you draw cards equal to its power. Jenova turns every counter doubler into a draw engine: a Mutant that has been pumped each turn is large enough that sacrificing it refills your hand.\n\nBecause Jenova's power is only 1, the deck leans on counter multipliers. Hardened Scales adds one and The Earth Crystal doubles the counters, so each combat adds 2 or 4 to the target. Maester Seymour, Tromell, Duskshell Crawler, Sphere Grid and Summon: Magus Sisters supply more counters, while Gyre Sage and Incubation Druid use the counters to make mana. Forgotten Ancient collects a counter for every spell and can hand them to your Mutant, and Nesting Grounds moves counters between creatures.\n\nThe finish is sacrificing a large Mutant on your own turn. Ahriman, Phantom Train, Diabolic Intent, Yawgmoth, High Market and Midgar all let you do it after Jenova's trigger, and Inspiring Call draws cards for each creature with counters while making them indestructible. Alternatively, the pumped creature simply attacks with trample from Sphere Grid or Duskshell Crawler, while Gyre Sage grows along the way.\n\nJenova's 5 toughness makes it a good blocker, but you need to hold up a sacrifice outlet because the draw only works on your own turn.",
   "synergies": [
    "counters",
    "aristocrats",
@@ -737,7 +737,7 @@
    "Seven mana is expensive and Kefka does nothing if graveyards are empty",
    "The exiled card is random, so results vary a lot",
    "He is vulnerable to removal and exile on the opponent's turn",
-   "Graveyard decks such as reanimator or self-mill hate being stolen from, but exile effects shut him off"
+   "Graveyard exile effects shut him off, and the trigger can hit a card you would rather not cast"
   ],
   "tips": [
    "Fill opponents' graveyards before Kefka lands so his first end step has targets",
@@ -1058,7 +1058,7 @@
    "Cast Mysidian Elder or Vivi's Persistence early so you have a Wizard before Brahne attacks",
    "Cast noncreature spells after Wizards enter, not before",
    "Attack when opponents are tapped out so Brahne survives to trigger",
-   "Hold Fire Magic until after your Wizards are safe or use the 0-mana mode only if you can afford to"
+   "Do not cast Fire Magic with your own Wizard tokens out, since it deals damage to each creature"
   ],
   "power": 5
  },
@@ -1341,16 +1341,12 @@
     "why": "Forces opposing creatures to attack each other, and drains whenever an attacking creature dies, which fits Seifer's chaos plan."
    },
    {
-    "card": "Karazikar, the Eye Tyrant",
-    "why": "Goads on attack and rewards you for your goaded foes' attacks with extra cards or damage."
-   },
-   {
     "card": "Vengeful Ancestor",
-    "why": "Deals damage to the player a goaded creature attacks, adding damage on top of Seifer's chaos."
+    "why": "A flier that pings the controller whenever a goaded creature attacks, adding damage on top of Seifer's goad."
    },
    {
-    "card": "Frontier Warmonger",
-    "why": "A goad enabler that works alongside Seifer to lock opposing creatures into attacking others."
+    "card": "Repercussion",
+    "why": "Reflects damage dealt to creatures back to their controllers, so goaded creatures that fight each other hurt their owners."
    }
   ],
   "combos": [
@@ -1383,7 +1379,7 @@
   "name": "Shadow, Mysterious Assassin",
   "tagline": "A three-mana deathtouch Assassin that converts spare permanents into cards and drain.",
   "archetype": "Assassin sacrifice",
-  "overview": "Shadow, Mysterious Assassin is a three-mana 3/3 with deathtouch. Whenever he deals combat damage to a player, you may sacrifice another nonland permanent; if you do you draw two cards and each opponent loses life equal to the sacrificed permanent's mana value. The sacrifice does not have to be a creature, so mana rocks, Equipment and Treasure all become fuel, and the bigger the mana value the harder the drain. A unblockable Shadow quickly takes over a game.\n\nThe early plan is ramp and fodder. Solemn Simulacrum, Wayfarer's Bauble, Mind Stone and Stitcher's Supplier get you to Shadow and give him something to sacrifice, Swiftfoot Boots and Trailblazer's Boots keep him alive and evasive, and Key to the City, Rogue's Passage and Ninja's Blades make sure the trigger happens. Sacrificing Solemn drains 4 and draws two cards, and its own death draws a third. Meteor Golem or Iron Giant is mana value 7, so one sacrifice drains seven and the Golem also destroys a permanent as it enters. Relentless X-ATM092 returns for {8}, making it a recurring mana value 6 sacrifice. K'rrik, Son of Yawgmoth is a mana value 7 sacrifice too.\n\nInterceptor, Shadow's Hound is the best partner: Shadow is a legendary Assassin that gets menace, and sacrificing Interceptor drains 4 and draws two before it returns whenever a legendary creature attacks. Reanimate, Stitch Together and Sepulchral Primordial turn the graveyard into more fodder.\n\nThe drawback is that he is a single combat threat that dies to spot removal. Keep Genji Glove or a second legendary attacker ready, and use the draws to rebuild.",
+  "overview": "Shadow, Mysterious Assassin is a three-mana 3/3 with deathtouch. Whenever he deals combat damage to a player, you may sacrifice another nonland permanent; if you do you draw two cards and each opponent loses life equal to the sacrificed permanent's mana value. The sacrifice does not have to be a creature, so mana rocks, Equipment and Treasure all become fuel, and the bigger the mana value the harder the drain. An evasive Shadow takes over a game quickly.\n\nThe early plan is ramp and fodder. Solemn Simulacrum, Wayfarer's Bauble, Mind Stone and Stitcher's Supplier get you to Shadow and give him something to sacrifice, Swiftfoot Boots and Trailblazer's Boots keep him alive and evasive, and Key to the City, Rogue's Passage and Ninja's Blades make sure the trigger happens. Sacrificing Solemn drains 4 and draws two cards, and its own death draws a third. Meteor Golem or Iron Giant is mana value 7, so one sacrifice drains seven and the Golem also destroys a permanent as it enters. Relentless X-ATM092 returns for {8}, making it a recurring mana value 6 sacrifice. K'rrik, Son of Yawgmoth is a mana value 7 sacrifice too.\n\nInterceptor, Shadow's Hound is the best partner: Shadow is a legendary Assassin that gets menace, and sacrificing Interceptor drains 4 and draws two before it returns whenever a legendary creature attacks. Reanimate, Stitch Together and Sepulchral Primordial turn the graveyard into more fodder.\n\nThe drawback is that he is a single combat threat that dies to spot removal. Keep Genji Glove or a second legendary attacker ready, and use the draws to rebuild.",
   "synergies": [
    "aristocrats",
    "graveyard",
@@ -1435,7 +1431,7 @@
    "Shadow + Interceptor (all FF-pool): sacrifice Interceptor after combat damage to draw two and drain 4, then pay {2}{B} when a legend attacks to bring it back.",
    "Shadow + Meteor Golem or Iron Giant (all FF-pool): sacrifice a mana value 7 permanent to drain 7 and draw two cards.",
    "Shadow + Key to the City or Rogue's Passage (all FF-pool): guarantees evasion so the combat damage trigger resolves.",
-   "Unstoppable Slasher + Wound Reflection (needs outside cards): EDHREC's most common Shadow-adjacent burst combo."
+   "Unstoppable Slasher + Wound Reflection (needs outside cards): a high-damage line EDHREC lists for Shadow."
   ],
   "strengths": [
    "Deathtouch makes him a good blocker and a safe attacker",
@@ -1543,7 +1539,7 @@
   "name": "Squall, SeeD Mercenary",
   "tagline": "Attack alone with double strike and return cheap permanents when he connects.",
   "archetype": "Orzhov voltron",
-  "overview": "Squall, SeeD Mercenary is a four-mana 3/4 that gives a creature double strike whenever it attacks alone. Whenever Squall deals combat damage to a player, you return a permanent card with mana value 3 or less from your graveyard to the battlefield. With double strike he triggers twice, which makes him both a voltron threat and a recursion engine that buys back cheap Equipment, rocks and utility creatures every turn.\n\nThe deck assembles evasion, Equipment and a graveyard of useful cheap permanents. Stitcher's Supplier and Millikin put targets in the graveyard, Zack Fair, Fang and Bastion Protector protect Squall, and Cloud, Midgar Mercenary fetches Equipment while Puresteel Paladin draws on every Equipment. Mask of Memory and Buster Sword reward each combat damage, and with double strike the Sword triggers twice for two cards and a free spell. Key to the City, Rogue's Passage, Trailblazer's Boots and Swiftfoot Boots keep him connecting; Blitzball draws when a legendary creature deals damage.\n\nThe turn that wins is simple: attack alone with Squall holding Buster Sword or Genji Glove. He deals first-strike and regular damage, returning two permanents of mana value 3 or less, drawing cards, and winning through commander damage within three turns. Bastion Protector gives commanders +2/+2 and indestructible, so a single sweeper does not stop him.\n\nThe weakness is going alone: with only one attacker the board can be chump blocked, so rely on unblockable effects. Keep Zack Fair or Swiftfoot Boots handy to dodge removal.",
+  "overview": "Squall, SeeD Mercenary is a four-mana 3/4 that gives a creature double strike whenever it attacks alone. Whenever Squall deals combat damage to a player, you return a permanent card with mana value 3 or less from your graveyard to the battlefield. With double strike he triggers twice, which makes him both a voltron threat and a recursion engine that buys back cheap Equipment, rocks and utility creatures every turn.\n\nThe deck assembles evasion, Equipment and a graveyard of useful cheap permanents. Stitcher's Supplier and Millikin put targets in the graveyard, Zack Fair, Fang and Bastion Protector protect Squall, and Cloud, Midgar Mercenary fetches Equipment while Puresteel Paladin draws on every Equipment. Mask of Memory and Buster Sword reward each combat damage, and with double strike the Sword triggers twice for two cards and a free spell. Key to the City, Rogue's Passage, Trailblazer's Boots and Swiftfoot Boots keep him connecting; Blitzball draws when a legendary creature deals damage.\n\nThe turn that wins is simple: attack alone with Squall holding Buster Sword or Genji Glove. He deals first-strike and regular damage, returning two permanents of mana value 3 or less, drawing cards, while the extra cards keep your hand full. Bastion Protector gives commanders +2/+2 and indestructible, so a single sweeper does not stop him.\n\nThe weakness is going alone: with only one attacker the board can be chump blocked, so rely on unblockable effects. Keep Zack Fair or Swiftfoot Boots handy to dodge removal.",
   "synergies": [
    "voltron",
    "graveyard",
@@ -1668,7 +1664,7 @@
    },
    {
     "card": "Stinkweed Imp",
-    "why": "Dredge fuels the graveyard and each creature milled pings; it also blocks well as a flying deathtouch-like body."
+    "why": "Dredge fuels the graveyard and each creature milled pings; it is a cheap body that comes back through dredge."
    }
   ],
   "combos": [
@@ -1696,5 +1692,327 @@
    "Hold Rise of the Dark Realms for a turn when it also eliminates a graveyard hate plan"
   ],
   "power": 5
+ },
+ {
+  "name": "Terra, Herald of Hope",
+  "tagline": "Mill two each combat, fly over, and pay {2} to reanimate a cheap creature.",
+  "archetype": "Mardu reanimator",
+  "overview": "Terra, Herald of Hope is a three-mana 3/3 in Mardu colors. At the beginning of combat on your turn she mills two cards and gains flying until end of turn, and whenever she deals combat damage to a player you may pay {2} to return a creature card with power 3 or less from your graveyard to the battlefield tapped. She fills your graveyard and empties it in one attack, which makes her a compact reanimator engine that rewards a deck full of efficient creatures.\n\nThe curve starts with self-mill and discard to fill the yard. Stitcher's Supplier mills three on entering and dying, Siegfried mills three and grows with the creature cards milled, Locke, Treasure Hunter mills a card for each player when he attacks, and Banon, the Returners' Leader lets you cast a creature that was put into your graveyard this turn, so Terra's two-card mill becomes real card advantage. Celes, Rune Knight loots on entering and adds +1/+1 counters to your creatures whenever something enters from a graveyard. Reanimate and Stitch Together bring back bigger targets, Priest of Fell Rites and General Leo Cristophe recur small creatures, and Anger in the graveyard gives your creatures haste.\n\nThe finish is a stream of returned threats. Terra attacks in the air each turn, Meteor Golem destroys a nonland permanent when reanimated, and Rise of the Dark Realms puts every creature from every graveyard onto your side. Gogo, Mysterious Mime copies the best returned creature.\n\nTerra is a three-color 3/3, so she dies to spot removal; keep Reanimate and Priest of Fell Rites as backup.",
+  "synergies": [
+   "graveyard",
+   "aristocrats",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Celes, Rune Knight",
+   "Stitcher's Supplier",
+   "Reanimate",
+   "Priest of Fell Rites",
+   "Anger",
+   "Stitch Together",
+   "Siegfried, Famed Swordsman",
+   "Locke, Treasure Hunter",
+   "Meteor Golem",
+   "General Leo Cristophe",
+   "Banon, the Returners' Leader",
+   "Rise of the Dark Realms",
+   "Key to the City",
+   "High Market",
+   "Solemn Simulacrum",
+   "Gogo, Mysterious Mime",
+   "Fang, Fearless l'Cie"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Karmic Guide",
+    "why": "Returns a creature when it enters and has protection from black, so Terra can recur it again; cheap enough to return with her."
+   },
+   {
+    "card": "Alesha, Who Laughs at Fate",
+    "why": "A Mardu attacker that returns a small creature tapped and attacking, doubling Terra's reanimation each combat."
+   },
+   {
+    "card": "Buried Alive",
+    "why": "Puts three creature cards into the graveyard at once, giving Terra and Reanimate good targets immediately."
+   },
+   {
+    "card": "Faithless Looting",
+    "why": "Discards extra cards to the graveyard, fueling Terra's recursion and flashbacks for cheap."
+   },
+   {
+    "card": "Aurelia, the Warleader",
+    "why": "Gives an extra combat so Terra can trigger twice and return two creatures in a single turn."
+   },
+   {
+    "card": "Ashnod's Altar",
+    "why": "A free sacrifice outlet that lets returned creatures turn into mana and combines with Celes in EDHREC's top combo."
+   }
+  ],
+  "combos": [
+   "Terra + Banon, the Returners' Leader (all FF-pool): Terra mills two at combat, and Banon lets you cast a creature milled that turn from the graveyard.",
+   "Terra + Celes, Rune Knight (all FF-pool): every creature returned by Terra puts a +1/+1 counter on each creature you control.",
+   "Terra + Anger + Reanimate (all FF-pool): Anger in the graveyard gives your creatures haste when you control a Mountain, so reanimated threats attack immediately.",
+   "Celes, Rune Knight + Ashnod's Altar (needs outside card): EDHREC's top combo, using the sacrificed creature to loop returns."
+  ],
+  "strengths": [
+   "Terra fills and empties the graveyard in a single turn",
+   "Mardu has strong reanimation and many cheap creatures to return",
+   "Flying during your turn makes her likely to connect",
+   "Celes and Banon turn each graveyard play into card advantage"
+  ],
+  "weaknesses": [
+   "Three colors and exact RWB cost makes mana tight",
+   "Terra only returns creatures with power 3 or less, so big creatures need Reanimate or Rise of the Dark Realms",
+   "She is a 3/3 that dies to most removal",
+   "Graveyard exile slows everything down"
+  ],
+  "tips": [
+   "Mill early with Stitcher's Supplier so Terra has targets the first turn she attacks",
+   "Keep {2} open every attack for her return ability",
+   "Prioritize cheap value creatures like Priest of Fell Rites and General Leo Cristophe as targets",
+   "Save Reanimate for a high-value creature in an opponent's yard"
+  ],
+  "power": 6
+ },
+ {
+  "name": "The Destined Thief",
+  "tagline": "Unblockable looter that draws three once the party is assembled.",
+  "archetype": "Blue party card draw",
+  "overview": "The Destined Thief is a three-mana 2/2 that cannot be blocked, and its ability {U}, {T} makes another creature you control unblockable for the turn. Whenever one or more creatures you control deal combat damage to players, you draw a card then discard a card, or draw three cards if you have a full party. A mono-Blue deck can assemble the party easily with the Final Fantasy pool, so the Thief is a repeatable draw engine that also protects the other attackers.\n\nA full party means a Cleric, Rogue, Warrior and Wizard among your creatures. The Thief is already a Rogue. Sage's Nouliths makes a Hero token that is a Cleric, Astrologian's Planisphere and Blue Mage's Cane make Wizards, and Jill, Shiva's Dominant is a Warrior, so four cards complete the party. Quistis Trepe, Venser and Matoya are additional Wizards, and Hermes, Overseer of Elpis builds fliers off noncreature spells. Chasm Skulker grows each time you draw, and Swiftfoot Boots, Sword of the Animist and Genji Glove put damage on every combat.\n\nOnce the party is complete, any connection by the Thief or one of the Hero tokens draws three, so the deck refills and keeps counter magic up. Cryptic Command, Arcane Denial and An Offer You Can't Refuse protect the engine, and Jill's Mesmerize makes a creature unblockable for a turn. Fishing Gear and Genji Glove add extra combat damage triggers.\n\nThe Thief is fragile and the deck lacks a hard finish, so the plan is to build overwhelming card advantage and win with fliers or large equipped creatures.",
+  "synergies": [
+   "draw",
+   "flying",
+   "counters"
+  ],
+  "keyFFCards": [
+   "Jill, Shiva's Dominant",
+   "Astrologian's Planisphere",
+   "Sage's Nouliths",
+   "Blue Mage's Cane",
+   "Chasm Skulker",
+   "Swiftfoot Boots",
+   "Genji Glove",
+   "Sword of the Animist",
+   "Fishing Gear",
+   "Rogue's Passage",
+   "Cryptic Command",
+   "Arcane Denial",
+   "An Offer You Can't Refuse",
+   "Venser, Shaper Savant",
+   "Hermes, Overseer of Elpis",
+   "Quistis Trepe",
+   "Matoya, Archon Elder"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Universal Automaton",
+    "why": "A Changeling counts as every creature type, so one cheap body can fill the Cleric, Warrior and Wizard slots at once."
+   },
+   {
+    "card": "Amoeboid Changeling",
+    "why": "Another Changeling that completes the party by itself and can also make other creatures lose or gain types as needed."
+   },
+   {
+    "card": "Mothdust Changeling",
+    "why": "A cheap Changeling that fills every party role on its own."
+   },
+   {
+    "card": "Mist-Cloaked Herald",
+    "why": "A cheap unblockable creature that connects every turn to trigger the Thief's draw."
+   },
+   {
+    "card": "Curiosity",
+    "why": "On an unblockable creature it draws a card on every hit, stacking with the Thief's draw three."
+   }
+  ],
+  "combos": [
+   "The Destined Thief + Sage's Nouliths + Astrologian's Planisphere + Jill (all FF-pool): a Rogue, Cleric, Wizard and Warrior make a full party.",
+   "The Destined Thief + Genji Glove (all FF-pool): double strike deals damage in two steps, so the Thief's draw trigger happens twice.",
+   "The Destined Thief + a Changeling such as Universal Automaton (needs outside card): one body covers every party role.",
+   "Ioreth of the Healing House + Vizier of Tumbling Sands (needs outside cards): EDHREC's party-and-untap loop."
+  ],
+  "strengths": [
+   "Cannot be blocked, so the draw trigger is almost guaranteed",
+   "Easy full party with job-select Equipment and Wizards",
+   "Gives other creatures evasion with a cheap activated ability",
+   "Mono-Blue has counterspells and tempo to protect the engine"
+  ],
+  "weaknesses": [
+   "The Thief is a 2/2 and dies to cheap removal",
+   "Without a full party it only loots",
+   "Limited board presence and low damage output",
+   "Needs several cards to complete the party before it gets big payoff"
+  ],
+  "tips": [
+   "Play Sage's Nouliths and Astrologian's Planisphere early to get Hero tokens and party roles",
+   "Use the {U}, {T} ability on the creature with Swiftfoot Boots when the Thief attacks",
+   "Check that all four party roles are on the battlefield before combat damage",
+   "Keep counter magic up on opponents' turns to protect the engine"
+  ],
+  "power": 3
+ },
+ {
+  "name": "The Wandering Minstrel",
+  "tagline": "Lands enter untapped, Towns make Elementals, and every color is yours.",
+  "archetype": "Five-color Towns",
+  "overview": "The Wandering Minstrel is a two-mana 1/3 that makes your lands enter untapped. At the beginning of combat on your turn, if you control five or more Towns, she creates a 2/2 Elemental token that is all colors. Her last ability costs {3}{W}{U}{B}{R}{G} and gives your other creatures +X/+X, where X is the number of Towns you control. The Final Fantasy pool has 23 Town lands, and almost all enter tapped, so the Minstrel's main job is making them playable on tempo.\n\nThe game plan is to ramp into Towns. Town Greeter mills four and fetches a land, Reach the Horizon and Prishe's Wanderings find Towns, and Guadosalam, Gongaga, Windurst, Sharlayan, Baron, Treno, Rabanastre and Vector fix every color pair. Starting Town, Capital City, Insomnia, Crossroads Village and Zanarkand, Ancient Metropolis (whose adventure makes a Hero with counters equal to your lands) round out the mana. Balamb Garden, SeeD Academy can become a flying Vehicle that draws a card on attack. PuPu UFO puts extra lands onto the battlefield, Qiqirn Merchant gets cheaper to sacrifice with Towns, and Travel the Overworld draws four for much less.\n\nOnce you control five Towns, each combat creates a 2/2 all-color Elemental, so the board grows every turn. The five-color ability then pumps the whole team by the number of Towns, usually +5/+5 or more, for a surprise alpha strike. Tatyova, Benthic Druid, Lotus Cobra and Scute Swarm add value from the land drops.\n\nThe Minstrel is a 1/3, so she is easy to remove but cheap to replace. The main risk is a slow start with tapped lands, so favor ramp and cheap plays over greedy fixing.",
+  "synergies": [
+   "towns",
+   "big-mana",
+   "tokens"
+  ],
+  "keyFFCards": [
+   "Guadosalam, Farplane Gateway",
+   "Gongaga, Reactor Town",
+   "Gohn, Town of Ruin",
+   "Windurst, Federation Center",
+   "Sharlayan, Nation of Scholars",
+   "Baron, Airship Kingdom",
+   "Treno, Dark City",
+   "Rabanastre, Royal City",
+   "Balamb Garden, SeeD Academy",
+   "Insomnia, Crown City",
+   "Vector, Imperial Capital",
+   "Zanarkand, Ancient Metropolis",
+   "Starting Town",
+   "Reach the Horizon",
+   "Prishe's Wanderings",
+   "Town Greeter",
+   "PuPu UFO",
+   "Travel the Overworld"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Dryad of the Ilysian Grove",
+    "why": "Extra land drop each turn and your lands become every basic type, solving the five-color cost of the Minstrel's pump."
+   },
+   {
+    "card": "Tatyova, Benthic Druid",
+    "why": "Every Town drops a card and life, so the Minstrel's untapped land drops pay back immediately."
+   },
+   {
+    "card": "Lotus Cobra",
+    "why": "Each land entering gives mana, which pays for the Minstrel's expensive ability the turn Towns arrive."
+   },
+   {
+    "card": "Scute Swarm",
+    "why": "Makes an Insect for each land drop, adding bodies that are buffed by the Minstrel's +X/+X."
+   },
+   {
+    "card": "Aesi, Tyrant of Gyre Strait",
+    "why": "Extra land drops and landfall draws turn each Town into card advantage."
+   },
+   {
+    "card": "Aftermath Analyst",
+    "why": "Mills three and later returns all land cards from your graveyard, finding Towns and fueling the five-Town threshold."
+   }
+  ],
+  "combos": [
+   "The Wandering Minstrel + Reach the Horizon or Prishe's Wanderings (all FF-pool): fetch Towns toward the five needed for the Elemental trigger.",
+   "The Wandering Minstrel + Town Greeter (all FF-pool): mill four, put a Town into hand, and play it untapped.",
+   "The Wandering Minstrel + Zanarkand, Ancient Metropolis (all FF-pool): the adventure makes a big Hero token and the land can be played untapped later.",
+   "Shifting Woodland + Aftermath Analyst + Sylvan Safekeeper (needs outside cards): EDHREC's combo with the Minstrel."
+  ],
+  "strengths": [
+   "All Towns enter untapped, removing the biggest downside of the pool",
+   "Five Towns provide a free Elemental every turn",
+   "All five colors are available, so you can play the best cards in the pool",
+   "Her pump ability makes a surprise lethal alpha strike with a wide board"
+  ],
+  "weaknesses": [
+   "A 1/3 body that provides no early pressure",
+   "The pump costs seven mana in all five colors",
+   "Needs five Towns before the token engine starts",
+   "Land-heavy decks have fewer spells and are weak to land destruction"
+  ],
+  "tips": [
+   "Play Towns in order of colors you need most, since they enter untapped",
+   "Use Reach the Horizon before the fifth Town so you reach the threshold faster",
+   "Keep the pump for the turn when you have a wide board and spare mana",
+   "Include basic land fixing so the Minstrel's five-color ability is castable"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Tidus, Yuna's Guardian",
+  "tagline": "Shift counters between creatures, then draw and proliferate on every hit.",
+  "archetype": "Counters proliferate",
+  "overview": "Tidus, Yuna's Guardian is a three-mana 3/3 in Bant colors. At the beginning of combat on your turn he moves a counter from one of your creatures to another, and whenever a creature you control with counters deals combat damage to a player you may draw a card and proliferate (once each turn). He makes counters mobile and turns every combat into card draw plus growth, which suits any deck that puts counters on many creatures.\n\nThe early game uses cheap counter makers and mana creatures: Gyre Sage and Incubation Druid make more mana as they gain counters, Maester Seymour and Duskshell Crawler put counters on creatures, Shelinda and Sphere Grid add counters on entering and on combat damage, and Hardened Scales makes each counter placement bigger. Rikku, Resourceful Guardian makes any creature with a new counter unblockable that turn, Wakka, Devoted Guardian grows and gives every other creature a counter, and Yuna, Grand Summoner ramps and adds counters. Nesting Grounds moves counters at sorcery speed for flexibility.\n\nThe turn that wins is built from proliferate: Tidus draws and proliferates when a creature connects, Grateful Apparition proliferates as well, and Rikku's evasion makes the counter holder unblockable. Inspiring Call then draws a card for each creature with a counter and makes them indestructible, Luminous Broodmoth keeps the team alive, and Damning Verdict wipes away every creature without counters.\n\nGatta and Luzzu with Walking Ballista and Hardened Scales form an infinite line in this exact color set, and Protection Magic shields the key creatures.",
+  "synergies": [
+   "counters",
+   "draw",
+   "voltron"
+  ],
+  "keyFFCards": [
+   "Sphere Grid",
+   "Yuna, Grand Summoner",
+   "Rikku, Resourceful Guardian",
+   "Damning Verdict",
+   "Wakka, Devoted Guardian",
+   "Gyre Sage",
+   "Hardened Scales",
+   "Maester Seymour",
+   "Nesting Grounds",
+   "Incubation Druid",
+   "Shelinda, Yevon Acolyte",
+   "Protection Magic",
+   "Inspiring Call",
+   "Fathom Mage",
+   "Grateful Apparition",
+   "Luminous Broodmoth",
+   "Walking Ballista",
+   "Gatta and Luzzu"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Tekuthal, Inquiry Dominus",
+    "why": "Doubles every proliferate, so each Tidus trigger gives each counter two more."
+   },
+   {
+    "card": "Kami of Whispered Hopes",
+    "why": "Another Hardened Scales effect that taps for mana equal to its power; it stacks with the other counter doublers."
+   },
+   {
+    "card": "Herald of Secret Streams",
+    "why": "Makes creatures with counters unblockable, which guarantees Tidus's combat damage trigger every turn."
+   },
+   {
+    "card": "Thrummingbird",
+    "why": "Proliferates whenever it deals combat damage, so a second source of proliferate is available."
+   },
+   {
+    "card": "The Ozolith",
+    "why": "Keeps counters when creatures die, so Tidus has counters to move to the next creature."
+   },
+   {
+    "card": "Innkeeper's Talent",
+    "why": "A permanent counter engine that places counters every turn and improves with Hardened Scales."
+   }
+  ],
+  "combos": [
+   "Gatta and Luzzu + Hardened Scales + Walking Ballista (all FF-pool): protect Ballista from its own ping and gain extra counters each loop for infinite pings.",
+   "Tidus + Rikku, Resourceful Guardian (all FF-pool): moving a counter to a creature makes it unblockable, so Tidus's draw and proliferate trigger is guaranteed.",
+   "Tidus + Sphere Grid + Wakka (all FF-pool): each connection grows creatures, draws a card and proliferates.",
+   "Gatta and Luzzu + Kami of Whispered Hopes + Walking Ballista (needs outside card): the same infinite line using Kami instead of Hardened Scales."
+  ],
+  "strengths": [
+   "Cards and growth each time a creature with counters connects",
+   "Excellent counter support in green, white and blue",
+   "Moving counters protects creatures from removal and makes a surprise threat",
+   "Infinite combo available in the colors"
+  ],
+  "weaknesses": [
+   "Needs creatures with counters, so it is weak to early sweepers",
+   "Three colors cause mana problems",
+   "Tidus himself is a 3/3 with no evasion",
+   "Many pieces are small mana creatures that lose value later"
+  ],
+  "tips": [
+   "Play Hardened Scales and Gyre Sage early to speed up the counter engine",
+   "Move counters off a creature that is about to be removed",
+   "Give Rikku's evasion to the creature with the most counters",
+   "Keep Protection Magic for combos or a sweeper"
+  ],
+  "power": 6
  }
 ]
