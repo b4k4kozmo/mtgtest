@@ -1,0 +1,895 @@
+[
+ {
+  "name": "Elena, Turk Recruit",
+  "tagline": "A cheap Assassin that grows with historic spells.",
+  "archetype": "Historic value",
+  "overview": "Elena, Turk Recruit is a three-mana 1/4 Assassin that rewards a very specific kind of deck: one stuffed with historic spells, meaning artifacts, legendary cards and Sagas. When she enters she returns a non-Assassin historic card from your graveyard to your hand, and every historic spell you cast afterwards puts a +1/+1 counter on her. She is a value engine first and a growing body second.\n\nThe early game is about getting artifacts and cheap legends out. Wayfarer's Bauble and Skullclamp smooth your draws, Puresteel Paladin and Sram, Senior Edificer draw cards off Equipment, and Cloud, Midgar Mercenary tutors an Equipment on arrival. Once Elena lands, chain cheap historic spells in a single turn: Zack Fair, Hero's Heirloom and Delivery Moogle each add a counter, and Venat, Heart of Hydaelyn draws a card on your first legendary spell each turn. Her ETB is best saved for a sacrificed Skullclamp, a dead Solemn Simulacrum or a Phoenix Down-style rebuy.\n\nThe deck closes by making Elena or an equipped hero huge. With three or more artifacts, Puresteel Paladin gives your Equipment equip {0} and Dispatch exiles a blocker, so Machinist's Arsenal, Hero's Heirloom and Darksteel Plate can hop onto the best attacker for free. Walking Ballista and Traxos, Scourge of Kroog (which untaps on every historic cast) offer a second, non-combat route.\n\nElena is fragile to artifact and creature wipes, but Darksteel Plate, Unfinished Business and Phoenix Down let you recover. Outside Teshar, Ancestor's Apostle she is the Turk who keeps rebuying your toys.",
+  "synergies": [
+   "artifacts",
+   "equipment",
+   "legends"
+  ],
+  "keyFFCards": [
+   "Puresteel Paladin",
+   "Cloud, Midgar Mercenary",
+   "Skullclamp",
+   "Sram, Senior Edificer",
+   "Venat, Heart of Hydaelyn",
+   "Zack Fair",
+   "Delivery Moogle",
+   "Ashe, Princess of Dalmasca",
+   "Phoenix Down",
+   "Traxos, Scourge of Kroog",
+   "Walking Ballista",
+   "Machinist's Arsenal",
+   "Unfinished Business",
+   "Dispatch",
+   "Wayfarer's Bauble",
+   "Solemn Simulacrum",
+   "Hero's Heirloom",
+   "Darksteel Plate"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Teshar, Ancestor's Apostle",
+    "why": "Whenever you cast a historic spell it returns a creature with mana value 3 or less from your graveyard to the battlefield. Every historic spell then also grows Elena and refills the board."
+   },
+   {
+    "card": "Jhoira's Familiar",
+    "why": "A flying artifact creature that makes your historic spells cost {1} less, so you can fit more spells (and more Elena counters) into one turn."
+   },
+   {
+    "card": "Foundry Inspector",
+    "why": "Makes artifact spells cost {1} less. Cheap artifacts are Elena's main fuel and also push you toward metalcraft for Dispatch and Puresteel Paladin."
+   },
+   {
+    "card": "Myr Retriever",
+    "why": "When it dies it returns another artifact from the graveyard to hand, giving Elena's ETB a second, repeatable recursion piece."
+   },
+   {
+    "card": "Ephemerate",
+    "why": "Blink Elena in response to removal: she re-enters and her ETB returns another historic card, and Rebound does it again next upkeep."
+   },
+   {
+    "card": "Elspeth Conquers Death",
+    "why": "A Saga is historic, so casting it grows Elena; chapter III returns a creature, artifact, enchantment or planeswalker from the graveyard."
+   },
+   {
+    "card": "Urza's Saga",
+    "why": "Provides a land that makes Constructs scaling with your artifact count and tutors a cheap artifact; the artifacts you fetch trigger Elena when cast."
+   }
+  ],
+  "combos": [
+   "Elena + Puresteel Paladin + three artifacts (all FF-pool): Equipment gain equip {0}, so equipment cast triggers Elena and draws cards, then moves free onto her",
+   "Elena + Skullclamp (all FF-pool): clamp a token or small creature, then Elena returns the Skullclamp or the dead legend next time she enters",
+   "Elena + Teshar, Ancestor's Apostle (needs outside card Teshar): every historic cast pumps Elena and reanimates a cheap creature",
+   "Elena + Ephemerate (needs outside card Ephemerate): blink her twice to rebuy two historic cards"
+  ],
+  "strengths": [
+   "Counters grow Elena out of the reach of most damage-based removal after a few spells",
+   "Her ETB gives card advantage every time she is blinked or recast",
+   "Cheap artifacts, equipment and legends all count as historic, so the deck has dozens of enablers",
+   "White's artifact suite (Dispatch, Loran, Puresteel Paladin) pairs well with her"
+  ],
+  "weaknesses": [
+   "Elena herself is a 1/4 and needs several casts before she threatens anything",
+   "The deck is mono-white, so it has little card draw outside the Equipment payoffs",
+   "Artifact and creature wipes (Farewell, Cleansing Nova) hurt a deck built on permanents",
+   "Her ETB cannot return another Assassin, including herself"
+  ],
+  "tips": [
+   "Hold Elena until you can follow her with two or three cheap historic spells in the same turn",
+   "Use her ETB on Skullclamp, Phoenix Down or a Solemn Simulacrum rather than on a land-fetching Bauble",
+   "Keep Zack Fair or Darksteel Plate mana up to protect her in response to removal",
+   "Cast Venat first when possible: its legendary-spell draw triggers once per turn on your first legend"
+  ],
+  "power": 3
+ },
+ {
+  "name": "Fandaniel, Telophoroi Ascian",
+  "tagline": "A 4/5 for five that forces sacrifice or life loss every end step.",
+  "archetype": "Spellslinger control",
+  "overview": "Fandaniel is a five-mana 4/5 Elder Wizard that turns a pile of cheap black instants and sorceries into a repeating edict. Every instant or sorcery you cast surveils 1, and at your end step each opponent either sacrifices a nontoken creature of their choice or loses 2 life for each instant and sorcery card in your graveyard. Either answer is bad for them, so he does work every single turn he survives.\n\nThe early game is cantrips and graveyard filling. Night's Whisper, Resentful Revelation, Syphon Mind and Transpose keep cards flowing, and Transpose, Circle of Power and Cornered by Black Mages each leave a 0/1 Wizard that pings an opponent whenever you cast a noncreature spell, so cheap spells are already dealing damage before Fandaniel arrives. The Darkness Crystal makes black spells cheaper and exiles dying nontoken creatures for you to reanimate later.\n\nOnce Fandaniel is out, cast a spell or two each turn to surveil and grow the graveyard. Opponents with one big creature must sacrifice it, so pair him with Archfiend of Depravity (which cuts their board to two creatures at their own end step) and Cornered by Black Mages. When they run out of nontoken creatures, the life-loss mode takes over: with eight instants and sorceries in your graveyard, every end step is a 16-point Drain.\n\nExsanguinate is the finisher for a big X, and Black Mage's Rod and the Wizard tokens add inevitability. Fandaniel is a clean Final Fantasy XIV villain role for a spells deck, but he dies to ordinary creature removal, so keep Overkill and Snuff Out ready.",
+  "synergies": [
+   "spellslinger",
+   "control",
+   "graveyard"
+  ],
+  "keyFFCards": [
+   "Circle of Power",
+   "Transpose",
+   "Cornered by Black Mages",
+   "Night's Whisper",
+   "Resentful Revelation",
+   "Exsanguinate",
+   "The Darkness Crystal",
+   "Black Mage's Rod",
+   "Syphon Mind",
+   "Archfiend of Depravity",
+   "Overkill",
+   "Snuff Out",
+   "Deadly Dispute",
+   "Espers to Magicite",
+   "Stitch Together",
+   "The Final Days",
+   "Eden, Seat of the Sanctum"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Diresight",
+    "why": "A sorcery that surveils 2 and draws two, so it triggers Fandaniel's surveil and also adds an instant or sorcery to the graveyard for the life-loss mode."
+   },
+   {
+    "card": "Professor Onyx",
+    "why": "Whenever you cast an instant or sorcery she drains each opponent for 2, so every spell is a Drain on top of Fandaniel's end-step trigger."
+   },
+   {
+    "card": "Sedgemoor Witch",
+    "why": "Makes a Pest token for every instant or sorcery you cast, giving you blockers and a small drain while Fandaniel forces sacrifices."
+   },
+   {
+    "card": "Sheoldred's Edict",
+    "why": "An instant edict that doubles as a graveyard card; it can also kill a token, making up for Fandaniel only hitting nontoken creatures."
+   },
+   {
+    "card": "Soul Shatter",
+    "why": "An instant that makes each opponent sacrifice their highest-mana-value creature or planeswalker, with Fandaniel handling whatever is left."
+   },
+   {
+    "card": "Sign in Blood",
+    "why": "Cheap instant-or-sorcery fuel that surveils with Fandaniel and keeps the graveyard count climbing."
+   }
+  ],
+  "combos": [
+   "Fandaniel + Archfiend of Depravity (all FF-pool): Archfiend cuts opponents to two creatures on their own turn and Fandaniel forces another sacrifice on yours, leaving them with an empty board",
+   "Cornered by Black Mages + Fandaniel (all FF-pool): an edict is a spell for surveil and leaves a Wizard token to ping on every follow-up noncreature spell",
+   "Transpose + Fandaniel (all FF-pool): rebound lets you cast it twice, surveilling both times and ending with an instant in the graveyard",
+   "Fandaniel + Professor Onyx (needs outside card Professor Onyx): each spell drains 2, and the end-step trigger drains again"
+  ],
+  "strengths": [
+   "Every end step forces an edict or a life loss, so he is hard for opponents to ignore",
+   "Cheap draw spells give him card advantage while building the graveyard",
+   "Wizard tokens add incremental damage for each noncreature spell",
+   "Instants such as Overkill and Snuff Out let you cast spells on opponents' turns"
+  ],
+  "weaknesses": [
+   "Four-plus mana and a 4/5 body die to ordinary removal",
+   "He is weak in a creature-light match where opponents just chump or sacrifice tokens",
+   "Needs about 20-plus instants and sorceries to be reliable",
+   "Graveyard hate such as Scavenger Grounds shuts off the life-loss mode"
+  ],
+  "tips": [
+   "Cast cheap spells first in the turn, then Fandaniel's surveil triggers, leaving more spells to follow",
+   "Lean on edicts to remove their creatures, since the life-loss mode needs a full graveyard",
+   "Keep Exsanguinate for a finishing X rather than early",
+   "Use Espers to Magicite to shrink their graveyard hate and reanimate their best creature"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Fynn, the Fangbearer",
+  "tagline": "A deathtouch poison commander that wins via two-counter hits.",
+  "archetype": "Deathtouch poison",
+  "overview": "Fynn, the Fangbearer is a two-mana 1/3 deathtouch Human Warrior who turns deathtouch into poison: whenever a creature you control with deathtouch deals combat damage to a player, that player gets two poison counters, so five connections end the game. Printed in a Final Fantasy set, he is an honest challenge, because the FF-only green pool contains exactly one other deathtouch creature, Gran Pulse Ochu.\n\nThat means the real plan is built around Fynn himself and keeping him alive and unblocked. The curve is Fynn on turn two, then ramp from Rampant Growth, Cultivate, Goobbue Gardener and Birds of Paradise, with Sol Ring and Mind Stone for acceleration. Gran Pulse Ochu is a one-drop deathtouch body for a second poison source, and Tromell, Seymour's Butler adds counters to your creatures and proliferates, which pushes poison counters when you have them.\n\nTo connect, give Fynn tools: Swiftfoot Boots and Lightning Greaves protect him and give haste, Trailblazer's Boots makes him unblockable against any nonbasic land, Key to the City and Rogue's Passage make him unblockable on demand, and Clash of the Eikons lets him fight (and with deathtouch kill) a blocker. Harmonize refuels the hand.\n\nThe win is slow: five hits is five turns, or fewer if Ochu connects as well, and you should expect to cheat in extra poison from outside cards such as Ambush Viper, Infectious Bite and Hornet Queen. Without those, treat Fynn as a resilient value commander with a poison finish rather than a fast clock.",
+  "synergies": [
+   "aggro",
+   "counters",
+   "removal"
+  ],
+  "keyFFCards": [
+   "Gran Pulse Ochu",
+   "Clash of the Eikons",
+   "Tromell, Seymour's Butler",
+   "Rogue's Passage",
+   "Key to the City",
+   "Trailblazer's Boots",
+   "Swiftfoot Boots",
+   "Lightning Greaves",
+   "Harmonize",
+   "Birds of Paradise",
+   "Goobbue Gardener",
+   "Cultivate",
+   "Sol Ring",
+   "Mind Stone",
+   "Arcane Signet",
+   "Skullclamp"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Ambush Viper",
+    "why": "A flash deathtouch creature: ambush a blocker, then attack as a second poison source the next turn."
+   },
+   {
+    "card": "Infectious Bite",
+    "why": "Has a deathtouch creature deal damage to a creature, which kills it, and gives each opponent a poison counter."
+   },
+   {
+    "card": "Deadly Recluse",
+    "why": "Cheap reach and deathtouch body that defends while serving as an additional poison attacker."
+   },
+   {
+    "card": "Wasteland Viper",
+    "why": "A one-mana flash deathtouch creature; every extra deathtouch body shortens Fynn's five-hit clock."
+   },
+   {
+    "card": "Hornet Queen",
+    "why": "Seven mana for a swarm of flying deathtouch creatures, each hit giving two poison counters through Fynn."
+   },
+   {
+    "card": "Sedge Scorpion",
+    "why": "Another cheap deathtouch body, giving the poison count a second track through chump-block decks."
+   }
+  ],
+  "combos": [
+   "Fynn + Gran Pulse Ochu (all FF-pool): both have deathtouch, so each connecting creature gives two poison counters",
+   "Fynn + Rogue's Passage or Key to the City (all FF-pool): an unblockable deathtouch creature gives two poison per turn, finishing in five attacks",
+   "Fynn + Clash of the Eikons (all FF-pool): Fynn fights a blocker and kills it with deathtouch, clearing the way",
+   "Fynn + Hornet Queen (needs outside card Hornet Queen): five deathtouch flyers connecting give a whole table of poison counters in one swing"
+  ],
+  "strengths": [
+   "Two-mana 1/3 deathtouch body that blocks well early and trades up with big attackers",
+   "Each combat hit gives two poison counters, a clock on a different axis from life totals",
+   "Green ramp lets the deck play a lot of mana and big haymakers",
+   "Equipment such as Swiftfoot Boots protects him from removal"
+  ],
+  "weaknesses": [
+   "Only two FF-pool creatures have deathtouch, so the clock is narrow",
+   "Chump blockers and removal stall a single attacker",
+   "No poison payoffs in the FF pool to speed the clock",
+   "Vulnerable to being outpaced by faster decks"
+  ],
+  "tips": [
+   "Protect Fynn with Swiftfoot Boots or Lightning Greaves instead of overextending",
+   "Save Rogue's Passage or Key to the City for key attacks when opponents have untapped blockers",
+   "Use Clash of the Eikons to kill a blocker or an attacker, since deathtouch makes any fight lethal",
+   "Count poison counters and use Tromell proliferate to push poison when opponents are at six or more"
+  ],
+  "power": 2
+ },
+ {
+  "name": "Garland, Knight of Cornelia // Chaos, the Endless",
+  "tagline": "A cheap Rakdos surveiller that returns as a flying demon from the graveyard.",
+  "archetype": "Reanimator spellslinger",
+  "overview": "Garland, Knight of Cornelia is a two-mana 3/2 Rakdos Human Knight that surveils 1 whenever you cast a noncreature spell, and that can come back from the graveyard for {3}{B}{B}{R}{R} as Chaos, the Endless, a flying Demon. The front face is a cheap enabler, the back face is a late-game recursion threat, and because you want him in the graveyard anyway, discarding or losing him is not a setback.\n\nThe early game is a spell-heavy Rakdos shell. Garland surveils on every noncreature spell, so cantrips like Laughing Mad, Big Score and Resentful Revelation are card quality and graveyard fuel at once. Laughing Mad and Big Score ask you to discard a card, so you can discard Garland or a reanimation target like Black Waltz No. 3, Ardyn or Archfiend of Depravity, then bring them back with Reanimate or Stitch Together (which returns the creature straight to the battlefield with threshold). Stitcher's Supplier and Resentful Revelation fill the graveyard even faster.\n\nThe finishing plan is a pair of engines. Black Waltz No. 3 deals 2 damage to each opponent for every noncreature spell you cast, and Wizard tokens from Vivi's Persistence, Transpose, Cornered by Black Mages and Lindblum add pings; Kefka, Dancing Mad turns an opponent's graveyard into free spells every end step. Mizzix's Mastery and Sorceress's Schemes copy or rebuy your best spell, and Bolas's Citadel lets you cast the top of your library with life, a strong combination with Reanimate.\n\nInteraction is easy to fear, but his graveyard ability means removal on Garland only delays the plan. Graveyard exile is the real risk.",
+  "synergies": [
+   "graveyard",
+   "spellslinger",
+   "aristocrats"
+  ],
+  "keyFFCards": [
+   "Black Waltz No. 3",
+   "Reanimate",
+   "Stitch Together",
+   "Laughing Mad",
+   "Big Score",
+   "Stitcher's Supplier",
+   "Resentful Revelation",
+   "Ardyn, the Usurper",
+   "Archfiend of Depravity",
+   "Kefka, Dancing Mad",
+   "Mizzix's Mastery",
+   "Sorceress's Schemes",
+   "Vivi's Persistence",
+   "Bolas's Citadel",
+   "Anger",
+   "Gau, Feral Youth",
+   "Transpose"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Dragon's Rage Channeler",
+    "why": "A one-drop that gets surveil value from Garland's trigger and fills the graveyard with cards that benefit from delirium."
+   },
+   {
+    "card": "Faithless Looting",
+    "why": "Discards Garland or a reanimation target and counts as a noncreature spell for his surveil, with flashback for a second use."
+   },
+   {
+    "card": "Animate Dead",
+    "why": "A repeatable reanimation target for big Demons that Garland's surveil and discards put in the yard."
+   },
+   {
+    "card": "Entomb",
+    "why": "Puts a creature in the graveyard at instant speed for Reanimate or Garland's own return, and Garland's surveil keeps it filled."
+   },
+   {
+    "card": "Dread Return",
+    "why": "Returns a creature from the graveyard, with a flashback that lets you recast it from a pile of sacrifice fodder."
+   },
+   {
+    "card": "Cabal Ritual",
+    "why": "Ritual mana for a noncreature spell turn that triggers Garland's surveil and Black Waltz repeatedly."
+   }
+  ],
+  "combos": [
+   "Garland + Laughing Mad (all FF-pool): discard Garland as the extra cost, draw two, surveil, then reanimate Chaos later for {3}{B}{B}{R}{R}",
+   "Black Waltz No. 3 + Vivi's Persistence + Transpose (all FF-pool): each noncreature spell deals 2 plus 1 per Wizard, so a cheap chain is a lot of damage",
+   "Reanimate + Kefka, Dancing Mad (all FF-pool): cheat a seven-mana Kefka onto the battlefield on turn two for seven life",
+   "Entomb + Reanimate (needs outside card Entomb): a fast, cheap reanimation of the best creature in your deck"
+  ],
+  "strengths": [
+   "Two-mana body that is a real card quality engine in a noncreature deck",
+   "Returning from the graveyard makes him resilient to removal and wraths",
+   "Rakdos has both reanimation and spell damage payoffs",
+   "Surveil on noncreature spells smooths draws"
+  ],
+  "weaknesses": [
+   "Chaos costs seven mana, which is slow compared to a reanimation plan",
+   "Relies on noncreature spell density, so a creature-heavy build underperforms",
+   "Graveyard exile and hate cards are crippling",
+   "Life loss from Reanimate and Citadel can be risky in a long game"
+  ],
+  "tips": [
+   "Discard him to Laughing Mad or Big Score rather than hoarding him in hand",
+   "Keep one reanimation spell for a big threat before using Chaos' ability",
+   "Use the surveil to bin Ardyn and Kefka, which are expensive to cast",
+   "Cast Black Waltz No. 3 early and chain cheap spells to ping the table"
+  ],
+  "power": 4,
+  "pairs": "Back face: Chaos, the Endless, a flying Demon reanimated for 3BBRR."
+ },
+ {
+  "name": "Hope Estheim",
+  "tagline": "Gain life, mill the table. Doubling effects make it frightening.",
+  "archetype": "Lifegain mill",
+  "overview": "Hope Estheim is a two-mana white-blue 2/2 lifelinker whose end-step trigger mills each opponent for as many cards as you gained life that turn. He is the whole plan on a stick: gain a lot of life in one turn and a library disappears.\n\nThe early game is lifegain you can trigger on your own turn, because Hope only counts life gained before your end step. Adventurer's Inn, Instant Ramen and Restoration Magic's Cura and Curaga modes add chunks of life, and lifelinkers such as Aerith Gainsborough, Minwu, Stiltzkin and Mangara gain more when they connect or Moogles' Valor makes a team of 1/2 lifelinkers. The Wind Crystal doubles all of your life gain, which is the single best card for the deck; The Water Crystal adds four extra cards to every mill, so even a single point of life gain mills at least five. Authority of the Consuls is protection first: it only feeds Hope when opposing creatures enter on your turn.\n\nThe turn-by-turn game plan is to keep Hope alive with Restoration Magic and Propaganda, then maximize lifegain per turn. Y'shtola Rhul blinks a creature at your end step and gives an additional end step, so Hope's trigger fires twice and the mill doubles. Gogo, Master of Mimicry can copy Hope's end-step trigger X times, and Jidoor, Aristocratic Capital's Overture adventure mills half a library outright.\n\nThe finish is a combined mill: Water Crystal's {4}{U}{U} activation mills opponents for each card in your hand, Hope's trigger takes care of the rest, and Wind Crystal's lifelink for all creatures turns an attack into a graveyard flood. Expect a long game but a decisive finish. If Hope is removed, the artifacts and Jidoor keep the plan alive.",
+  "synergies": [
+   "lifegain",
+   "control",
+   "draw-punish"
+  ],
+  "keyFFCards": [
+   "The Wind Crystal",
+   "The Water Crystal",
+   "Authority of the Consuls",
+   "Jidoor, Aristocratic Capital",
+   "Adventurer's Inn",
+   "Aerith Gainsborough",
+   "Y'shtola Rhul",
+   "Restoration Magic",
+   "Propaganda",
+   "Gogo, Master of Mimicry",
+   "Mangara, the Diplomat",
+   "Sunscorch Regent",
+   "Moogles' Valor",
+   "Minwu, White Mage",
+   "Instant Ramen",
+   "Stiltzkin, Moogle Merchant",
+   "Excalibur II"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Rhox Faithmender",
+    "why": "Doubles all life you gain, so a lifelink hit or a point of Authority gain becomes twice the mill and stacks with The Wind Crystal."
+   },
+   {
+    "card": "Soul Warden",
+    "why": "Gains 1 life whenever any creature enters, so every board event adds to Hope's mill."
+   },
+   {
+    "card": "Soul's Attendant",
+    "why": "Another cheap lifegain trigger on creature entry, giving a steady drip each turn for the end-step mill."
+   },
+   {
+    "card": "Beacon of Immortality",
+    "why": "Doubles your life total, so a single spell gains a huge amount of life and mills an enormous number of cards through Hope."
+   },
+   {
+    "card": "Bruvac the Grandiloquent",
+    "why": "Doubles every opponent mill, stacking with The Water Crystal and Hope's end-step trigger."
+   },
+   {
+    "card": "Space-Time Anomaly",
+    "why": "Mills a target player equal to your life total, a finishing blow once Hope and the Wind Crystal have pushed your life high."
+   },
+   {
+    "card": "Fumigate",
+    "why": "A wrath that gains you 1 life per creature destroyed (doubled with The Wind Crystal), so it is a sweeper that also feeds Hope."
+   }
+  ],
+  "combos": [
+   "Hope + Y'shtola Rhul (all FF-pool): Y'shtola's end step blink creates an additional end step, so Hope's mill triggers twice per turn with the same life total gained",
+   "Hope + The Wind Crystal + The Water Crystal (all FF-pool): lifegain is doubled and every mill gets +4 cards, so a single Instant Ramen mills 10 cards",
+   "Hope + Gogo, Master of Mimicry (all FF-pool): Gogo copies Hope's end-step trigger X times for a repeated mill",
+   "Hope + Beacon of Immortality (needs outside card Beacon of Immortality): doubling your life total makes Hope mill a full library"
+  ],
+  "strengths": [
+   "Strong lifelink body that gains life when it connects, starting the mill clock",
+   "The Wind Crystal and The Water Crystal are both in the FF pool and fit perfectly",
+   "Pillow-fort pieces such as Propaganda and Authority of the Consuls protect Hope",
+   "The win is clean and does not rely on combat"
+  ],
+  "weaknesses": [
+   "Needs an engine each turn; skipping a turn of lifegain stalls the deck",
+   "Two-mana 2/2 body dies to any removal",
+   "Mill is slow against decks with recursion or Eldrazi Titans",
+   "Opponents who spot the plan can pressure your life gain engines"
+  ],
+  "tips": [
+   "Cast The Wind Crystal first, then add lifegain you can fire on your own turn (Instant Ramen, Restoration Magic)",
+   "Hold Restoration Magic for removal on Hope or Y'shtola",
+   "Use Jidoor's Overture as an emergency mill when an opponent is low on cards",
+   "Count the total life gained during your own turn, since Hope's trigger reads the whole turn"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Ishai, Ojutai Dragonspeaker",
+  "tagline": "A tiny flier that grows with every spell opponents cast.",
+  "archetype": "Counter-based partner control",
+  "overview": "Ishai, Ojutai Dragonspeaker is a four-mana 1/1 white-blue flying Bird Monk with partner that puts a +1/+1 counter on itself whenever an opponent casts a spell. In a four-player pod that is several counters per round, so a body that looks tiny on turn four can be a 10/10 flyer by turn eight without ever casting a spell of your own. Partner lets you pair a second commander for colors, tutoring, or ramp.\n\nThe plan is to play a controlling, interaction-heavy game while Ishai grows on the opponents' own actions. Counterspell, Arcane Denial, Cryptic Command and Syncopate stop key spells and still count as a spell cast, so Ishai grows whether or not the spell resolves. Rhystic Study and Propaganda tax opponents and punish their casts, while Sunscorch Regent is a second creature that gains counters from opponents' spells.\n\nIshai needs a safe window to grow, so protect him. Swiftfoot Boots, Champion's Helm (hexproof for legendary creatures) and Restoration Magic keep him alive; Rinoa, Angel Wing gives flyers +1/+1 and vigilance each combat. The Wind Crystal and Hraesvelgr of the First Brood add more support, and the partner slot can fill gaps in your game plan.\n\nThe deck wins by flying damage, often with Genji Glove giving Ishai double strike and an extra combat, or Hraesvelgr making him unblockable with each noncreature spell. Cleansing Nova and Farewell clear the board of opposing blockers and threats when Ishai is behind. Absolute Virtue at eight mana, with protection from each opponent, closes a stalled game.",
+  "synergies": [
+   "counters",
+   "flying",
+   "control"
+  ],
+  "keyFFCards": [
+   "Counterspell",
+   "Arcane Denial",
+   "Cryptic Command",
+   "Syncopate",
+   "Rhystic Study",
+   "Propaganda",
+   "Sunscorch Regent",
+   "Swiftfoot Boots",
+   "Champion's Helm",
+   "Restoration Magic",
+   "Rinoa, Angel Wing",
+   "Hraesvelgr of the First Brood",
+   "Genji Glove",
+   "Luminous Broodmoth",
+   "Absolute Virtue",
+   "Cleansing Nova",
+   "Farewell"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Empyrean Eagle",
+    "why": "Gives all your flyers +1/+1, including Ishai, so every opposing spell counts twice for his size."
+   },
+   {
+    "card": "Warden of Evos Isle",
+    "why": "Makes flying creature spells cost {1} less, which helps deploy Ishai and a partner commander faster."
+   },
+   {
+    "card": "Favorable Winds",
+    "why": "An enchantment that gives flyers +1/+1; with a growing Ishai it turns the Bird into a decisive threat."
+   },
+   {
+    "card": "Mystic Remora",
+    "why": "Draws a card whenever an opponent casts a noncreature spell unless they pay, so Ishai grows and you draw from the same cast."
+   },
+   {
+    "card": "Mother of Runes",
+    "why": "Gives Ishai protection from a color at instant speed in response to removal, which is the cheapest way to keep a slow-growing threat alive."
+   }
+  ],
+  "combos": [
+   "Ishai + Counterspell (all FF-pool): the opponent's cast triggers Ishai, and Counterspell stops the spell, so Ishai grows even when the spell fizzles",
+   "Ishai + Hraesvelgr of the First Brood (all FF-pool): each noncreature spell makes Ishai unblockable and +1/+0, so large Ishai connects every turn",
+   "Ishai + Genji Glove (all FF-pool): double strike and an extra combat phase make a large Ishai lethal in one turn",
+   "Ishai + Rinoa, Angel Wing (all FF-pool): flying creatures get +1/+1 and vigilance at beginning of combat, so Ishai attacks and stays back as a blocker"
+  ],
+  "strengths": [
+   "Grows from every opponent spell, so a multiplayer game feeds him",
+   "Counterspells and tax effects protect and grow him at once",
+   "Partner lets you add a second commander for colors or ramp",
+   "Flying makes the final hits hard to block"
+  ],
+  "weaknesses": [
+   "A 1/1 for four mana is fragile and dies to any removal early",
+   "Weak in a game where opponents cast few spells",
+   "Needs protection and mana up for counters, so it is reactive",
+   "Slow clock without Genji Glove or Hraesvelgr"
+  ],
+  "tips": [
+   "Do not attack until Ishai is large enough to threaten a lethal hit in two turns",
+   "Keep Swiftfoot Boots or Restoration Magic mana up for the turn after you cast him",
+   "Use counterspells on key spells, but remember Ishai grows even if you let the spell resolve",
+   "Pair with a partner that fills your gaps, for example ramp or removal"
+  ],
+  "power": 3,
+  "pairs": "Partner: can be paired with any other partner commander."
+ },
+ {
+  "name": "Jill, Shiva's Dominant // Shiva, Warden of Ice",
+  "tagline": "Blink value that flips into an unblockable saga and mass tap.",
+  "archetype": "Blink tempo",
+  "overview": "Jill, Shiva's Dominant is a three-mana blue 2/2 whose enter-the-battlefield bounce is the whole point: return up to one other nonland permanent to its owner's hand. For {3}{U}{U} and a tap she exiles herself and returns transformed as Shiva, Warden of Ice, a Saga that makes a creature unblockable on chapters I and II, then on chapter III taps all lands your opponents control and exiles itself so Jill returns face up and bounces something again. It is a blink-tempo loop in a single card.\n\nThe early game is Jill as a tempo play: bounce a blocker, a Treasure or a key artifact, and replay your own better ETB creatures. Venser, Shaper Savant, Quistis Trepe and Ice Flan each add a tempo or card-advantage ETB, and Ice Magic or Eject can keep opponents on the back foot. Blue ramp such as Solemn Simulacrum and Edgar, King of Figaro (draw a card for each artifact) keep you flowing.\n\nMid-game, flip Jill when mana allows. Shiva's chapters make Ultimecia, Temporal Threat or Hraesvelgr hit unblocked, drawing cards from Ultimecia, then chapter III taps their lands while you untap and cast spells freely before Jill returns for another bounce. Y'shtola Rhul blinks a creature at your end step (and creates a second end step), so she can reset Summon: Valefor and Summon: Shiva for another round of stun counters and bounces.\n\nThe deck closes with tempo, not a single combo: unblockable hits from Shiva's Mesmerize, a lock of tapped lands and stunned creatures from Summon: Shiva and Ice Flan, and repeated Ultimecia draws. Counter magic from Cryptic Command and Propaganda protects the lead.",
+  "synergies": [
+   "blink",
+   "control",
+   "copy"
+  ],
+  "keyFFCards": [
+   "Y'shtola Rhul",
+   "Ultimecia, Temporal Threat",
+   "Summon: Shiva",
+   "Summon: Valefor",
+   "Quistis Trepe",
+   "Venser, Shaper Savant",
+   "Ice Magic",
+   "Ice Flan",
+   "Hraesvelgr of the First Brood",
+   "Eject",
+   "Cryptic Command",
+   "Edgar, King of Figaro",
+   "Snapcaster Mage",
+   "Solemn Simulacrum",
+   "The Water Crystal",
+   "Stuck in Summoner's Sanctum",
+   "Propaganda"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Dour Port-Mage",
+    "why": "Draws a card whenever one or more other creatures you control leave without dying, and can bounce a creature, so Jill's own blink and bounce triggers draw."
+   },
+   {
+    "card": "Conjurer's Closet",
+    "why": "Blinks a creature at your end step, so Jill or Ultimecia trigger every turn for free."
+   },
+   {
+    "card": "Ghostly Flicker",
+    "why": "Instant-speed blink of two creatures or artifacts, re-triggering Jill and Venser, and also protecting a creature from removal."
+   },
+   {
+    "card": "Aether Channeler",
+    "why": "A modal ETB creature with a bounce option, giving Jill another cheap ETB body to re-buy."
+   },
+   {
+    "card": "Thassa, Deep-Dwelling",
+    "why": "Blinks a creature at your end step, adding a free Jill ETB each turn, and also gets a big devotion benefit from blue permanents."
+   },
+   {
+    "card": "Panharmonicon",
+    "why": "Doubles artifact and creature ETB triggers, so Jill's bounce, Venser and Ultimecia's tap-down trigger twice."
+   }
+  ],
+  "combos": [
+   "Jill + Y'shtola Rhul (all FF-pool): at your end step Y'shtola blinks Jill and, with the additional end step, again, so Jill bounces two permanents every turn cycle",
+   "Y'shtola Rhul + Summon: Valefor (all FF-pool): each blink restarts the Saga, so chapter I returns the greatest-mana-value creature of each opponent again",
+   "Shiva chapter I or II + Ultimecia, Temporal Threat (all FF-pool): unblockable Ultimecia connects and draws a card on each hit",
+   "Jill + Conjurer's Closet (needs outside card Conjurer's Closet): free bounce every turn without paying five"
+  ],
+  "strengths": [
+   "Cheap ETB creature that bounces almost anything and can reset opposing tempo plays",
+   "Her back face unblockable plus tap all lands lets you overextend while they cannot answer",
+   "Heavy blue ETB toolbox: Venser, Quistis, Ice Flan, Ultimecia and Hraesvelgr",
+   "Y'shtola and Summons reuse each other in a loop"
+  ],
+  "weaknesses": [
+   "Transforming costs five mana and the Saga is vulnerable while it is on the battlefield",
+   "Bounce is temporary and does not remove threats permanently",
+   "A 2/2 for three dies to every removal spell",
+   "Need a lot of ETB creatures to be effective"
+  ],
+  "tips": [
+   "Use Jill's ETB on a Treasure or a tapped blocker you can replay, not only on big permanents",
+   "Flip her at sorcery speed before combat, and chain the unblockable chapters with a big attacker",
+   "Save Eject and Ice Magic for the opponent's turn so tempo matches the Saga clock",
+   "Keep The Water Crystal up for cheaper blue spells"
+  ],
+  "power": 5
+ },
+ {
+  "name": "K'rrik, Son of Yawgmoth",
+  "tagline": "Pay life for every black pip and snowball black spells.",
+  "archetype": "Black life-payment storm",
+  "overview": "K'rrik, Son of Yawgmoth is a seven-mana-on-paper Phyrexian lifelinker that you really cast for four mana and six life (or less, thanks to his own Phyrexian symbols). His real text is a mana engine: for each {B} in any cost you may pay 2 life instead, so a black-heavy hand becomes free spells at the cost of your life total. Whenever you cast a black spell he also gets a +1/+1 counter, and lifelink pulls the life back.\n\nThe game plan is to turn life into tempo and cards. Dark Ritual becomes a two-life mana burst, Reanimate costs only life, and Exsanguinate for X with BB paid in life drains for a big X to recoup it. Night's Whisper, Syphon Mind and Diabolic Intent dig for answers, while Dark Confidant draws extra cards because you can afford the life loss. Chaos Shrine's Black Crystal and The Darkness Crystal recycle your fallen creatures and make black spells cost less.\n\nOnce K'rrik is out you chain black spells for almost no mana. Each cast grows him, and any lifelink hit or drain restores your life. Bolas's Citadel is the signature powerhouse: play spells off the top of the library by paying life equal to mana value, K'rrik's counters grow with each black spell, and Exsanguinate or Al Bhed Salvagers and Bastion of Remembrance recoup life when creatures die.\n\nThe deck closes by draining the table: a big Exsanguinate, an aristocrats clock from Salvagers and Bastion with sacrifice outlets such as Ahriman and Shadow, or a Rise of the Dark Realms reanimation. The danger is your own life total, so keep a lifelink or drain plan ready before you pay life.",
+  "synergies": [
+   "graveyard",
+   "big-mana",
+   "aristocrats"
+  ],
+  "keyFFCards": [
+   "Bolas's Citadel",
+   "Reanimate",
+   "Exsanguinate",
+   "Dark Ritual",
+   "Snuff Out",
+   "Diabolic Intent",
+   "The Darkness Crystal",
+   "Murderous Rider",
+   "Al Bhed Salvagers",
+   "Bastion of Remembrance",
+   "Dark Confidant",
+   "Shadow, Mysterious Assassin",
+   "Rise of the Dark Realms",
+   "Night's Whisper",
+   "Syphon Mind",
+   "Chaos Shrine's Black Crystal",
+   "Ahriman"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Vilis, Broker of Blood",
+    "why": "Draws cards for the life you lose paying for black mana with K'rrik, turning your payments into card advantage."
+   },
+   {
+    "card": "Blood Celebrant",
+    "why": "Pays 1 life for mana of any color, giving K'rrik a second life-for-mana engine and a source of black spells."
+   },
+   {
+    "card": "Peer into the Abyss",
+    "why": "Draws half your library and halves your life; K'rrik's life-for-mana and lifelink are the recovery to survive it."
+   },
+   {
+    "card": "Aetherflux Reservoir",
+    "why": "Gains life for each spell cast, so a K'rrik storm turn is a life recovery engine and a 50 point win condition."
+   },
+   {
+    "card": "Gray Merchant of Asphodel",
+    "why": "Drains for your devotion to black, a straightforward finisher that also refills your life total after paying for spells."
+   },
+   {
+    "card": "Skirge Familiar",
+    "why": "Lets you discard cards for black mana, so combined with K'rrik you can chain extra black spells for free."
+   }
+  ],
+  "combos": [
+   "K'rrik + Dark Ritual + Reanimate (all FF-pool): pay life for the black mana, turn Dark Ritual into BBB at no mana cost, and cheat a big creature onto the battlefield",
+   "K'rrik + Exsanguinate (all FF-pool): pay 4 life for the BB part of the cost and use all your mana on X to drain and gain life back",
+   "K'rrik + Bolas's Citadel + Al Bhed Salvagers (all FF-pool): cast spells from the top of the library, sacrifice creatures and artifacts, and drain for each death to refill life",
+   "K'rrik + Aetherflux Reservoir + Vilis, Broker of Blood (needs outside cards Aetherflux Reservoir and Vilis): life loss draws cards and storm turns refill life for a 50-point finish"
+  ],
+  "strengths": [
+   "Free black spells let you double-spell or triple-spell every turn",
+   "Lifelink offsets the life you pay and grows with +1/+1 counters",
+   "Strong black card draw and removal at low cost",
+   "Reanimation and drain give multiple win lines"
+  ],
+  "weaknesses": [
+   "Heavy life payments make you vulnerable to burn and aggro",
+   "A seven-mana creature with Phyrexian costs is slow without paying life",
+   "Dies to creature removal, which cuts the free-mana engine",
+   "Black-only restricts you from non-black colors"
+  ],
+  "tips": [
+   "Pay life only when it enables a larger play and keep a lifelink or drain plan",
+   "Cast K'rrik for four mana and 6 life if you need to use mana on other spells",
+   "Keep Reanimate, Dark Ritual and Exsanguinate together for the turn you win",
+   "Use Murderous Rider's Swift End and Snuff Out to cheaply protect your engine"
+  ],
+  "power": 7
+ },
+ {
+  "name": "Kenrith, the Returned King",
+  "tagline": "A five-color political commander with a ability for every color.",
+  "archetype": "Five-color group hug",
+  "overview": "Kenrith, the Returned King is a five-mana 5/5 white Noble with five activated abilities, one for each color: {R} gives all creatures trample and haste, {1}{G} puts a +1/+1 counter on a creature, {2}{W} lets a player gain 5 life, {3}{U} lets a player draw, and {4}{B} reanimates a creature card from any graveyard under its owner's control. None of them tap, so every spare mana becomes a political decision. Five-color identity also means the entire Final Fantasy pool is open to you.\n\nThe early game is mana and fixing. Birds of Paradise, Incubation Druid, Chromatic Lantern, Arcane Signet and Command Tower get all five colors online, while Kinnan, Bonder Prodigy doubles mana from those creatures and artifacts. Ranger-Captain of Eos tutors a one-drop like Birds of Paradise and can sacrifice itself to stop opponents casting noncreature spells while you make a play. Tataru Taru and Secret Rendezvous are the social cards that make opponents friends.\n\nOnce Kenrith lands, use the abilities as a political tool: give a threatened opponent 5 life, let a rival draw to keep them off you, or return your best creature from any graveyard. Propaganda and Rhystic Study (both in the pool) protect you, and Swords to Plowshares, Cryptic Command or Farewell answer the table's real threat. Spending all your mana at instant speed also lets you reanimate in response to a graveyard wipe.\n\nYou win by attrition and a big alpha strike: Kenrith's counters and haste, Rydia's Return for +3/+3, or Akroma's Will for double strike and flying turn a board of reanimated creatures into lethal. The deck is more political than explosive, and it wants a stable table.",
+  "synergies": [
+   "control",
+   "draw-punish",
+   "legends"
+  ],
+  "keyFFCards": [
+   "Birds of Paradise",
+   "Kinnan, Bonder Prodigy",
+   "Incubation Druid",
+   "Ranger-Captain of Eos",
+   "Tataru Taru",
+   "Secret Rendezvous",
+   "Propaganda",
+   "Rhystic Study",
+   "Akroma's Will",
+   "Rydia's Return",
+   "Reanimate",
+   "Farewell",
+   "Chromatic Lantern",
+   "Coveted Jewel",
+   "Swords to Plowshares",
+   "Cryptic Command",
+   "Tragic Arrogance"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Training Grounds",
+    "why": "Makes Kenrith's activated abilities cost up to {2} less, so each of his five abilities is a cheap, repeatable action."
+   },
+   {
+    "card": "Biomancer's Familiar",
+    "why": "Another source of activated-ability cost reduction, letting Kenrith reanimate or draw for far less."
+   },
+   {
+    "card": "Zirda, the Dawnwaker",
+    "why": "Makes creature abilities cheaper, giving Kenrith's {4}{B} reanimation and {3}{U} draw each turn at a discount."
+   },
+   {
+    "card": "Seedborn Muse",
+    "why": "Untaps your permanents on every other player's turn, so you can activate Kenrith's abilities at instant speed on each opponent's turn."
+   },
+   {
+    "card": "Smothering Tithe",
+    "why": "A tax effect that works with Tataru Taru and group hug draw spells, turning opponent draws into Treasure for Kenrith's mana."
+   }
+  ],
+  "combos": [
+   "Kenrith + Birds of Paradise + Kinnan, Bonder Prodigy (all FF-pool): Kinnan doubles tapped nonland permanents' mana so Kenrith's abilities can be activated freely",
+   "Kenrith + Reanimate (all FF-pool): pay life to bring back the best creature from any graveyard, or use Kenrith's {4}{B} ability to do it repeatedly",
+   "Kenrith + Training Grounds (needs outside card Training Grounds): every ability costs {2} less, so you can use two or three abilities a turn",
+   "Kenrith + Akroma's Will (all FF-pool): haste, trample from {R}, then double strike and flying for a whole team"
+  ],
+  "strengths": [
+   "Five abilities for five colors mean flexible mana sinks at every phase",
+   "Full pool access and a five-color mana base are available",
+   "Politics: you can gift life or cards to keep attention off you",
+   "Reanimation targets any graveyard"
+  ],
+  "weaknesses": [
+   "Five-color mana is difficult to fix reliably",
+   "Abilities are individually expensive and slow",
+   "A 5/5 for five is a lightning rod for removal and wraths",
+   "Group hug can feed opponents and does not kill by itself"
+  ],
+  "tips": [
+   "Prioritize fixing, Birds of Paradise and Kinnan before casting Kenrith",
+   "Use the draw and life abilities as bargaining chips with opponents",
+   "Hold Rydia's Return and Akroma's Will for a surprise alpha strike",
+   "Keep {4}{B} open to reanimate in response to a board wipe"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Krile Baldesion",
+  "tagline": "A lifelinking Wizard that rebuys creatures with matching spells.",
+  "archetype": "Azorius value control",
+  "overview": "Krile Baldesion is a two-mana 2/1 white-blue lifelinker and Wizard with Trace Aether: whenever you cast a noncreature spell, you may return a creature card from your graveyard to your hand whose mana value equals that spell's, once each turn. In practice she is a toolbox engine: your cheap spells turn into creature tutors for the exact mana value you need, and a deck built around matching curves can rebuy its best creature every turn.\n\nThe game plan is curve matching. One-mana noncreature spells such as Skullclamp, Brainstorm and Swords to Plowshares return one-drops; Dreams of Laguna, Dovin's Veto and Tataru Taru's spell slot line up with two-drops like Snapcaster Mage and Tataru Taru; Counterspell, Cryptic Command and Loran of the Third Path's three-drop tier return three-mana creatures such as Ranger-Captain of Eos. Dreams of Laguna surveils and draws at instant speed, and its flashback is another cast for Krile's trigger.\n\nMid-game, Sun Titan, General Leo Cristophe and Delivery Moogle turn recursion into raw card advantage, and Snapcaster Mage can give Dreams of Laguna or a removal spell a flashback for a second Krile trigger. Ranger-Captain tutors one-drops and shuts off noncreature spells at a critical moment. Ishgard, the Holy See rebuys artifacts and enchantments.\n\nThe deck closes through value and evasion rather than a single combo: you out-grind opponents with returning creatures, protect them with counterspells, and finish with big recursive threats such as Sun Titan, Cyan, Vengeful Samurai or lifelinking attackers. Krile herself is fragile, so protect her or rely on creatures that regain value if she dies.",
+  "synergies": [
+   "graveyard",
+   "control",
+   "spellslinger"
+  ],
+  "keyFFCards": [
+   "Snapcaster Mage",
+   "Tataru Taru",
+   "Skullclamp",
+   "Dreams of Laguna",
+   "Lyse Hext",
+   "Ranger-Captain of Eos",
+   "Loran of the Third Path",
+   "Ishgard, the Holy See",
+   "Brainstorm",
+   "Counterspell",
+   "Sun Titan",
+   "Delivery Moogle",
+   "General Leo Cristophe",
+   "Archmage Emeritus",
+   "Dovin's Veto",
+   "Swords to Plowshares",
+   "Cryptic Command"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Selfless Spirit",
+    "why": "A two-mana flying creature that a two-mana spell can rebuy, and which protects your team from wipes when you hold it up."
+   },
+   {
+    "card": "Cathar Commando",
+    "why": "A flash two-drop with a built-in artifact or enchantment answer, a good rebuy target for a two-mana cantrip."
+   },
+   {
+    "card": "Ledger Shredder",
+    "why": "A flash flyer that grows as people draw, returned to hand any time you cast a two-mana noncreature spell."
+   },
+   {
+    "card": "Sevinne's Reclamation",
+    "why": "A three-mana spell that returns a permanent card of mana value three or less, and as a three-mana noncreature spell it triggers Krile for a three-drop."
+   },
+   {
+    "card": "Frantic Search",
+    "why": "A three-mana loot that fills the graveyard with creatures and then triggers Krile to bring one of mana value three back."
+   },
+   {
+    "card": "Siren Stormtamer",
+    "why": "A one-mana flier that Skullclamp or Brainstorm can rebuy, and which protects Krile from targeted removal."
+   }
+  ],
+  "combos": [
+   "Krile + Dreams of Laguna + Snapcaster Mage (all FF-pool): cast Dreams for a two-drop, flash it back with Snapcaster, and rebuy another two-drop on each cast",
+   "Krile + Skullclamp (all FF-pool): a one-mana artifact that returns a one-drop each turn, then clamps that creature for more cards",
+   "Krile + Sun Titan (all FF-pool): Sun Titan returns a permanent card of mana value 3 or less on ETB and attack, building a pile of cheap creatures to rebuy",
+   "Krile + Sevinne's Reclamation (needs outside card Sevinne's Reclamation): a three-mana spell that returns a three-drop creature and a permanent card"
+  ],
+  "strengths": [
+   "Lifelink and cheap enough to deploy beside a spell on turn two",
+   "Matching mana values makes her a flexible tutor-like engine",
+   "White-blue gets cheap spells, counters and recursion",
+   "Wizard type fits spell payoffs"
+  ],
+  "weaknesses": [
+   "A 2/1 body dies easily",
+   "Mana value matching limits your deck building and requires cheap noncreature spells",
+   "Does nothing without creatures in the graveyard",
+   "Recursion does not stop board wipes by itself"
+  ],
+  "tips": [
+   "Count your curve: include creatures at one, two and three that match your cheapest spells",
+   "Hold Counterspell for a key spell and trigger Krile for a three-drop",
+   "Use Dreams of Laguna to find creatures to bin, then rebuy them with another spell",
+   "Keep Skullclamp as a reusable cheap enabler"
+  ],
+  "power": 3
+ },
+ {
+  "name": "Locke Cole",
+  "tagline": "A deathtouch lifelink Rogue that loots when he connects.",
+  "archetype": "Grixis looter",
+  "overview": "Locke Cole is a three-mana Grixis-flavored (blue-black) 2/3 Rogue with deathtouch and lifelink who loots whenever he deals combat damage to a player. Deathtouch keeps him alive in combat, lifelink keeps you out of burn range, and the loot turns every connection into a card of selection and a discard for the graveyard. He is a small, self-contained engine that gets better the more evasion you give him.\n\nThe plan is to fill the graveyard and keep Locke connecting. Emet-Selch and Ultimecia, Time Sorceress loot and surveil on their own, Matoya, Archon Elder draws whenever you scry or surveil, and Fang, Fearless l'Cie draws when cards leave your graveyard. Evasion is the key: Rogue's Passage, Swiftfoot Boots and Thief's Knife (Locke is a Rogue and the Knife gives a draw on combat damage) make sure he gets through, with Mask of Memory drawing two for one.\n\nOnce the graveyard is full, Fight On! and Stitch Together return the best creatures, Rise of the Dark Realms steals everything, and Syr Konrad pings opponents whenever creatures die or hit a graveyard. Emet-Selch transforms with 14 cards in your graveyard into Hades, which lets you play cards from the graveyard on your turn.\n\nThe win comes from card quality and a heavy late-game reanimation turn. There is also a dedicated alternate win: mill yourself with Syr Konrad and Eden, then draw with a Laboratory Maniac in play. Removal like Overkill and the Strix's deathtouch keep the board stable while Locke does the work.",
+  "synergies": [
+   "graveyard",
+   "control",
+   "draw"
+  ],
+  "keyFFCards": [
+   "Emet-Selch, Unsundered",
+   "Matoya, Archon Elder",
+   "Fang, Fearless l'Cie",
+   "Ultimecia, Time Sorceress",
+   "Syr Konrad, the Grim",
+   "Stitch Together",
+   "Fight On!",
+   "Rise of the Dark Realms",
+   "Baleful Strix",
+   "Thief's Knife",
+   "Mask of Memory",
+   "Rogue's Passage",
+   "Swiftfoot Boots",
+   "Laboratory Maniac",
+   "Dreams of Laguna",
+   "Overkill",
+   "Treno, Dark City"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Monument to Endurance",
+    "why": "Whenever you discard a card it offers draw, Treasure or a three-point drain, a strong payoff for every Locke loot."
+   },
+   {
+    "card": "Curiosity",
+    "why": "An Aura that draws a card whenever the enchanted creature deals combat damage to an opponent, doubling Locke's card flow."
+   },
+   {
+    "card": "Shoreline Looter",
+    "why": "An unblockable looter that also fills the graveyard every turn, and a body that triggers Monument to Endurance."
+   },
+   {
+    "card": "Teferi's Ageless Insight",
+    "why": "Doubles every draw except the first each turn, so Locke's loot draws two cards every time."
+   },
+   {
+    "card": "Coastal Piracy",
+    "why": "Draws a card for each combat damage hit by one of your creatures, making an evasive Locke even stronger."
+   },
+   {
+    "card": "Likeness Looter",
+    "why": "A flying looter that is a second evasive source of discards and draws."
+   }
+  ],
+  "combos": [
+   "Locke + Rogue's Passage (all FF-pool): an unblockable Locke loots every turn with deathtouch and lifelink",
+   "Laboratory Maniac + Syr Konrad (all FF-pool): mill yourself with Syr Konrad's {1}{B} ability until the library is empty, then draw to win",
+   "Locke + Thief's Knife (all FF-pool): a Rogue with the Knife draws a card and loots whenever he connects",
+   "Locke + Monument to Endurance (needs outside card Monument to Endurance): each loot discard drains for 3 or draws, and the unblockable Locke dominates the table"
+  ],
+  "strengths": [
+   "Deathtouch and lifelink make him a very hard creature to attack into",
+   "Blue-black has strong draw, graveyard recursion and removal",
+   "Many evasion enablers in the pool",
+   "Self-mill and Laboratory Maniac give an alternate route to victory"
+  ],
+  "weaknesses": [
+   "Needs to connect to get value, so wipes and blockers hurt",
+   "Three-color-adjacent mana makes the deck demanding",
+   "Low raw power and no built-in finisher",
+   "Discarding means you must have good fodder or recursion"
+  ],
+  "tips": [
+   "Give Locke evasion before attacking, and prefer Rogue's Passage on the final turns",
+   "Discard creatures that your recursion spells can bring back, such as Syr Konrad and Strix",
+   "Use Fight On! and Stitch Together on the best creature rather than the first",
+   "Count your library before going for the Laboratory Maniac win"
+  ],
+  "power": 3
+ }
+]

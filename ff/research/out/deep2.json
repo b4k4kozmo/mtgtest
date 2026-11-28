@@ -170,5 +170,581 @@
   ],
   "power": 5,
   "pairs": "Back face: Neo Exdeath, Dimension's End; transforms at six permanent cards in your graveyard."
+ },
+ {
+  "name": "Freya Crescent",
+  "tagline": "A one-mana Knight that ramps Equipment and carries it through the air.",
+  "archetype": "Equipment voltron",
+  "overview": "Freya Crescent is a one-drop 1/1 that flies on your turn and taps for {R} that can only be spent on Equipment spells and equip costs. That restriction is exactly the deck: nearly every spell is an Equipment, and Freya effectively makes them cheaper or free to deploy and move. A legendary evasive body is also an ideal carrier for Hero's Blade, Wrecking Ball Arm and Champion's Helm, which all care about legendary creatures.\n\nOn turn one Freya comes down. On turn two she pays for Sword of the Animist, Mask of Memory, Swiftfoot Boots or Lightning Greaves and the equip cost, so she attacks as a hasty, hexproof flyer that draws cards or ramps. Raubahn, Bull of Ala Mhigo moves Equipment onto any attacker for free, Firion copies each nontoken Equipment that enters (job-select Equipment make extra Hero tokens), and Gilgamesh, Master-at-Arms puts up to six Equipment from the top of your library onto the battlefield each time he enters or attacks. Godo, Bandit Warlord tutors the best piece and grants an extra combat.\n\nThe deck wins with a single huge, protected creature. Wrecking Ball Arm sets base power and toughness to 7/7 (equip {3} on a legendary creature, which Freya can pay for) and cannot be blocked by power 2 or less; Colossus Hammer adds +10/+10; Buster Sword and Genji Glove add double strike and an extra combat for lethal commander damage. Judgment Bolt, Lion Heart and Barret Wallace give burn and reach.\n\nFreya is only a 1/1, so cheap hexproof from Swiftfoot Boots or Champion's Helm keeps her alive, and Armory Automaton lets Equipment shift away from removal.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Mask of Memory",
+   "Firion, Wild Rose Warrior",
+   "Wrecking Ball Arm",
+   "Sword of the Animist",
+   "Buster Sword",
+   "Raubahn, Bull of Ala Mhigo",
+   "Gilgamesh, Master-at-Arms",
+   "Champion's Helm",
+   "Colossus Hammer",
+   "Genji Glove",
+   "Godo, Bandit Warlord",
+   "Swiftfoot Boots",
+   "Hero's Blade",
+   "Samurai's Katana",
+   "Barret Wallace",
+   "Judgment Bolt",
+   "Armory Automaton"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Sword of Feast and Famine",
+    "why": "Protection from black and green and a discard plus land untap on combat damage, giving Freya a protected evasive carrier that refills mana for more equips."
+   },
+   {
+    "card": "The Reaver Cleaver",
+    "why": "Another Equipment for Freya's mana to deploy, and it turns combat damage into Treasure that pays for equips beyond her restricted mana."
+   },
+   {
+    "card": "Aggravated Assault",
+    "why": "Untaps your creatures for an extra combat, so a single equipped Freya attacks twice and doubles Buster Sword and Mask of Memory triggers."
+   },
+   {
+    "card": "Helm of the Host",
+    "why": "Makes a hasty nonlegendary copy of the equipped creature each combat; a Freya token can immediately tap for more Equipment mana."
+   },
+   {
+    "card": "Brass Squire",
+    "why": "Moves Equipment between creatures without paying equip costs, saving mana when Freya's special mana is spent."
+   },
+   {
+    "card": "Blackblade Reforged",
+    "why": "Equip legendary creature is cheap, and the bonus scales with lands so Freya, a legendary body, becomes large quickly."
+   }
+  ],
+  "combos": [
+   "Firion + a job-select Equipment such as Samurai's Katana or Red Mage's Rapier (all FF-pool): the token copy also has job select, so each cast makes two Hero tokens and gives equipped creatures haste.",
+   "Gilgamesh, Master-at-Arms + Samurai's Katana or Godo (all FF-pool): his enters and attack triggers drop Equipment from the top of your library onto the battlefield and attach to a Samurai.",
+   "Raubahn + Wrecking Ball Arm (all FF-pool): move the Arm onto an attacker each combat without paying {3}.",
+   "Godo, Bandit Warlord + Genji Glove (all FF-pool): two extra combats on the same turn; add Aggravated Assault (outside) for more.",
+   "The Reaver Cleaver + Aggravated Assault (needs outside cards): EDHREC's most common Treasure and extra combat line."
+  ],
+  "strengths": [
+   "Freya makes Equipment cheap, so you deploy and re-equip faster than most voltron decks",
+   "She is a cheap evasive legendary body for Hero's Blade, Wrecking Ball Arm and Hero's Heirloom",
+   "Gilgamesh, Godo and Firion generate huge Equipment value",
+   "Many cheap Equipment protect the carrier with hexproof or indestructible"
+  ],
+  "weaknesses": [
+   "Freya is a 1/1 and dies to any ping or sweeper",
+   "Her mana is restricted to Equipment, so non-Equipment spells compete for your other mana",
+   "Artifact removal hits the whole plan, and an empty board makes equips dead",
+   "Needs a creature to carry the gear, and a mono-red pool has few creatures to spare"
+  ],
+  "tips": [
+   "Play Freya on turn one only if you have Equipment to cast next turn, otherwise hold back",
+   "Pay for equips with Freya's mana first and save your other mana for creatures",
+   "Use Swiftfoot Boots or Lightning Greaves on whichever creature holds the best Equipment before attacking",
+   "Wrecking Ball Arm with Genji Glove or Buster Sword usually wins in two combats"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Gaius van Baelsar",
+  "tagline": "A flexible edict that repeats with every sacrifice and recursion engine.",
+  "archetype": "Edict aristocrats",
+  "overview": "Gaius van Baelsar is a four-mana 3/2 whose enters trigger offers three symmetrical edicts: each player sacrifices a creature token, a nontoken creature, or an enchantment of their choice. Mono-Black has no shortage of sacrifice outlets and recursion, so the commander becomes a repeatable removal spell that adapts to whichever permanent type the table leans on, and a sacrifice feeds many of your triggers.\n\nThe game starts with cheap fodder that benefits when it dies. Undercity Dire Rat and Magic Pot make Treasure, Pitiless Plunderer turns every other death into Treasure, and Morbid Opportunist draws a card each turn that creatures die. Once Gaius arrives you pick the mode that hurts most, sacrificing your worst creature, or Gaius himself, to your own edict. Sephiroth, Fabled SOLDIER, Syr Konrad, Al Bhed Salvagers and Bastion of Remembrance turn each death into drain, and Zodiark, Umbral God grows whenever a player sacrifices a creature.\n\nRecursion makes Gaius repeat: Reanimate and Evil Reawakened bring him back, The Falcon returns him after connecting, and Chaos Shrine's Black Crystal exiles him when he dies and returns him next upkeep for another edict. Archfiend of Depravity and Summon: Anima add repeating sacrifice effects, so you can gradually leave opponents with nothing but the creature they chose.\n\nThe finish is drain damage from Sephiroth and Konrad, Exsanguinate, or a large Zodiark. Gaius is weak to symmetrical effects when you play few creatures, so keep a steady supply of cheap bodies and use Overkill or Murderous Rider for the creature you cannot make them sacrifice.",
+  "synergies": [
+   "aristocrats",
+   "control",
+   "graveyard"
+  ],
+  "keyFFCards": [
+   "Zodiark, Umbral God",
+   "Morbid Opportunist",
+   "Bastion of Remembrance",
+   "Syr Konrad, the Grim",
+   "Archfiend of Depravity",
+   "Sephiroth, Fabled SOLDIER",
+   "Pitiless Plunderer",
+   "Al Bhed Salvagers",
+   "Cornered by Black Mages",
+   "Summon: Anima",
+   "Chaos Shrine's Black Crystal",
+   "Evil Reawakened",
+   "The Falcon, Airship Restored",
+   "Deadly Dispute",
+   "Ahriman",
+   "Diabolic Intent",
+   "Vincent Valentine",
+   "Exsanguinate"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Plaguecrafter",
+    "why": "Another each-player sacrifice that reuses your fodder; both players choose, so you sacrifice a token and it stacks with Gaius."
+   },
+   {
+    "card": "Conjurer's Closet",
+    "why": "Blinks Gaius at your end step so his edict happens every turn instead of once."
+   },
+   {
+    "card": "Panharmonicon",
+    "why": "Doubles Gaius's enters trigger so you pick two modes, such as a creature and an enchantment."
+   },
+   {
+    "card": "Fleshbag Marauder",
+    "why": "Extra sacrifice outlet that makes everyone sacrifice and trades your fodder for a Zodiark counter."
+   },
+   {
+    "card": "Reassembling Skeleton",
+    "why": "Recurring free fodder that dies each turn, feeding Plunderer, Konrad and Bastion triggers."
+   },
+   {
+    "card": "Merciless Executioner",
+    "why": "Another edict on a body, adding to the pressure so opponents are left with only the creature they choose."
+   },
+   {
+    "card": "Undying Malice",
+    "why": "Returns Gaius when he dies as the sacrifice, stacking a second edict for one mana."
+   }
+  ],
+  "combos": [
+   "Gaius + Reanimate or Evil Reawakened (all FF-pool): sacrifice Gaius to his own nontoken mode, then reanimate him for a second edict.",
+   "Gaius + Chaos Shrine's Black Crystal (all FF-pool): when Gaius dies he is exiled and returned at your upkeep with a finality counter for another edict.",
+   "Gaius + Zodiark, Umbral God (all FF-pool): every player sacrificing a creature adds a +1/+1 counter to indestructible Zodiark.",
+   "Pitiless Plunderer + Ashnod's Altar + Reassembling Skeleton (needs outside cards): EDHREC's mana and Treasure loop for aristocrats finishers.",
+   "Gaius + Conjurer's Closet or Panharmonicon (needs outside cards): repeated or doubled edicts."
+  ],
+  "strengths": [
+   "Three modes make Gaius adaptable to tokens, big creatures, or enchantment decks",
+   "Mono-Black has deep sacrifice payoff and recursion that make every edict profitable",
+   "Edicts combine with Zodiark, Sephiroth, Konrad and Plunderer for value and reach",
+   "The Falcon, Reanimate, and Chaos Shrine's Black Crystal make Gaius a repeatable engine"
+  ],
+  "weaknesses": [
+   "Edicts are weak when opponents have chump blockers or plenty of tokens to sacrifice instead of their best creature",
+   "You must also sacrifice something, so Gaius needs fodder or he costs card disadvantage",
+   "Gaius himself is a 3/2 that dies easily and is not a real threat",
+   "Each mode is a one-for-one where the opponent picks their cheapest permanent, so the best use is after other effects have thinned the board"
+  ],
+  "tips": [
+   "Deploy edicts after clearing tokens with a sweeper or Archfiend of Depravity so their best creature is all that is left",
+   "Use the nontoken mode when an opponent has one big threat, the token mode against token commanders once their real creatures are gone, and the enchantment mode against Auras or Sagas",
+   "Sacrifice Gaius himself and recur him if you do not need other fodder",
+   "Keep Overkill or Murderous Rider for hexproof or recursive creatures that edicts cannot catch"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Hildibrand Manderville // Gentleman's Rise",
+  "tagline": "Tokens get +1/+1, and the commander keeps coming back as a Zombie-making Adventure.",
+  "archetype": "Tokens aristocrats",
+  "overview": "Hildibrand Manderville is a two-mana 2/2 Orzhov detective that gives creature tokens you control +1/+1. When he dies you may cast Gentleman's Rise ({2}{B}, instant) from the graveyard until the end of your next turn: it makes a 2/2 Zombie token, then exiles the card so you can cast Hildibrand from exile again. A two-drop that replaces itself with a token every time it dies is both a lord and a sacrifice engine.\n\nThe deck wants lots of cheap tokens and ways to sacrifice them. Bastion of Remembrance, Adeline, Resplendent Cathar, SOLDIER Military Program, Heidegger, Lingering Souls and Champions from Beyond all make bodies, while Summon: Good King Mog XII copies them and Moogles' Valor doubles your creatures with lifelinking Moogles. Deadly Dispute and Skullclamp turn small tokens into cards, Pitiless Plunderer pays you Treasure for each death, and Sephiroth, Fabled SOLDIER, Syr Konrad and Bastion of Remembrance drain for each creature that dies. Morbid Opportunist draws every turn.\n\nThe game plan is to build a wide board of 2/2 Heroes and Soldiers, keep Hildibrand alive in the back, and use sacrifice outlets when you need cards or to resolve the Adventure. Champions from Beyond's Full Party gives +4/+4 to eight attackers, The Crystal's Chosen adds counters, and drain triggers finish through blockers.\n\nHildibrand dies cheaply, but the Adventure leaves a token behind each time. Luminous Broodmoth returns him as it dies, and Legions to Ashes or Stroke of Midnight handle problem permanents.",
+  "synergies": [
+   "aristocrats",
+   "tokens",
+   "graveyard"
+  ],
+  "keyFFCards": [
+   "Pitiless Plunderer",
+   "Deadly Dispute",
+   "Bastion of Remembrance",
+   "Morbid Opportunist",
+   "Sephiroth, Fabled SOLDIER",
+   "Champions from Beyond",
+   "Adeline, Resplendent Cathar",
+   "Heidegger, Shinra Executive",
+   "SOLDIER Military Program",
+   "Summon: Good King Mog XII",
+   "The Crystal's Chosen",
+   "Moogles' Valor",
+   "Syr Konrad, the Grim",
+   "Skullclamp",
+   "Lingering Souls",
+   "Luminous Broodmoth",
+   "Midgar, City of Mako"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Ashnod's Altar",
+    "why": "A free sacrifice outlet that returns mana from the Zombie from Gentleman's Rise, paying for the next cast and keeping the loop running."
+   },
+   {
+    "card": "Ratadrabik of Urborg",
+    "why": "Makes a token copy of another legendary creature that dies, so Hildibrand leaves a second token lord behind each time he is sacrificed."
+   },
+   {
+    "card": "Intangible Virtue",
+    "why": "Gives tokens +1/+1 and vigilance on top of Hildibrand's bonus, making each token a real threat."
+   },
+   {
+    "card": "Village Rites",
+    "why": "A one-mana instant sacrifice that can kill Hildibrand to reopen Gentleman's Rise at will."
+   },
+   {
+    "card": "God-Eternal Oketra",
+    "why": "Makes a 4/4 Zombie Warrior every time a creature spell is cast, which Hildibrand pumps further."
+   },
+   {
+    "card": "Gravecrawler",
+    "why": "Returns from the graveyard whenever you control a Zombie, which Gentleman's Rise provides, giving an endless sacrifice target for Plunderer and Bastion."
+   },
+   {
+    "card": "Wayward Servant",
+    "why": "Every Zombie that enters drains each opponent, and Gentleman's Rise makes a Zombie token each time it is cast."
+   }
+  ],
+  "combos": [
+   "Hildibrand + Ashnod's Altar + Pitiless Plunderer (needs outside Altar): sacrifice Hildibrand, cast Gentleman's Rise from the graveyard, sacrifice the Zombie for mana, and recast Hildibrand from exile; Plunderer's Treasure leaves you net positive each loop and drains with Bastion or Syr Konrad.",
+   "Hildibrand + Luminous Broodmoth (all FF-pool): when Hildibrand dies he returns at once and the Adventure from the graveyard is still available.",
+   "Hildibrand + Sephiroth, Fabled SOLDIER + Deadly Dispute (all FF-pool): sacrifice to draw and drain, with Sephiroth transforming on the fourth death in a turn.",
+   "Champions from Beyond + Hildibrand + Heidegger (all FF-pool): tokens become 2/2 Heroes and Soldiers, so eight attackers quickly reach Full Party."
+  ],
+  "strengths": [
+   "Lord effect and a token-making recursion Adventure make him hard to remove permanently",
+   "A two-drop commander that supports a fast Orzhov token deck",
+   "The pool has plentiful token makers, drain triggers and sacrifice outlets",
+   "Each death produces value from Plunderer, Bastion, Konrad or Morbid Opportunist"
+  ],
+  "weaknesses": [
+   "Hildibrand's lord bonus only affects tokens, so noncreature or nontoken draws are weaker",
+   "The Adventure costs mana each time and takes a turn cycle to use again",
+   "Sweepers hit every token and a graveyard exile removes the Adventure",
+   "Lacks a built-in outlet; you rely on Deadly Dispute, High Market or Skullclamp"
+  ],
+  "tips": [
+   "Cast Gentleman's Rise at instant speed at the end of an opponent's turn so the token arrives untapped",
+   "Sacrifice Hildibrand in response to removal or exile effects to get value",
+   "Hold Moogles' Valor for a sweeper or lethal alpha strike",
+   "Mulligan toward two-drops; the commander's value is highest when played early"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Interceptor, Shadow's Hound",
+  "tagline": "A menace Dog that crawls out of the graveyard whenever legends attack.",
+  "archetype": "Legendary assassin aggro",
+  "overview": "Interceptor, Shadow's Hound is a four-mana 4/3 with menace that gives menace to all your Assassins. Its real power is the graveyard clause: whenever you attack with one or more legendary creatures you may pay {2}{B} to return it from the graveyard to the battlefield tapped and attacking. A body that wants to die is exactly what a Black deck full of sacrifice and recursion outlets can supply, and the Final Fantasy pool is full of legendary Assassins to support it.\n\nThe plan is a curve of cheap legends: Reno and Rude on turn two, Shadow, Mysterious Assassin on three, and Vincent Valentine, Siegfried and Fang, Fearless l'Cie around them. Every one is legendary, so any attack triggers Interceptor's return, and Reno and Rude, Shadow and Vincent are Assassins that gain menace. Shadow's Throw trigger lets you sacrifice Interceptor (mana value 4) after combat damage to draw two cards and drain for 4, then pay {2}{B} next attack to bring it back for another round. Reno and Rude and Sephiroth, Fabled SOLDIER also supply sacrifice outlets, Deadly Dispute draws two off Interceptor, and Syr Konrad pings every time it dies.\n\nThe deck closes with an evasive swarm. Hero's Blade moves onto each new legend, Wrecking Ball Arm turns any legendary Assassin into a 7/7 that small blockers cannot stop, Reaper's Scythe grows an Assassin each turn, and Rogue's Passage makes a stuck legend unblockable. Overkill and Fandaniel handle blockers.\n\nThe deck is fast but fragile to sweepers, and Interceptor's recursion relies on having a legend that can attack, so keep a spare cheap legend.",
+  "synergies": [
+   "legends",
+   "aggro",
+   "aristocrats"
+  ],
+  "keyFFCards": [
+   "Shadow, Mysterious Assassin",
+   "Reno and Rude",
+   "Vincent Valentine",
+   "Fang, Fearless l'Cie",
+   "Siegfried, Famed Swordsman",
+   "Sephiroth, Fabled SOLDIER",
+   "Syr Konrad, the Grim",
+   "Gix, Yawgmoth Praetor",
+   "Varragoth, Bloodsky Sire",
+   "Reaper's Scythe",
+   "Hero's Blade",
+   "Wrecking Ball Arm",
+   "Relic of Legends",
+   "Rogue's Passage",
+   "Deadly Dispute",
+   "Overkill",
+   "The Darkness Crystal"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Desmond Miles",
+    "why": "A legendary Assassin that gets menace from Interceptor and is another legend to trigger its return from the graveyard."
+   },
+   {
+    "card": "Mari, the Killing Quill",
+    "why": "Another legendary Assassin; menace through Interceptor makes it hard to block and it is a cheap attacker to enable the graveyard trigger."
+   },
+   {
+    "card": "Jacob Frye",
+    "why": "A legendary Assassin that attacks every turn, giving you a legendary attacker and a menace creature."
+   },
+   {
+    "card": "Royal Assassin",
+    "why": "A non-legendary Assassin that gets menace from Interceptor and kills tapped attackers, protecting your legends."
+   },
+   {
+    "card": "Unstoppable Slasher",
+    "why": "An Assassin with deathtouch that gains menace, so it connects often and halves their life."
+   }
+  ],
+  "combos": [
+   "Interceptor + Shadow, Mysterious Assassin (all FF-pool): after combat damage, sacrifice Interceptor to Shadow to draw two and drain 4, then pay {2}{B} on the next attack to bring it back.",
+   "Interceptor + Reno and Rude (all FF-pool): sacrifice Interceptor after damage and cast the exiled card; Interceptor returns next attack.",
+   "Interceptor + Sephiroth, Fabled SOLDIER + Syr Konrad (all FF-pool): each Interceptor death drains and pings, so repeated recursion becomes lethal.",
+   "Interceptor + Hero's Blade + legendary creatures (all FF-pool): the Blade attaches to each new legend that enters and keeps the attackers large."
+  ],
+  "strengths": [
+   "Every legend attacking turns the graveyard into a repeatable source of value",
+   "Almost every important creature is a legendary Assassin, so menace is automatic",
+   "Sacrifice engines draw cards and drain while Interceptor returns for {2}{B}",
+   "The pool offers cheap legends that curve out quickly"
+  ],
+  "weaknesses": [
+   "Recursion needs a legendary attacker, so removal of your small legends turns it off",
+   "Graveyard hate shuts off the recursion entirely",
+   "Interceptor's ability costs {2}{B} each turn, which competes with casting new spells",
+   "Few ways to protect legends from sweepers"
+  ],
+  "tips": [
+   "Curve out with Reno and Rude and Shadow so you have a legendary attacker on turn three",
+   "Sacrifice Interceptor after damage, never before, so the attack trigger and the sacrifice both work",
+   "Attack with a cheap legend first so Interceptor can return into the same combat",
+   "Hold Overkill or Deadly Dispute mana at instant speed to protect or recast"
+  ],
+  "power": 3
+ },
+ {
+  "name": "Jenova, Ancient Calamity",
+  "tagline": "Pump a creature each combat, then sacrifice the Mutant for a pile of cards.",
+  "archetype": "Counters sacrifice",
+  "overview": "Jenova, Ancient Calamity is a four-mana 1/5 whose combat-start trigger puts +1/+1 counters equal to Jenova's power on up to one other creature, which becomes a Mutant. Whenever a Mutant you control dies during your turn, you draw cards equal to its power. Jenova turns every counter doubler into a draw engine: a Mutant that has been pumped each turn is large enough that sacrificing it refills your hand.\n\nBecause Jenova's power is only 1, the deck leans on counter multipliers. Hardened Scales adds one and The Earth Crystal doubles the counters, so each combat adds 2 or 4 to the target. Maester Seymour, Tromell, Duskshell Crawler, Sphere Grid and Summon: Magus Sisters supply more counters, while Gyre Sage and Incubation Druid use the counters to make mana. Forgotten Ancient collects a counter for every spell and can hand them to your Mutant, and Nesting Grounds moves counters between creatures.\n\nThe finish is sacrificing a large Mutant on your own turn. Ahriman, Phantom Train, Diabolic Intent, Yawgmoth, High Market and Midgar all let you do it after Jenova's trigger, and Inspiring Call draws cards for each creature with counters while making them indestructible. Alternatively, the pumped creature simply attacks with trample from Sphere Grid or Duskshell Crawler, with Walking Ballista-like threats such as Gyre Sage growing along the way.\n\nJenova's 5 toughness makes it a good blocker, but you need to hold up a sacrifice outlet because the draw only works on your own turn.",
+  "synergies": [
+   "counters",
+   "aristocrats",
+   "graveyard"
+  ],
+  "keyFFCards": [
+   "Hardened Scales",
+   "Forgotten Ancient",
+   "The Earth Crystal",
+   "Gyre Sage",
+   "Maester Seymour",
+   "Incubation Druid",
+   "Sphere Grid",
+   "Inspiring Call",
+   "Duskshell Crawler",
+   "Tromell, Seymour's Butler",
+   "Nesting Grounds",
+   "Summon: Magus Sisters",
+   "High Market",
+   "Ahriman",
+   "Phantom Train",
+   "Diabolic Intent",
+   "Yawgmoth, Thran Physician"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Corpsejack Menace",
+    "why": "Doubles every counter Jenova puts on the Mutant, so a single combat trigger can leave a 4-5 power creature to sacrifice."
+   },
+   {
+    "card": "Branching Evolution",
+    "why": "Another counter doubler that stacks with Hardened Scales, taking Jenova's one counter to four or more."
+   },
+   {
+    "card": "Kami of Whispered Hopes",
+    "why": "Adds extra counters like Hardened Scales and taps for mana equal to its power, so it ramps while counters pile up."
+   },
+   {
+    "card": "Host of the Hereafter",
+    "why": "Enters with counters and recycles counters from dying creatures, making Mutants easier to feed to a sacrifice outlet."
+   },
+   {
+    "card": "Viscera Seer",
+    "why": "A free sacrifice outlet that lets you sacrifice the Mutant right after Jenova's trigger at no mana cost, drawing its full power."
+   },
+   {
+    "card": "Reliquary Tower",
+    "why": "Removes the maximum hand size, which matters when sacrificing a large Mutant draws several cards."
+   }
+  ],
+  "combos": [
+   "Jenova + Hardened Scales or The Earth Crystal (all FF-pool): her trigger puts extra counters, so a Mutant gets bigger every combat.",
+   "Jenova + Ahriman, Phantom Train, High Market or Diabolic Intent (all FF-pool): sacrifice a counter-laden Mutant on your own turn and draw cards equal to its power.",
+   "Jenova + Forgotten Ancient + Nesting Grounds (all FF-pool): collect counters on the Ancient, make it a Mutant and sacrifice or move counters.",
+   "Viscera Seer + Host of the Hereafter (needs outside cards): EDHREC's most common sacrifice combination in the Mutant shell."
+  ],
+  "strengths": [
+   "Turns counters into cards with a clear on-your-turn sacrifice plan",
+   "Many cheap counter doublers that scale Jenova's modest power",
+   "Ramp creatures such as Gyre Sage and Incubation Druid get stronger as counters grow",
+   "Jenova's 1/5 body blocks well and makes combat attacks safer"
+  ],
+  "weaknesses": [
+   "Jenova's power is 1 so the deck falls flat without doublers or Maester Seymour",
+   "The draw only works when the Mutant dies on your turn",
+   "You need a sacrifice outlet or you simply have a bigger creature",
+   "Counter-based plans are vulnerable to a single removal spell on the Mutant"
+  ],
+  "tips": [
+   "Use Jenova's trigger on a creature with sacrifice protection, then sacrifice it after damage",
+   "Play Hardened Scales or The Earth Crystal before Jenova so the first trigger is already large",
+   "Keep Inspiring Call for after combat to draw for every creature with counters and make them indestructible",
+   "Hold High Market or Ahriman mana up if the Mutant is about to be killed on your turn"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Judge Magister Gabranth",
+  "tagline": "A two-mana menace Knight that grows each time your creatures or artifacts die.",
+  "archetype": "Aristocrats counters",
+  "overview": "Judge Magister Gabranth is a two-mana 2/2 with menace that puts a +1/+1 counter on himself whenever another creature or artifact you control dies. That includes Treasure tokens, Clues and artifacts that sacrifice themselves, so every cheap sacrifice grows him. As a commander he lets Orzhov decks pursue a Voltron-like aristocrats plan: a big evasive attacker backed by sacrifice outlets.\n\nThe early game is cheap artifacts and fodder. Magitek Infantry, Wayfarer's Bauble, Mind Stone, Undercity Dire Rat and Pitiless Plunderer put bodies and Treasure on board, and any sacrifice triggers Gabranth. Deadly Dispute sacrifices a Treasure for two cards and a replacement, Vayne's Treachery doubles as removal, and Ahriman or Namazu Trader add outlets. G'raha Tia, Al Bhed Salvagers and Bastion of Remembrance draw and drain on those deaths, and The Masamune makes Gabranth's trigger happen twice when a creature dies.\n\nThe finish is a huge Gabranth with menace, protected by Squall, SeeD Mercenary's double strike when he attacks alone and Adeline or Dion for extra attackers. Sidequest: Hunt the Mark removes a blocker, Luminous Broodmoth recurs creatures, and drain effects from Salvagers and Bastion provide reach if he is blocked.\n\nGabranth is cheap, so he is easy to replace, but he is fragile in the early turns. Protect him with Swiftfoot Boots, Zack Fair or Summon: Knights of Round, and keep a second sacrifice outlet in case he is exiled.",
+  "synergies": [
+   "aristocrats",
+   "counters",
+   "tokens"
+  ],
+  "keyFFCards": [
+   "Deadly Dispute",
+   "Pitiless Plunderer",
+   "The Masamune",
+   "Undercity Dire Rat",
+   "Vayne's Treachery",
+   "Al Bhed Salvagers",
+   "G'raha Tia",
+   "Magitek Infantry",
+   "Squall, SeeD Mercenary",
+   "Bastion of Remembrance",
+   "Morbid Opportunist",
+   "Sephiroth, Fabled SOLDIER",
+   "Ahriman",
+   "Mind Stone",
+   "Wayfarer's Bauble",
+   "Skullclamp",
+   "Luminous Broodmoth",
+   "Adeline, Resplendent Cathar"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Teysa Karlov",
+    "why": "Doubles creature-death triggers, so Gabranth gets two counters whenever a creature dies and other death effects trigger twice."
+   },
+   {
+    "card": "Tarrian's Soulcleaver",
+    "why": "An Equipment that grows the equipped creature whenever another creature or Vehicle dies; stack it on Gabranth for a second source of counters."
+   },
+   {
+    "card": "Reassembling Skeleton",
+    "why": "A recurring sacrifice target that feeds Gabranth a counter every time it dies for a cheap price."
+   },
+   {
+    "card": "Academy Manufactor",
+    "why": "Makes a Clue, Food and Treasure for each one you would create; three artifacts to sacrifice per token event, each giving Gabranth a counter."
+   },
+   {
+    "card": "Village Rites",
+    "why": "A one-mana sacrifice outlet that draws cards and adds a counter, ideal for sacrificing fodder at instant speed."
+   },
+   {
+    "card": "Selfless Spirit",
+    "why": "Sacrifice for indestructible in response to a sweeper; the Spirit dies, giving Gabranth a counter, and the board survives."
+   }
+  ],
+  "combos": [
+   "Gabranth + The Masamune (all FF-pool): whenever a creature dies, Gabranth's trigger happens twice and grows by two.",
+   "Gabranth + Pitiless Plunderer + Deadly Dispute (all FF-pool): sacrifice a Treasure to Dispute, draw two, get another Treasure, and grow Gabranth.",
+   "Pitiless Plunderer + Ashnod's Altar + Reassembling Skeleton (needs outside cards): EDHREC's infinite mana and counters loop that grows Gabranth each time.",
+   "Gabranth + Teysa Karlov (needs outside card): doubles death triggers just like The Masamune does and stacks with it."
+  ],
+  "strengths": [
+   "Cheap to cast and quickly big with any sacrifice outlet",
+   "Artifacts count, so Treasure and mana rocks are free counters",
+   "Menace makes him hard to block even without evasion pieces",
+   "Orzhov offers drain triggers and board resilience"
+  ],
+  "weaknesses": [
+   "A 2/2 at the start of the game that dies to cheap removal",
+   "Needs a large amount of fodder to stay ahead",
+   "Counters are lost if he dies, so he can be punished by Swords-style removal",
+   "Counter-based damage is slower than a combo finish"
+  ],
+  "tips": [
+   "Play Gabranth after you have a Treasure or Bauble to sacrifice",
+   "Sacrifice Treasure at the end of combat, not before blocks, so he grows after damage",
+   "Equip The Masamune only when you can sacrifice several creatures in one turn",
+   "Keep Zack Fair or Swiftfoot Boots available to guard him from spot removal"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Kefka, Dancing Mad",
+  "tagline": "Seven mana for an indestructible attacker that casts your opponents' graveyards.",
+  "archetype": "Rakdos theft",
+  "overview": "Kefka, Dancing Mad is a seven-mana 6/6 that is indestructible during your turn. At the beginning of your end step he exiles a random card from each opponent's graveyard, and you may cast any number of those spells without paying their mana costs. Each player who owns a spell cast this way then loses life equal to its mana value. He is a late-game engine that turns opposing graveyards into a free source of spells and a drain.\n\nBecause he only works if graveyards are full, the deck builds around filling them. Hecteyes and Syphon Mind make opponents discard, Malboro discards and exiles cards from the top of their library, Snort wheels the whole table, and Locke, Treasure Hunter mills every player when he attacks. Dark Ritual, Talisman of Indulgence, Sol Ring and Arcane Signet get Kefka down a turn early, while Reanimate and Rise of the Dark Realms turn cards that are already in graveyards into your own threats.\n\nOnce Kefka lands, the end step becomes a one-card engine each turn and the life loss is real damage. Gogo, Mysterious Mime can copy him at the beginning of combat to create a second end-step trigger. Espers to Magicite exiles an opponent's graveyard and copies a creature from it, Syr Konrad pings for every creature that hits a graveyard, and Sepulchral Primordial steals a creature at once.\n\nWith no cards in graveyards, Kefka does little, so keep a discard or mill plan ready. He also has no protection on the opponent's turn, so removal after combat is the main threat.",
+  "synergies": [
+   "graveyard",
+   "draw-punish",
+   "control"
+  ],
+  "keyFFCards": [
+   "Locke, Treasure Hunter",
+   "Gogo, Mysterious Mime",
+   "Syphon Mind",
+   "Hecteyes",
+   "Malboro",
+   "Snort",
+   "Laughing Mad",
+   "Big Score",
+   "Reanimate",
+   "Espers to Magicite",
+   "Sepulchral Primordial",
+   "Rise of the Dark Realms",
+   "Syr Konrad, the Grim",
+   "Kuja, Genome Sorcerer",
+   "Strago and Relm",
+   "Triple Triad",
+   "Dark Ritual",
+   "Bedevil"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Mindcrank",
+    "why": "Whenever an opponent loses life from Kefka's cast spells, they mill that many cards, refilling their graveyard so the next end step has more targets."
+   },
+   {
+    "card": "Breach the Multiverse",
+    "why": "Mills ten from each player's library and returns a creature or planeswalker from each graveyard, which feeds both Kefka's targets and the reanimation plan."
+   },
+   {
+    "card": "Magus of the Wheel",
+    "why": "Wheels every hand into the graveyards, immediately giving Kefka a full set of opposing targets."
+   },
+   {
+    "card": "Dark Deal",
+    "why": "Makes every player discard their hand, and Kefka gets a graveyard full of free spells."
+   },
+   {
+    "card": "Gonti, Night Minister",
+    "why": "Steals a spell from the top of an opponent's library when it enters, adding card advantage on a cheap body before Kefka arrives."
+   },
+   {
+    "card": "Prosper, Tome-Bound",
+    "why": "Exiles cards each turn and makes Treasure to help ramp to Kefka's seven mana."
+   }
+  ],
+  "combos": [
+   "Kefka + Gogo, Mysterious Mime (all FF-pool): Gogo becomes a copy of Kefka until end of turn, so you get a second end-step trigger.",
+   "Kefka + Locke, Treasure Hunter (all FF-pool): Locke's attack mills every player, filling the opponents' graveyards for Kefka's end step.",
+   "Kefka + Syr Konrad (all FF-pool): every creature card exiled from a graveyard pings, and creature spells cast free can kill with Konrad triggers.",
+   "Kefka + Mindcrank (needs outside card): Kefka's life loss mills the same player, refilling their graveyard so the loop continues."
+  ],
+  "strengths": [
+   "Casting opponents' best cards for free each turn is a huge swing",
+   "Indestructible on your turn makes combat safe and is hard to block",
+   "A full set of discard, wheel and mill effects in Black and Red",
+   "Direct life loss adds reach through the table"
+  ],
+  "weaknesses": [
+   "Seven mana is expensive and Kefka does nothing if graveyards are empty",
+   "The exiled card is random, so results vary a lot",
+   "He is vulnerable to removal and exile on the opponent's turn",
+   "Graveyard decks such as reanimator or self-mill hate being stolen from, but exile effects shut him off"
+  ],
+  "tips": [
+   "Fill opponents' graveyards before Kefka lands so his first end step has targets",
+   "Use Reanimate on a big creature before you cast Kefka so you have a body to protect him",
+   "Cast low-cost spells first so the free casts fit your plan",
+   "Let Gogo copy Kefka at beginning of combat to double his end-step value"
+  ],
+  "power": 4
  }
 ]

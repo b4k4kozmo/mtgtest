@@ -1,0 +1,956 @@
+[
+ {
+  "name": "Edgar, King of Figaro",
+  "tagline": "Six mana, a card per artifact, and a coin that never lands tails.",
+  "archetype": "Artifact value",
+  "overview": "Edgar, King of Figaro is a 4/5 for {4}{U}{U} whose enter-the-battlefield trigger draws a card for each artifact you control. His second ability, Two-Headed Coin, makes the first coin flip each turn come up heads and win. The first half is a huge refill in the right shell. The second half is a quirky bonus that really only matters with The Gold Saucer, the one coin-flipper in the pool.\n\nThe game plan is to flood the board with cheap artifacts and only then cast Edgar. Turn one Sol Ring or Wayfarer's Bauble, turn two Mind Stone, Thought Vessel, Arcane Signet or Everflowing Chalice, and turn four Urza, Lord High Artificer, who makes a Construct token and taps artifacts for {U} so Edgar can land a turn early. Rook Turret, Smuggler's Copter, Solemn Simulacrum and PuPu UFO pad the artifact count while filtering your hand. With seven or eight artifacts out, Edgar replaces most of your hand.\n\nThe real engine is reusing that trigger. Y'shtola Rhul exiles and returns a creature at your end step and then gives you a second end step, so Edgar (or Urza) triggers twice every turn cycle. Relm's Sketching can copy an artifact or Edgar himself, and a token Edgar draws before the legend rule removes one of them. Outside the pool, Displacer Kitten and Mystic Forge lines turn this into a combo deck.\n\nThe finish is usually Walking Ballista pumped with spare mana, Laboratory Maniac when you have drawn out your library, or a huge Construct. Against interaction, An Offer You Can't Refuse and Force of Negation protect the setup, and cheap artifacts mean one sweeper rarely ends the game.",
+  "synergies": [
+   "artifacts",
+   "draw",
+   "blink"
+  ],
+  "keyFFCards": [
+   "Urza, Lord High Artificer",
+   "The Gold Saucer",
+   "Y'shtola Rhul",
+   "Relm's Sketching",
+   "Everflowing Chalice",
+   "Mind Stone",
+   "Thought Vessel",
+   "Arcane Signet",
+   "Sol Ring",
+   "Rook Turret",
+   "Solemn Simulacrum",
+   "Walking Ballista",
+   "PuPu UFO",
+   "Smuggler's Copter",
+   "Skullclamp",
+   "Commander's Sphere",
+   "Laboratory Maniac",
+   "An Offer You Can't Refuse"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Displacer Kitten",
+    "why": "Every noncreature spell you cast blinks Edgar, drawing a card per artifact each time, and it pairs with a deck of cheap artifacts."
+   },
+   {
+    "card": "Etherium Sculptor",
+    "why": "Makes your artifact spells cheaper so you can drop three or four per turn before Edgar's draw."
+   },
+   {
+    "card": "Foundry Inspector",
+    "why": "Another cost reducer that lets a cheap artifact chain set up a bigger Edgar trigger."
+   },
+   {
+    "card": "Mystic Forge",
+    "why": "Plays artifacts off the top of the library and, with Sculptor or Inspector, turns into an infinite artifact engine that Edgar then cashes in."
+   },
+   {
+    "card": "Sai, Master Thopterist",
+    "why": "Every artifact cast makes a 1/1 Thopter, which is another artifact for Edgar to count."
+   },
+   {
+    "card": "Seat of the Synod",
+    "why": "An artifact land: it counts as an artifact for Edgar and a land drop at once."
+   },
+   {
+    "card": "Conjurer's Closet",
+    "why": "Blinks Edgar every end step for repeatable draws, the clean outside equivalent of Y'shtola Rhul."
+   },
+   {
+    "card": "Sensei's Divining Top",
+    "why": "Smooths draws and combos with Mystic Forge into the engine EDHREC lists for this deck."
+   }
+  ],
+  "combos": [
+   "Edgar + Y'shtola Rhul (all FF-pool): at your end step Y'shtola blinks Edgar, then gives an extra end step and blinks him again, so he draws for your artifacts twice a turn.",
+   "Edgar + The Gold Saucer (all FF-pool): your first coin flip each turn wins, so {2},{T} makes a guaranteed Treasure every turn, feeding artifacts and then the Saucer's own sacrifice-two-artifacts draw.",
+   "Edgar + Relm's Sketching (all FF-pool): copy Edgar for a second draw trigger; keep either one when the legend rule applies, or copy Urza for another Construct instead.",
+   "Edgar + Displacer Kitten (needs outside card Displacer Kitten): cast any noncreature artifact or spell, blink Edgar, draw again.",
+   "Mystic Forge + Etherium Sculptor + Sensei's Divining Top (needs outside cards): EDHREC's infinite artifact loop that Edgar pays off with a massive draw."
+  ],
+  "strengths": [
+   "Draws a very large number of cards once your cheap artifacts are out",
+   "Y'shtola Rhul and Relm's Sketching give repeatable ETB draws inside the pool",
+   "A 4/5 body that survives most early damage and blockers",
+   "The Gold Saucer plus Two-Headed Coin turns your coin flip into a reliable Treasure engine"
+  ],
+  "weaknesses": [
+   "Six mana is slow if you do not have mana rocks or Urza",
+   "The ETB draw is a one-shot unless you find blink",
+   "Mono-blue has few ways to remove problem permanents",
+   "Artifact-heavy boards are fragile to artifact removal and sweepers"
+  ],
+  "tips": [
+   "Cast Edgar last: develop three or four artifacts first, since every artifact adds a card",
+   "Play Urza before Edgar so artifacts also pay for Edgar and the Construct token grows",
+   "Hold Y'shtola Rhul for the turn you cast Edgar, so the end-step blink gets two extra draws",
+   "Keep An Offer You Can't Refuse mana up on opposing turns so you can counter a sweeper or removal spell aimed at your artifacts"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Estinien Varlineau",
+  "tagline": "A noncreature-spell Dragoon that draws cards whenever a Dragon connects.",
+  "archetype": "Dragon voltron",
+  "overview": "Estinien Varlineau is a {2}{W}{B} 3/3 who rewards two things at once: casting noncreature spells and connecting with Dragons. Each noncreature spell gives him a +1/+1 counter and flying until end of turn. In your second main phase you draw X cards and lose X life, where X is the number of opponents dealt combat damage by Estinien or any Dragon that turn. In a four-player pod, one clean attack can be a three-card refill.\n\nThe game plan is to keep cheap interaction flowing while building a Dragon squad. Early on Swords to Plowshares, Path to Exile, Vindicate, Mortify and Night's Whisper each grow Estinien and clear blockers. By turns four and five you add Dragons: Sunscorch Regent, Zenos yae Galvus (who flips into the flying Dragon Shinryu), Dion, Bahamut's Dominant (who flips into the Dragon Saga Bahamut) and Sidequest: Hunt the Mark (Yiazmat). Eye of Nidhogg turns any creature into a 4/2 flying deathtouch Dragon, even an opponent's, and since it is goaded it must attack another player and you still draw for it.\n\nThe deck wins through flying damage spread across the table. Estinien grows every turn, Sunscorch Regent grows whenever opponents cast spells, and Summon: Bahamut, if you ever cast the nine-drop, destroys two permanents, draws two and finishes with a huge drain. Crux of Fate is your one-sided sweeper: choose the non-Dragon mode and your Dragons survive.\n\nRestoration Magic, Ultimate Magic: Holy and Swiftfoot Boots protect Estinien from removal. Playing him as a Dragon voltron shell does lose some value if you have too few Dragons in this pool, so lean on cheap interaction as a second engine.",
+  "synergies": [
+   "dragons",
+   "voltron",
+   "flying",
+   "removal"
+  ],
+  "keyFFCards": [
+   "Sunscorch Regent",
+   "Eye of Nidhogg",
+   "Crux of Fate",
+   "Zenos yae Galvus",
+   "Dion, Bahamut's Dominant",
+   "Summon: Bahamut",
+   "Sidequest: Hunt the Mark",
+   "Ardbert, Warrior of Darkness",
+   "Vindicate",
+   "Mortify",
+   "Swords to Plowshares",
+   "Night's Whisper",
+   "Legions to Ashes",
+   "Swiftfoot Boots",
+   "Restoration Magic",
+   "Ultimate Magic: Holy",
+   "Lingering Souls"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Shadrix Silverquill",
+    "why": "A flying Dragon that connects every turn, so it is another source of the 'Dragon dealt combat damage' draw trigger each second main phase."
+   },
+   {
+    "card": "Junji, the Midnight Sky",
+    "why": "A 5/5 flying Dragon that is also a strong value body when it dies; it brings a second Dragon attacker to turn on the draw clause."
+   },
+   {
+    "card": "Scavenger Regent",
+    "why": "Another flying Dragon body that fits the Dragon half of Estinien's second-main-phase trigger."
+   },
+   {
+    "card": "Dragonstorm Globe",
+    "why": "Mana rock that makes every Dragon you play larger, helping Sunscorch Regent and Zenos's back face connect through blockers."
+   },
+   {
+    "card": "Ao, the Dawn Sky",
+    "why": "A flying vigilance Dragon that keeps a defender back while still dealing combat damage for the draw trigger."
+   },
+   {
+    "card": "Sanguine Bond",
+    "why": "The life Estinien makes you lose drains one opponent for the same amount, with Exquisite Blood the loop is infinite."
+   },
+   {
+    "card": "Exquisite Blood",
+    "why": "Pairs with Estinien's life loss: opponents losing life makes you gain that much, which sets up the Sanguine Bond kill."
+   }
+  ],
+  "combos": [
+   "Estinien + Eye of Nidhogg (all FF-pool): enchant an opponent's creature; it becomes a goaded flying Dragon that must attack a different player, and any opponent it damages counts for your X draw.",
+   "Crux of Fate + Dragons (all FF-pool): choose destroy all non-Dragon creatures, keeping Sunscorch Regent, Shinryu and your other Dragons while Estinien survives only if he is not the target of the sweep, so prepare Restoration Magic.",
+   "Sanguine Bond + Exquisite Blood (needs outside cards): EDHREC's top Estinien combo; each life loss from his draw trigger feeds the loop.",
+   "Estinien + Swords to Plowshares / Path to Exile (all FF-pool): clear a blocker, grow Estinien with the noncreature trigger, and attack with flying that turn."
+  ],
+  "strengths": [
+   "Cheap noncreature spells all double as Estinien growth and flying enablers",
+   "Draws multiple cards at once in multiplayer pods whenever a Dragon connects",
+   "Eye of Nidhogg lets you make any creature, including an opponent's, a Dragon",
+   "Crux of Fate gives a one-sided sweeper"
+  ],
+  "weaknesses": [
+   "Few real Dragons in the FF-only pool, so the draw clause is often just Estinien himself",
+   "Estinien is not a Dragon himself, so removal on Dragons also hurts",
+   "Life loss from the draw clause adds up, especially against aggro",
+   "A 3/3 for four is easy to remove before he grows"
+  ],
+  "tips": [
+   "Cast cheap noncreature spells in your first main phase so Estinien has flying and extra counters when he attacks",
+   "Keep Restoration Magic or Swiftfoot Boots ready to protect your commander",
+   "Use Eye of Nidhogg on the player with the weakest board so the goaded Dragon attacks a safe target",
+   "Watch your life total: the second-main-phase draw is mandatory when you connect"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Firion, Wild Rose Warrior",
+  "tagline": "Every Equipment you cast gets a discounted one-turn copy, and haste for the team.",
+  "archetype": "Equipment aggro",
+  "overview": "Firion, Wild Rose Warrior is a three-mana 3/3 for {2}{R} built for the equipment-heavy corner of the Final Fantasy pool. Equipped creatures you control have haste, so anything you gear up can attack right away. His real value is the second ability: whenever a nontoken Equipment enters under your control, you make a token copy with equip abilities costing {2} less, sacrificed at the next upkeep. That copy still triggers enters-the-battlefield text, so Lion Heart deals 2 damage twice, and every Job select Equipment makes a second Hero token to carry it.\n\nThe game plan is a cheap curve of Equipment on turns one to three: Coral Sword, Skullclamp or Swiftfoot Boots, then Freya Crescent as a one-mana creature that taps for {R} only for Equipment spells and equip costs, and Raubahn, Bull of Ala Mhigo who moves Equipment onto an attacker for free. Samurai's Katana, Red Mage's Rapier, Warrior's Sword and Monk's Fist each give a body plus a doubled Hero token. By turn five Gilgamesh, Master-at-Arms or Godo, Bandit Warlord put extra Equipment straight onto the battlefield, and Firion copies each one, so a single Gilgamesh attack can create a huge stack of gear.\n\nThe deck closes with big attackers. Buster Sword and Genji Glove (double strike and an extra combat phase) turn one creature into a lethal threat, Colossus Hammer on an Armory Automaton attaches for free and makes a 12/12 with haste, and Barret Wallace plus Judgment Bolt convert equipped creatures into direct damage.\n\nAgainst removal, Lightning Greaves, Swiftfoot Boots and Champion's Helm protect your key attacker, and Equipment staying on board means the plan survives losing creatures.",
+  "synergies": [
+   "equipment",
+   "aggro",
+   "voltron",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "Gilgamesh, Master-at-Arms",
+   "Godo, Bandit Warlord",
+   "Freya Crescent",
+   "Raubahn, Bull of Ala Mhigo",
+   "Armory Automaton",
+   "Samurai's Katana",
+   "Red Mage's Rapier",
+   "Warrior's Sword",
+   "Buster Sword",
+   "Genji Glove",
+   "Lion Heart",
+   "Colossus Hammer",
+   "Mask of Memory",
+   "Barret Wallace",
+   "Skullclamp",
+   "Lightning Greaves",
+   "Judgment Bolt",
+   "Sword of the Animist"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Nettlecyst",
+    "why": "A living-weapon Equipment that grows with artifacts and enchantments, and Firion's token copy makes a second Germ-carrying copy."
+   },
+   {
+    "card": "Valduk, Keeper of the Flame",
+    "why": "Makes hasty Elemental tokens for each Equipment attached to him, so Armory Automaton and Raubahn attachments pay off fast."
+   },
+   {
+    "card": "Foundry Inspector",
+    "why": "Artifact cost reduction lets you cast several Equipment a turn and trigger Firion each time."
+   },
+   {
+    "card": "Sword of Feast and Famine",
+    "why": "A colour-matched Equipment for Firion's best attacker that adds protection from black and green and untaps your lands."
+   },
+   {
+    "card": "Aggravated Assault",
+    "why": "Extra combats with cheap equip costs and Genji Glove let one creature hit many times; EDHREC's top combo with Firion's shell."
+   },
+   {
+    "card": "Helm of the Host",
+    "why": "Tutored by Godo, it copies your equipped creature every combat while Firion's copy discount keeps equip cheap."
+   }
+  ],
+  "combos": [
+   "Firion + Gilgamesh, Master-at-Arms (all FF-pool): Gilgamesh puts Equipment onto the battlefield on entering and on each attack, and Firion copies every nontoken one for discounted equips.",
+   "Firion + Lion Heart (all FF-pool): the token copy's enters trigger deals another 2 damage for 4 total.",
+   "Godo, Bandit Warlord + Helm of the Host (needs outside card Helm of the Host): Godo tutors Helm; Helm copies Godo every combat, and each copy tutors more Equipment.",
+   "Armory Automaton + Colossus Hammer (all FF-pool): the Automaton attaches the Hammer for free on entering or attacking, so a haste (via Firion) 12/12 attacks without paying equip {8}.",
+   "Genji Glove + Buster Sword (all FF-pool): double strike and an extra combat phase on a 3/3-plus body, drawing and casting free spells each hit."
+  ],
+  "strengths": [
+   "Equipment copies are discounted and trigger enters effects",
+   "Haste on any equipped creature means gear plus creature attacks immediately",
+   "Large pool of cheap, colorless Equipment that fit any red deck",
+   "Gilgamesh and Godo find Equipment automatically, so late-game draws still count"
+  ],
+  "weaknesses": [
+   "Token copies vanish at the next upkeep so they are tempo, not permanent gear",
+   "Creature-light draws leave Equipment with nothing to carry it",
+   "Mono-red has little card draw outside Mask of Memory and Skullclamp",
+   "Artifact removal and Wipes wreck the board"
+  ],
+  "tips": [
+   "Cast Equipment while Firion is on the battlefield, not before, so every one gets a copy",
+   "Use Job select Equipment first: the extra Hero tokens become equip targets for the discounted copies",
+   "Sequence Freya Crescent early; her mana pays for both casting and equipping",
+   "Keep Lightning Greaves or Swiftfoot Boots for your best attacker rather than Firion"
+  ],
+  "power": 6
+ },
+ {
+  "name": "G'raha Tia, Scion Reborn",
+  "tagline": "Pay life for noncreature spells and turn them into growing Hero tokens.",
+  "archetype": "Esper noncreature tokens",
+  "overview": "G'raha Tia, Scion Reborn is a three-mana Esper 2/3 with lifelink. His Throw Wide the Gates ability lets you pay life equal to a noncreature spell's mana value, once each turn, to create a 1/1 colorless Hero token with that many +1/+1 counters. A three-drop spell for three life becomes a 4/4 Hero for free on top of the spell's own effect. Because G'raha has lifelink, the life you pay mostly comes back as he attacks or as you drain.\n\nThe deck wants a stream of noncreature spells that are worth casting on their own. Job select Equipment is the best: Astrologian's Planisphere, Black Mage's Rod, Reaper's Scythe, Ninja's Blades, Dancer's Chakrams and Blue Mage's Cane each make their own 1/1 Hero when they enter, and G'raha's trigger adds a second, counter-heavy Hero. Champions from Beyond puts X more Heroes on the table and then rewards you for attacking with four creatures (scry 2 and draw) or eight (+4/+4). Void Rend and Lingering Souls fit the same curve, and Hildibrand Manderville gives every token +1/+1.\n\nLife payment is a resource, so the plan leans on lifegain and drain: The Wind Crystal doubles your life gain, Papalymo Totolymo and Y'shtola, Night's Blessed ping opponents whenever you cast noncreature spells, and Exsanguinate refills your life total and kills.\n\nThe finish is a wide board of Heroes. Cast Akroma's Will with your commander for flying, double strike, lifelink, and protection from every color, or use Champions from Beyond's Full Party to alpha strike. Authority of the Consuls keeps opposing blockers tapped, and Void Rend answers anything while remaining uncounterable.",
+  "synergies": [
+   "tokens",
+   "counters",
+   "lifegain",
+   "equipment"
+  ],
+  "keyFFCards": [
+   "Champions from Beyond",
+   "Astrologian's Planisphere",
+   "Black Mage's Rod",
+   "Reaper's Scythe",
+   "Ninja's Blades",
+   "Dancer's Chakrams",
+   "Blue Mage's Cane",
+   "Machinist's Arsenal",
+   "Y'shtola, Night's Blessed",
+   "Papalymo Totolymo",
+   "Hildibrand Manderville",
+   "Exsanguinate",
+   "The Wind Crystal",
+   "Akroma's Will",
+   "Void Rend",
+   "Lingering Souls",
+   "Authority of the Consuls",
+   "Dig Through Time"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Elspeth, Storm Slayer",
+    "why": "Doubles the tokens you make, so every Hero from G'raha or a Job select Equipment arrives in pairs."
+   },
+   {
+    "card": "Intangible Virtue",
+    "why": "Gives creature tokens +1/+1 and vigilance, making the Hero army bigger and letting it attack and still defend."
+   },
+   {
+    "card": "Whip of Erebos",
+    "why": "Lifelink for your whole Hero team offsets the life G'raha makes you pay, and it can reanimate a fallen Hero's source creature."
+   },
+   {
+    "card": "Caretaker's Talent",
+    "why": "Draws cards whenever tokens enter, rewarding the steady stream of Heroes from every noncreature spell."
+   },
+   {
+    "card": "Vault of the Archangel",
+    "why": "Gives your team deathtouch and lifelink at instant speed, turning a wide board of Heroes into a lifegain engine."
+   },
+   {
+    "card": "Sanguine Bond",
+    "why": "Every point of life your lifelink Heroes gain also drains an opponent; with Exquisite Blood it becomes an infinite loop."
+   },
+   {
+    "card": "Soul Warden",
+    "why": "Cheap lifegain that offsets G'raha's payments every time a creature enters, including each Hero token."
+   }
+  ],
+  "combos": [
+   "Sanguine Bond + Exquisite Blood (needs outside cards): EDHREC's top G'raha combo, the classic infinite drain, easy to protect in Esper.",
+   "G'raha + Champions from Beyond (all FF-pool): pay life for the X spell so the Heroes are big; with four creatures attacking you scry and draw, with eight they get +4/+4.",
+   "G'raha + Job select Equipment (all FF-pool): the Equipment spell makes its own Hero, and G'raha's trigger adds another with counters equal to its mana value.",
+   "Akroma's Will + Hero tokens (all FF-pool): a single instant-speed turn gives flying, double strike and lifelink to your whole token army."
+  ],
+  "strengths": [
+   "Every noncreature spell can become an extra counter-heavy body",
+   "Lifelink recoups the life paid, and drain effects top you back up",
+   "Job select Equipment doubles the number of bodies in one card",
+   "Esper gives access to removal, counters and card draw alongside the token plan"
+  ],
+  "weaknesses": [
+   "Paying life is risky against aggressive tables",
+   "Hero tokens are colorless 1/1 bodies if you cannot afford the life",
+   "Wide boards are vulnerable to sweepers and Crux-style effects",
+   "G'raha himself is a 2/3 and dies to cheap removal"
+  ],
+  "tips": [
+   "Trigger G'raha on your highest-mana-value noncreature spell each turn, since it is once per turn",
+   "The payment is optional: skip the trigger when you are under pressure rather than paying life you cannot spare",
+   "Cast Champions from Beyond with a large X late to guarantee four or more attackers",
+   "Hold Akroma's Will for the turn you alpha strike, with your commander on board for both modes"
+  ],
+  "power": 5
+ },
+ {
+  "name": "General Leo Cristophe",
+  "tagline": "Reanimate a cheap creature, then grow into a huge Soldier on a wide board.",
+  "archetype": "Soldier recursion",
+  "overview": "General Leo Cristophe is a five-mana white 2/2 whose entire value is in his enters trigger: return a creature card with mana value 3 or less from your graveyard to the battlefield, then put a +1/+1 counter on Leo for each creature you control. In a wide board that makes a huge body, and in a deck full of enters-the-battlefield creatures it doubles as a value engine. He is never a high-powered commander, but he is a straightforward Mono-White recursion plan that is cheap to run.\n\nThe game plan starts with a graveyard of cheap creatures and a board of small bodies. Millikin and Skullclamp fill it: Millikin mills into mana, and Skullclamp turns a Dwarven Castle Guard or Hero token into two cards. Ranger-Captain of Eos, Wall of Omens, Elena, Turk Recruit and Tataru Taru all do something when they enter, so Leo reanimating them is a second use. Adeline, Resplendent Cathar makes an attacking Human every turn and counts every creature, while SOLDIER Military Program adds a Soldier at each combat so Leo's counters get bigger.\n\nSun Titan is the best companion: it reanimates a permanent with mana value 3 or less whenever it enters or attacks, which means it returns Skullclamp, Millikin or the creature Leo needs. Palace Jailer takes the monarch and removes a blocker, and Loran of the Third Path answers a problem artifact or enchantment.\n\nThe finish is a Leo bigger than anything on the table backed by a wide board of Soldiers. Akroma's Will gives flying, double strike and lifelink to the whole team, and Austere Command or Collective Effort are available when you need to reset or break a stalled game. Bastion Protector and Restoration Magic keep Leo alive.",
+  "synergies": [
+   "soldiers",
+   "graveyard",
+   "counters",
+   "tokens"
+  ],
+  "keyFFCards": [
+   "Ranger-Captain of Eos",
+   "Sun Titan",
+   "Adeline, Resplendent Cathar",
+   "Skullclamp",
+   "Millikin",
+   "Wall of Omens",
+   "Palace Jailer",
+   "Dwarven Castle Guard",
+   "Elena, Turk Recruit",
+   "SOLDIER Military Program",
+   "Loran of the Third Path",
+   "Tataru Taru",
+   "Bastion Protector",
+   "Heidegger, Shinra Executive",
+   "Akroma's Will",
+   "Austere Command",
+   "Summoner's Sending"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Panharmonicon",
+    "why": "Doubles Leo's enters trigger and every other creature ETB, so Leo reanimates two creatures and gets counters twice."
+   },
+   {
+    "card": "Ephemerate",
+    "why": "Blinks Leo for a second reanimation and counter trigger, and rebounds for a third."
+   },
+   {
+    "card": "Mentor of the Meek",
+    "why": "Draws cards as your small ETB creatures, tokens and Leo-returned bodies enter."
+   },
+   {
+    "card": "Teleportation Circle",
+    "why": "Blinks Leo or another ETB creature at every end step so the reanimation engine runs every turn."
+   },
+   {
+    "card": "Cathar Commando",
+    "why": "A flash creature with mana value 3 that is a perfect reanimation target and also destroys an artifact or enchantment."
+   },
+   {
+    "card": "Ashnod's Altar",
+    "why": "Sacrifice the creatures Leo returns for mana and keep reusing them on later Leo or Sun Titan triggers."
+   },
+   {
+    "card": "Fiend Hunter",
+    "why": "A reusable removal body Leo can reanimate; with an altar it becomes the EDHREC combo with Sun Titan."
+   }
+  ],
+  "combos": [
+   "Sun Titan + Fiend Hunter + Ashnod's Altar (needs outside cards): EDHREC's staple loop; Titan returns Fiend Hunter, you sacrifice it to the Altar and repeat.",
+   "Leo + Panharmonicon (needs outside card Panharmonicon): two reanimations and two counter triggers for one cast.",
+   "Skullclamp + Dwarven Castle Guard (all FF-pool): clamp the 2/1; it dies, you draw two, and a Hero token replaces it to be clamped next, a repeatable card engine.",
+   "Sun Titan + Skullclamp (all FF-pool): Titan returns Skullclamp or the best cheap creature every attack for value."
+  ],
+  "strengths": [
+   "Ability to reuse cheap creature ETBs from the graveyard",
+   "Leo scales massively on a wide board",
+   "Mono-White has efficient sweepers and strong equipment support",
+   "Cheap card draw from Wall of Omens, Skullclamp and Tataru Taru"
+  ],
+  "weaknesses": [
+   "A five-mana 2/2 dies to everything before the counters come",
+   "Reanimation needs creatures in the graveyard with mana value 3 or less",
+   "White has little card advantage outside this plan",
+   "Few evasive threats, so closing relies on going wide"
+  ],
+  "tips": [
+   "Mill or discard a good cheap target before casting Leo",
+   "Cast him after Adeline or tokens so the counter count is large",
+   "Keep Palace Jailer or Ranger-Captain in the graveyard for value, not in hand",
+   "Hold Restoration Magic for the turn Leo comes down to dodge removal"
+  ],
+  "power": 3
+ },
+ {
+  "name": "Inalla, Archmage Ritualist",
+  "tagline": "Copy every Wizard for {1}, then tap five of them to drain 7.",
+  "archetype": "Wizards combo",
+  "overview": "Inalla, Archmage Ritualist is a five-mana Grixis 4/5 whose Eminence works from the command zone or the battlefield: whenever another nontoken Wizard enters, you may pay {1} to make a hasty token copy that is exiled at the next end step. The copy triggers every enters-the-battlefield effect again. Her second ability, tap five untapped Wizards, makes a target player lose 7 life. It is a cost, not a {T} ability, so summoning-sick Wizards, including 0/1 tokens, can pay it.\n\nThe game plan is to make as many cheap Wizards as possible, then use Inalla's copies to snowball. Black Mage tokens are the engine: Mysidian Elder, Kuja, Genome Sorcerer, Queen Brahne, Cornered by Black Mages, Circle of Power, Transpose and Lindblum's Mage Siege each create 0/1 Wizard tokens that ping opponents whenever you cast a noncreature spell. Copy Mysidian Elder with Inalla and the token copy's enters trigger makes another permanent Wizard. Black Waltz No. 3, Kefka, Court Mage, Vivi Ornitier and Black Mage's Rod punish every noncreature spell you cast.\n\nThe copies also double Wizard enters triggers. Venser, Shaper Savant bounces twice, Snapcaster Mage and Quistis Trepe replay spells twice, and Archmage Emeritus draws as you chain spells. Kefka's each-player-discard and Kuja's end-step token count add pressure.\n\nThe finish is simple arithmetic: five Wizards for seven life loss each activation, four activations kills a full pod from 28. Dark Confidant, Snapcaster Mage, Venser and Transpose all count as Wizards. Counterspell and Force of Negation protect the setup, and the deck can win without Inalla ever leaving the command zone.",
+  "synergies": [
+   "wizards",
+   "copy",
+   "blink",
+   "spellslinger"
+  ],
+  "keyFFCards": [
+   "Mysidian Elder",
+   "Kuja, Genome Sorcerer",
+   "Queen Brahne",
+   "Black Waltz No. 3",
+   "Kefka, Court Mage",
+   "Vivi Ornitier",
+   "Venser, Shaper Savant",
+   "Snapcaster Mage",
+   "Quistis Trepe",
+   "Archmage Emeritus",
+   "Circle of Power",
+   "Cornered by Black Mages",
+   "Transpose",
+   "Lindblum, Industrial Regency",
+   "Black Mage's Rod",
+   "Tellah, Great Sage",
+   "Hermes, Overseer of Elpis"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Bloodline Necromancer",
+    "why": "A Vampire Wizard whose enters trigger returns a Vampire or Wizard from the graveyard; Inalla copies it for a second return, and it is the heart of the infinite-Wizard combos."
+   },
+   {
+    "card": "Naban, Dean of Iteration",
+    "why": "Makes Wizard enters triggers happen an extra time, so every Inalla copy triggers twice on top of the copy."
+   },
+   {
+    "card": "Harmonic Prodigy",
+    "why": "Gives triggered abilities of Wizards an extra trigger, stacking with Eminence copies for huge value."
+   },
+   {
+    "card": "Dualcaster Mage",
+    "why": "A Wizard with flash whose ETB copies a spell; with Ghostly Flicker it is EDHREC's most common Inalla combo."
+   },
+   {
+    "card": "Archaeomancer",
+    "why": "A Wizard that returns an instant or sorcery when it enters, doubled by Inalla's copy."
+   },
+   {
+    "card": "Riptide Laboratory",
+    "why": "Returns a Wizard to hand so you can recast it and pay {1} for another copy and enters trigger."
+   },
+   {
+    "card": "Ghostly Flicker",
+    "why": "Blinks two Wizards at once; each re-entry gives you an extra Eminence copy."
+   }
+  ],
+  "combos": [
+   "Inalla + Mysidian Elder (all FF-pool): pay {1} to copy the Elder, and the token copy creates another 0/1 Wizard that stays after the copy is exiled.",
+   "Inalla + Venser, Shaper Savant (all FF-pool): the copy bounces a second spell or permanent when Venser enters.",
+   "Dualcaster Mage + Ghostly Flicker (needs outside cards): EDHREC's top Inalla combo, an infinite loop of hasty Wizard copies.",
+   "Inalla + Bloodline Necromancer + Ruthless Technomancer (needs outside cards): the EDHREC infinite combo, creating unlimited Wizard tokens.",
+   "Tap five Wizards (all FF-pool): Mysidian Elder, Queen Brahne, Kuja and Circle of Power can find the five bodies; each activation drains 7."
+  ],
+  "strengths": [
+   "Eminence from the command zone means Inalla's value survives removal",
+   "0/1 Wizard tokens are cheap enough to pay the tap-five cost",
+   "Blue-black-red gives access to counters, draw, removal and burn",
+   "Many Wizard enters triggers are individually strong"
+  ],
+  "weaknesses": [
+   "Needs five Wizards, and tokens die to sweepers",
+   "Pay-{1} copies are tempo only and the copy is exiled at end of turn",
+   "Legendary Wizards copied hit the legend rule so only the enters trigger is gained",
+   "Many pieces are low-impact bodies"
+  ],
+  "tips": [
+   "Play cheap Wizards in the same turn you plan the drain so they are untapped",
+   "Keep {1} up every time a Wizard enters; the copy is cheap",
+   "Hold Counterspell or Force of Negation for the turn you start tapping Wizards",
+   "Prioritise Mysidian Elder and Queen Brahne for repeat token creation"
+  ],
+  "power": 6
+ },
+ {
+  "name": "Jecht, Reluctant Guardian // Braska's Final Aeon",
+  "tagline": "Connect once to flip into a saga that strips hands, then sweeps two creatures.",
+  "archetype": "Discard control",
+  "overview": "Jecht, Reluctant Guardian is a four-mana Mono-Black 4/3 with menace. When he deals combat damage to a player you may exile him and return him transformed as Braska's Final Aeon, a Saga creature. It enters with a lore counter, so chapter I fires at once: each opponent discards a card and you draw. Chapter II repeats it next turn, and chapter III, Ultimate Jecht Shot, makes each opponent sacrifice two creatures. Then the Saga is sacrificed, so each flip is a burst of card advantage and edict removal, not a permanent threat.\n\nThe game plan is a heavy discard and attrition deck. Hecteyes, Malboro and Syphon Mind empty hands, Night's Whisper and Dark Confidant refill yours, and cheap interaction like Overkill and Vayne's Treachery clears blockers so Jecht connects. Rogue's Passage and Swiftfoot Boots make sure he gets through a single combat step. Archfiend of Depravity combines beautifully with the Saga: at each opponent's end step they keep only two creatures, so chapter III leaves their board bare. Zodiark, Umbral God (BBBBB) adds a symmetrical sacrifice effect with indestructible protection and grows whenever a creature is sacrificed.\n\nBecause the Saga ends, recursion is the second half of the plan. Reanimate, Stitch Together and Evil Reawakened return Jecht from the graveyard for another flip, and Rise of the Dark Realms takes every creature in every graveyard. Summon: Anima and Summon: Primal Odin are additional Sagas: Primal Odin destroys a creature, then gives a combat-damage-loses-the-game clause.\n\nThe finish is attrition: opponents with no hand and no board fall to Jecht, Odin, or Exsanguinate-style drain from outside the pool. Seymour Flux and Dark Confidant keep you stocked.",
+  "synergies": [
+   "graveyard",
+   "control",
+   "aristocrats",
+   "draw-punish"
+  ],
+  "keyFFCards": [
+   "Summon: Primal Odin",
+   "Summon: Anima",
+   "Archfiend of Depravity",
+   "Hecteyes",
+   "Malboro",
+   "Syphon Mind",
+   "Reanimate",
+   "Stitch Together",
+   "Evil Reawakened",
+   "Rise of the Dark Realms",
+   "Zodiark, Umbral God",
+   "Dark Confidant",
+   "Seymour Flux",
+   "Overkill",
+   "Night's Whisper",
+   "Rogue's Passage",
+   "Swiftfoot Boots",
+   "The Darkness Crystal"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Waste Not",
+    "why": "Rewards the discard Jecht's chapters and your discard spells force: Zombies for creatures, black mana for lands, cards for the rest."
+   },
+   {
+    "card": "Geth's Grimoire",
+    "why": "Draws you a card every time an opponent discards, so Jecht's chapters I and II replace themselves twice."
+   },
+   {
+    "card": "Tinybones, Bauble Burglar",
+    "why": "Turns discarded cards into cards you can play, making each Jecht Beam a steal."
+   },
+   {
+    "card": "The Eldest Reborn",
+    "why": "Another edict-discard-reanimate Saga that stacks with Jecht's chapter III."
+   },
+   {
+    "card": "Heartless Act",
+    "why": "Cheap removal that clears a blocker so Jecht can connect and flip."
+   },
+   {
+    "card": "Sangromancer",
+    "why": "Drains opponents whenever a creature of theirs dies or they discard a card, both of which Jecht causes."
+   },
+   {
+    "card": "Feign Death",
+    "why": "Protects Jecht from removal at the cost of one card, keeping the engine going."
+   }
+  ],
+  "combos": [
+   "Archfiend of Depravity + Braska's Final Aeon chapter III (all FF-pool): opponents have kept only two creatures at each end step, then the Saga forces two sacrifices, leaving an empty board.",
+   "Jecht + Reanimate / Stitch Together (all FF-pool): recur Jecht from the graveyard after the Saga is sacrificed to flip him again.",
+   "Zodiark, Umbral God + sacrifice effects (all FF-pool): every sacrifice from Jecht's Saga or Archfiend grows Zodiark.",
+   "Summon: Primal Odin (all FF-pool): chapter II gives the Saga creature 'combat damage to a player means that player loses the game', which pairs with Rogue's Passage for a surprise win.",
+   "Waste Not + discard (needs outside card Waste Not): every discarded card becomes a Zombie, mana or a draw."
+  ],
+  "strengths": [
+   "Chapters I and II double as discard plus card draw",
+   "Chapter III is a two-creature edict on a card that returns",
+   "Large pool of black reanimation and discard in the FF set",
+   "Menace and Rogue's Passage make the flip hard to stop"
+  ],
+  "weaknesses": [
+   "Jecht must connect to flip, and a four-mana 4/3 is vulnerable to removal",
+   "The Saga is sacrificed after chapter III, so you need recursion for repeated flips",
+   "Discard does little against an opponent who dumps their hand",
+   "Mono-black has few answers to enchantments and artifacts"
+  ],
+  "tips": [
+   "Clear blockers first with Overkill or Vayne's Treachery so Jecht connects",
+   "Hold Reanimate until Jecht dies or the Saga ends, then bring him back for another flip",
+   "Strip hands with Syphon Mind or Hecteyes first, so the Saga chapters take their last real cards",
+   "Combine Archfiend of Depravity with chapter III on the turn you want an empty board"
+  ],
+  "power": 4
+ },
+ {
+  "name": "Joshua, Phoenix's Dominant // Phoenix, Warden of Fire",
+  "tagline": "Loot into the graveyard, flip into a Phoenix, and reanimate a whole team.",
+  "archetype": "Boros reanimator",
+  "overview": "Joshua, Phoenix's Dominant is a three-mana Boros 3/4 that loots on entering: discard up to two cards, then draw that many. For {3}{R}{W} at sorcery speed he exiles himself and returns as Phoenix, Warden of Fire, a flying lifelink Saga creature. Chapters I and II deal 2 damage to each opponent, and chapter III returns any number of creature cards with total mana value 6 or less from your graveyard to the battlefield, then exiles and returns Phoenix as Joshua again. That loots a second time, so the engine resets itself.\n\nThe game plan is to turn the loot into reanimation fuel. Banon, the Returners' Leader lets you cast a creature that hit the graveyard this turn from anywhere except the battlefield, so a creature discarded to Joshua's ETB can be cast immediately. Laughing Mad, Big Score, Summon: G.F. Ifrit and Mog, Moogle Warrior's end-step discard each offer another way to fill the graveyard while drawing, and Anger turns on haste for your team once it is in the graveyard with a Mountain on the field. Sabin, Master Monk can be cast from the graveyard with blitz, so discarding him is actually good.\n\nChapter III is the payoff. Sun Titan (mana value 6) returns itself, or you can bring back Anger and Sabin together. The Fire Crystal gives haste, cost reduction and a creature copy, and Combustible Gearhulk and Nibelheim Aflame turn a refilled hand into pressure.\n\nThe deck wins through a mix of 2-point drains from the Phoenix every turn and a few huge attackers returned to the battlefield. Protection comes from Restoration Magic and Ultimate Magic: Holy, with Phoenix flipping back each time to dodge sweepers.",
+  "synergies": [
+   "graveyard",
+   "lifegain",
+   "flying",
+   "draw"
+  ],
+  "keyFFCards": [
+   "Banon, the Returners' Leader",
+   "Anger",
+   "Laughing Mad",
+   "Big Score",
+   "Summon: G.F. Ifrit",
+   "Mog, Moogle Warrior",
+   "Clive, Ifrit's Dominant",
+   "Sun Titan",
+   "Sabin, Master Monk",
+   "The Fire Crystal",
+   "Phoenix Down",
+   "Combustible Gearhulk",
+   "Nibelheim Aflame",
+   "Purphoros, God of the Forge",
+   "Giott, King of the Dwarves",
+   "Palace Jailer",
+   "Snort",
+   "Restoration Magic"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Faithless Looting",
+    "why": "A cheap discard-and-draw spell that fills the graveyard with creatures for Phoenix's chapter III, and flashback gives repeats."
+   },
+   {
+    "card": "Thrilling Discovery",
+    "why": "Another loot-style spell that discards cards to set up reanimation targets and refill your hand."
+   },
+   {
+    "card": "Karmic Guide",
+    "why": "A cheap creature that returns another creature from the graveyard, giving Phoenix's chapter III extra value."
+   },
+   {
+    "card": "Selfless Spirit",
+    "why": "A cheap flyer that protects the team from sweepers and is a good chapter III target."
+   },
+   {
+    "card": "Angel of Indemnity",
+    "why": "A cheap-mana-value flyer that enters from chapter III and grows with the graveyard."
+   },
+   {
+    "card": "Sevinne's Reclamation",
+    "why": "Returns a permanent of mana value 3 or less from your graveyard, and flashback with another one gives double value when paired with discard outlets."
+   },
+   {
+    "card": "Cathartic Reunion",
+    "why": "Discard two cards to draw three, an efficient fuel spell for the graveyard plan."
+   }
+  ],
+  "combos": [
+   "Joshua + Banon (all FF-pool): discard a creature to Joshua's ETB, then cast it from the graveyard with Banon the same turn.",
+   "Phoenix chapter III + Sun Titan (all FF-pool): return Sun Titan (mana value 6) with chapter III and its enters trigger returns another cheap permanent too.",
+   "Karmic Guide + Reveillark + Goblin Bombardment (needs outside cards): EDHREC's infinite recursion combo.",
+   "Restoration Angel + Felidar Guardian (needs outside cards): blink loop that EDHREC lists for Joshua's reanimator shells."
+  ],
+  "strengths": [
+   "Cheap looting enables a graveyard strategy from turn three",
+   "Phoenix flips back to Joshua, so he is hard to remove permanently",
+   "Chapters I and II drain every opponent each cycle",
+   "Boros has strong reanimation, protection and card-selection options in the FF pool"
+  ],
+  "weaknesses": [
+   "The flip costs five mana and only happens at sorcery speed",
+   "Chapter III's mana value cap of 6 limits what you can return",
+   "Graveyard hate and exile effects hurt the plan",
+   "Relies on specific cards in the graveyard, not guaranteed"
+  ],
+  "tips": [
+   "Keep a creature in hand to discard to Joshua's ETB with Banon active",
+   "Hold the flip until you have strong cards in the graveyard so chapter III is worth it",
+   "Use Phoenix Down at instant speed to return a creature when you need to",
+   "Keep Restoration Magic up to protect Joshua before the flip"
+  ],
+  "power": 5
+ },
+ {
+  "name": "Kefka, Court Mage // Kefka, Ruler of Ruin",
+  "tagline": "Everyone discards, you draw by card types, then flip into a life-loss draw engine.",
+  "archetype": "Discard control",
+  "overview": "Kefka, Court Mage is a five-mana Grixis Wizard 4/5. Whenever he enters or attacks, each player discards a card and you draw a card for each card type among the discarded cards, so a land and a creature is two cards, and an artifact creature is two types on one card. For {8} at sorcery speed, each opponent sacrifices a permanent and Kefka transforms into Kefka, Ruler of Ruin: a flyer with 'whenever an opponent loses life during your turn, you draw that many cards'. That second face turns every ping into card draw.\n\nThe game plan is to make discarding free. Reanimate, Rise of the Dark Realms and Emet-Selch, Unsundered turn the graveyard into resources, Laughing Mad and Transpose let you loot and discard on your own terms, and Dark Ritual, Talisman of Dominance and Talisman of Indulgence make Kefka arrive early. Kefka attacks to retrigger the discard, so you keep a hand of mixed types: a land, an artifact creature and a sorcery maximizes the draw. Hecteyes, Syphon Mind and Malboro punish opponents' hands in the same gap.\n\nTo win, you want opponents to lose life during your turn once Kefka has transformed. Wizard tokens from Mysidian Elder, Queen Brahne, Kuja and Circle of Power ping for 1 on each noncreature spell, so every spell draws more cards. Black Waltz No. 3 deals 2 and Exsanguinate drains for X, each drawing that many. Laboratory Maniac, with an empty library, wins when your draws run dry.\n\nAgainst interaction, An Offer You Can't Refuse, Force of Negation and Rhystic Study give you protection and parity, while Ragavan and Kefka, Dancing Mad provide a more aggressive angle with big cast-for-free payoffs.",
+  "synergies": [
+   "draw-punish",
+   "graveyard",
+   "wizards",
+   "control"
+  ],
+  "keyFFCards": [
+   "Reanimate",
+   "Dark Ritual",
+   "Kefka, Dancing Mad",
+   "Emet-Selch, Unsundered",
+   "Black Waltz No. 3",
+   "Mysidian Elder",
+   "Queen Brahne",
+   "Kuja, Genome Sorcerer",
+   "Circle of Power",
+   "Syphon Mind",
+   "Hecteyes",
+   "Exsanguinate",
+   "Laboratory Maniac",
+   "Laughing Mad",
+   "Transpose",
+   "Rise of the Dark Realms",
+   "Talisman of Dominance",
+   "Rhystic Study"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Psychosis Crawler",
+    "why": "Every draw makes opponents lose life, and on Kefka, Ruler of Ruin that life loss draws you more cards, an infinite loop."
+   },
+   {
+    "card": "Waste Not",
+    "why": "Rewards discards from Kefka's each-player trigger with Zombies, black mana or cards, depending on the type discarded by opponents."
+   },
+   {
+    "card": "Harmonic Prodigy",
+    "why": "Kefka is a Wizard, so his enters and attack discard-and-draw triggers happen twice."
+   },
+   {
+    "card": "Displacer Kitten",
+    "why": "Blinks Kefka for another enters trigger each time you cast a noncreature spell."
+   },
+   {
+    "card": "Tinybones, Bauble Burglar",
+    "why": "Exiles opponents' discarded cards from their graveyard and lets you cast them, adding to Kefka's discard theft."
+   },
+   {
+    "card": "Geth's Grimoire",
+    "why": "Draws you a card whenever an opponent discards, on top of Kefka's own draws."
+   },
+   {
+    "card": "Ghostly Flicker",
+    "why": "Blinks Kefka and another permanent for repeat discard triggers."
+   }
+  ],
+  "combos": [
+   "Kefka, Ruler of Ruin + Psychosis Crawler (needs outside card Psychosis Crawler): each card you draw drains 1, which makes you draw 1 more, an infinite loop.",
+   "Demonic Consultation + Thassa's Oracle (needs outside cards): the classic win that Kefka's draw engine and discard setup supports.",
+   "Kefka, Ruler of Ruin + Exsanguinate (all FF-pool): X life lost during your turn means X cards drawn, and you gain the life.",
+   "Kefka + Wizard tokens (all FF-pool): once flipped, each noncreature spell makes every Wizard token ping and draw you cards."
+  ],
+  "strengths": [
+   "Draws multiple cards from a single discard trigger",
+   "The flip makes every point of life loss on your turn into a card",
+   "Strong Grixis fixing and cheap removal and counters",
+   "Reanimate and Emet-Selch use the graveyard Kefka fills"
+  ],
+  "weaknesses": [
+   "Eight mana to flip is a long way off",
+   "Everyone discards, so you lose cards too",
+   "A five-mana 4/5 is a removal magnet before he transforms",
+   "Needs correct hand composition to maximise card types"
+  ],
+  "tips": [
+   "Keep different card types in hand so each discard draws two or three cards",
+   "Use Dark Ritual and Talismans to deploy Kefka as early as turn four",
+   "Hold up counter magic when you plan the eight-mana flip",
+   "Wizard tokens before the flip: each ping draws a card afterward"
+  ],
+  "power": 7
+ },
+ {
+  "name": "Kinnan, Bonder Prodigy",
+  "tagline": "Every nonland mana source taps for one extra mana of its own type.",
+  "archetype": "Simic mana combo",
+  "overview": "Kinnan, Bonder Prodigy is a two-mana Simic 2/2 that adds one extra mana of any type a nonland permanent produced whenever you tap it for mana. Mana rocks and dorks quietly gain a mana each: Sol Ring taps for three, Mind Stone for two, Birds of Paradise for two of the chosen color. His second ability, {5}{G}{U}, looks at the top five cards and puts a non-Human creature onto the battlefield, which makes spare mana into a creature every turn.\n\nThe game plan is to cast Kinnan on turn two and follow with cheap mana permanents. Sol Ring, Mind Stone, Arcane Signet, Everflowing Chalice, Thought Vessel and Birds of Paradise accelerate you toward double-digit mana by turn four. Incubation Druid and Gyre Sage are special: with +1/+1 counters Gyre Sage taps for green per counter and Incubation Druid taps for three after Adapt, and Kinnan adds one more on top. Nyxbloom Ancient triples production for a huge swing, and Primeval Titan fetches utility lands for a late-game finish.\n\nThe mana funnels into payoffs. Walking Ballista can be cast for X, Altered Ego copies the best creature on the table with extra counters, Sin, Unending Cataclysm and Omega, Heartless Evolution are Simic bombs, and Diamond Weapon can be cast for a fraction of its cost. Thrasios, Triton Hero and Rhystic Study turn extra mana into cards.\n\nThe real closer is the infinite-mana loop: with Basalt Monolith (outside) Kinnan makes net mana every loop, ending with a huge Walking Ballista. Counterspell, Force of Negation and An Offer You Can't Refuse protect the turn, and Kinnan's dig ability gives late-game inevitability if the loop fails.",
+  "synergies": [
+   "ramp",
+   "big-mana",
+   "artifacts"
+  ],
+  "keyFFCards": [
+   "Sol Ring",
+   "Mind Stone",
+   "Arcane Signet",
+   "Everflowing Chalice",
+   "Thought Vessel",
+   "Birds of Paradise",
+   "Incubation Druid",
+   "Gyre Sage",
+   "Nyxbloom Ancient",
+   "Walking Ballista",
+   "Altered Ego",
+   "Thrasios, Triton Hero",
+   "Rhystic Study",
+   "Primeval Titan",
+   "Sin, Unending Cataclysm",
+   "Force of Negation",
+   "An Offer You Can't Refuse"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Basalt Monolith",
+    "why": "Taps for three plus Kinnan's extra mana, then untaps for three: a net-positive infinite colorless mana loop, EDHREC's top Kinnan combo."
+   },
+   {
+    "card": "Mox Amber",
+    "why": "With a legendary Kinnan on the board it taps for one extra from Kinnan, a free accelerant that costs no mana."
+   },
+   {
+    "card": "Fellwar Stone",
+    "why": "A two-mana rock that taps for two with Kinnan and fixes colors."
+   },
+   {
+    "card": "Hullbreaker Horror",
+    "why": "With a mana surplus, flashed Horror bounces spells and permanents and combines with Kinnan's mana in EDHREC's combo."
+   },
+   {
+    "card": "Finale of Devastation",
+    "why": "Late-game X spell that turns Kinnan's extra mana into a tutor and reanimation of a huge creature."
+   },
+   {
+    "card": "Springleaf Drum",
+    "why": "Taps a creature to add mana, and Kinnan doubles up on the mana it produces."
+   },
+   {
+    "card": "Seedborn Muse",
+    "why": "Untaps all your permanents each upkeep, doubling the mana Kinnan's extra mana creates over multiple turns."
+   }
+  ],
+  "combos": [
+   "Kinnan + Basalt Monolith (needs outside card Basalt Monolith): Monolith taps for three plus one extra, then untaps for three, gaining one colorless each loop; finish with Walking Ballista (FF-pool).",
+   "Kinnan + Gyre Sage / Incubation Druid (all FF-pool): counter-based dorks tap for 3-plus with Kinnan adding one more.",
+   "Kinnan + Nyxbloom Ancient (all FF-pool): tapped mana is tripled before Kinnan adds his mana, so a Sol Ring turns into massive mana.",
+   "Hullbreaker Horror + Sol Ring (needs outside Hullbreaker Horror): EDHREC's second most common Kinnan combo."
+  ],
+  "strengths": [
+   "Two-mana commander with enormous acceleration",
+   "Mana rocks and dorks produce extra mana without extra cost",
+   "Kinnan's activated ability digs for creatures when mana is abundant",
+   "Strong combo shell with Basalt Monolith and Walking Ballista"
+  ],
+  "weaknesses": [
+   "A two-mana 2/2 dies easily to cheap removal",
+   "The deck relies on lots of nonland mana sources",
+   "Few mana sinks in the FF-only pool compared to the outside combos",
+   "Without the combo the late-game payoffs are clunky"
+  ],
+  "tips": [
+   "Play Kinnan only when you can protect him or when the extra mana lets you replay the turn",
+   "Keep Counterspell and Force of Negation for the turn you try to combo",
+   "Use Incubation Druid after Adapt for three plus Kinnan's mana",
+   "Hold Walking Ballista for the infinite mana finish"
+  ],
+  "power": 7
+ },
+ {
+  "name": "Lightning, Army of One",
+  "tagline": "A first-strike lifelinking trampler that doubles all damage after she connects.",
+  "archetype": "Equipment voltron",
+  "overview": "Lightning, Army of One is a three-mana Boros 3/2 with first strike, trample and lifelink. When she deals combat damage to a player, until your next turn any source that would damage that player or a permanent they control deals double instead. First strike plus Stagger means that against a double-strike or extra-combat setup, the second hit lands for double, so she turns every Equipment you attach into a lethal threat. She is a classic voltron commander: protect her, gear her up, and hit hard.\n\nThe game plan starts with a one- and two-drop curve of Equipment and cost reducers. Sram, Senior Edificer and Danitha Capashen, Paragon draw and discount Equipment, Cid, Freeflier Pilot recurs it, and Puresteel Paladin draws on every Equipment and, with three artifacts, drops all equip costs to zero. Cloud, Midgar Mercenary tutors an Equipment on entering and doubles Equipment triggers when he is equipped, which makes Buster Sword draw two cards. Hero's Heirloom gives Lightning haste because she is legendary, and Swiftfoot Boots or Lightning Greaves protect her from removal.\n\nOnce she is equipped, Genji Glove gives double strike and an extra combat phase: the first strike damage connects and Stagger doubles the regular damage, then the extra combat goes again. Colossus Hammer makes her a 13/12 first-strike trampling lifelinker, and Wrecking Ball Arm makes her unblockable by small creatures. Conqueror's Flail locks opponents out of casting spells during your turn.\n\nThe finish is a single enormous trample hit, or a second-combat double-double. Beatrix and Armory Automaton attach your gear for free, Raubahn moves Equipment during attacks, and Firion's token copies let you stack even more. Aggravated Assault and Aurelia, the Warleader from outside the pool go further.",
+  "synergies": [
+   "equipment",
+   "voltron",
+   "aggro"
+  ],
+  "keyFFCards": [
+   "Genji Glove",
+   "Puresteel Paladin",
+   "Cloud, Midgar Mercenary",
+   "Buster Sword",
+   "Colossus Hammer",
+   "Conqueror's Flail",
+   "Wrecking Ball Arm",
+   "Hero's Heirloom",
+   "Beatrix, Loyal General",
+   "Danitha Capashen, Paragon",
+   "Sram, Senior Edificer",
+   "Cid, Freeflier Pilot",
+   "Firion, Wild Rose Warrior",
+   "Raubahn, Bull of Ala Mhigo",
+   "Armory Automaton",
+   "Swiftfoot Boots",
+   "Lightning Bolt",
+   "Slayers' Stronghold"
+  ],
+  "outsideSynergies": [
+   {
+    "card": "Aggravated Assault",
+    "why": "Extra combat phases with cheap equip costs let Lightning connect repeatedly, with Stagger doubling each later hit."
+   },
+   {
+    "card": "Duelist's Heritage",
+    "why": "Gives Lightning double strike (and her first strike makes her hit twice before blockers react), stacking with Stagger."
+   },
+   {
+    "card": "Aurelia, the Warleader",
+    "why": "Untaps your team and adds a combat phase, giving Lightning two attacks with Stagger active."
+   },
+   {
+    "card": "Stoneforge Mystic",
+    "why": "Tutors your best Equipment and puts it onto the battlefield for free, sidestepping Equipment costs."
+   },
+   {
+    "card": "Sword of Feast and Famine",
+    "why": "A Boros-friendly Equipment that grants protection from black and green, protecting the voltron from removal."
+   },
+   {
+    "card": "The Reaver Cleaver",
+    "why": "Trample plus Treasures when she connects, converting her huge damage into mana for more equips."
+   },
+   {
+    "card": "Brotherhood Regalia",
+    "why": "Makes Lightning unblockable-ish and re-attaches itself, a free equip for your voltron."
+   }
+  ],
+  "combos": [
+   "Lightning + Genji Glove (all FF-pool): first strike connects, Stagger doubles the regular-damage step, and Genji Glove's extra combat repeats it.",
+   "Puresteel Paladin + Colossus Hammer (all FF-pool): with three artifacts, equip {0} lets you put the +10/+10 Hammer on Lightning for free.",
+   "Cloud, Midgar Mercenary + Buster Sword (all FF-pool): an equipped Cloud makes Buster Sword's draw trigger fire twice.",
+   "Sword of Feast and Famine + Aggravated Assault (needs outside cards): EDHREC's most popular Lightning combo for repeated extra combats."
+  ],
+  "strengths": [
+   "Stagger doubles every damage source, not just Lightning's",
+   "Large pool of cheap Equipment to power a voltron plan",
+   "Lifelink and first strike make her a resilient attacker",
+   "Cost reducers and draw engines support a cheap Equipment-heavy curve"
+  ],
+  "weaknesses": [
+   "A three-mana 3/2 dies to cheap removal if unprotected",
+   "All-in on a single creature",
+   "Blockers with high toughness and chump blockers stall trample",
+   "Board wipes and artifact removal hurt the gear"
+  ],
+  "tips": [
+   "Keep Swiftfoot Boots or Lightning Greaves ready before you spend mana on bigger Equipment",
+   "Play Cloud first to tutor Genji Glove or Buster Sword",
+   "Use Puresteel Paladin and artifacts for free equips instead of paying mana",
+   "Attack the player with the most open mana last, because Stagger lasts until your next turn"
+  ],
+  "power": 7
+ }
+]

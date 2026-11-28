@@ -1,6 +1,6 @@
 // Offline support for the hosted build: the app and its data are cached on
 // first visit; card images are cached as you view them.
-const V = 'ffcodex-331d7bdc27';
+const V = 'ffcodex-52ea49831d';
 const CORE = ['./', './index.html', './data.json', './manifest.json', './icons/icon-192.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(CORE))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('ffcodex-') && k !== V && k !== 'ffcodex-img').map((k) => caches.delete(k))))); self.clients.claim(); });
